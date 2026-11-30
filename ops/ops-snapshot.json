@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated": "2026-11-30T12:45:05.297Z",
+    "generated": "2026-11-30T18:07:12.009Z",
     "status": "LIVE",
     "builder": "ops-snapshot-builder.js v2"
   },
@@ -48,8 +48,8 @@
       },
       {
         "subject": "Pre-Onsite Nucleus Demo Prep",
-        "startTime": "2026-11-30T17:00:00.0000000",
-        "endTime": "2026-11-30T17:30:00.0000000",
+        "startTime": "2026-11-30T17:15:00.0000000",
+        "endTime": "2026-11-30T17:45:00.0000000",
         "attendeeCount": 6,
         "attendees": [
           "Jamie Butler",
@@ -90,14 +90,14 @@
         "webLink": "https://outlook.office365.com/owa/?itemid=AAMkAGFiMzhmZDhiLWJiYmEtNGMxMy05MDhkLTYzNWQwN2E3NzhiOQFRAAgI30504IbAAEYAAAAAewcWc8jm0EuQT5bpSByr2gcAQxv57qAIQE%2BVXKSJ9pLdWgAAAAABDQAAQxv57qAIQE%2BVXKSJ9pLdWgAHawhq3AAAEA%3D%3D&exvsurl=1&path=/calendar/item"
       },
       {
-        "subject": "Tigerpaw Migration Status Check-in",
+        "subject": "Canceled: Tigerpaw Migration Status Check-in",
         "startTime": "2026-11-30T20:00:00.0000000",
         "endTime": "2026-11-30T20:30:00.0000000",
         "attendeeCount": 7,
         "attendees": [
           "Will Steiner",
-          "Ryan Koontz",
-          "William Collins"
+          "William Collins",
+          "Brent Maropis"
         ],
         "webLink": "https://outlook.office365.com/owa/?itemid=AAMkAGFiMzhmZDhiLWJiYmEtNGMxMy05MDhkLTYzNWQwN2E3NzhiOQFRAAgI30504IbAAEYAAAAAewcWc8jm0EuQT5bpSByr2gcAQxv57qAIQE%2BVXKSJ9pLdWgAAAAABDQAAQxv57qAIQE%2BVXKSJ9pLdWgAMxCZoRgAAEA%3D%3D&exvsurl=1&path=/calendar/item"
       },
@@ -112,32 +112,32 @@
     ],
     "meetingCount": 10,
     "vipEmails": [],
-    "generatedAt": "2026-11-30T12:45:05.716Z",
-    "lastUpdated": "2026-11-30T12:45:05.716Z"
+    "generatedAt": "2026-11-30T18:07:12.785Z",
+    "lastUpdated": "2026-11-30T18:07:12.786Z"
   },
   "pipeline": {
-    "openPipelineMrr": 178651,
-    "openDeals": 72,
-    "weightedMrr": 80393,
-    "closingThisMonth": 72,
-    "closingThisMonthMrr": 178651,
-    "avgDealMrr": 2481,
-    "winRateMtd": 0.18518518518518517,
+    "openPipelineMrr": 175101,
+    "openDeals": 69,
+    "weightedMrr": 78795,
+    "closingThisMonth": 69,
+    "closingThisMonthMrr": 175101,
+    "avgDealMrr": 2538,
+    "winRateMtd": 0.1927710843373494,
     "stageBreakdown": [
       {
         "stage": "3 - Initial Product Demo",
-        "count": 25,
-        "mrr": 80849
+        "count": 24,
+        "mrr": 79849
       },
       {
         "stage": "2 - Discovery Completed",
-        "count": 25,
-        "mrr": 54423
+        "count": 24,
+        "mrr": 54373
       },
       {
         "stage": "1- Discovery Scheduled",
-        "count": 12,
-        "mrr": 23423
+        "count": 11,
+        "mrr": 20923
       },
       {
         "stage": "4 - Proposal Sent",
@@ -156,16 +156,23 @@
       }
     ],
     "bookingsPacing": {
-      "actualMrr": 10717,
+      "actualMrr": 10769,
       "targetMrr": 75000,
       "pacePct": 14,
       "daysIntoMonth": 30,
       "daysRemaining": 0,
       "requiredDailyRunRate": 0,
-      "wonCount": 15,
-      "lastUpdated": "2026-11-30T12:45:06.907Z"
+      "wonCount": 16,
+      "lastUpdated": "2026-11-30T18:07:14.730Z"
     },
     "recentWins": [
+      {
+        "id": "006PX00000iKl1RYAS",
+        "name": "Creative Systems-AR Payments",
+        "amount": 52,
+        "accountName": "Creative Systems",
+        "closeDate": "2026-11-30"
+      },
       {
         "id": "006PX00000iUQmvYAG",
         "name": "EXL Technical - Payments",
@@ -193,13 +200,6 @@
         "amount": 350,
         "accountName": "Ideal Tech Solutions",
         "closeDate": "2026-11-23"
-      },
-      {
-        "id": "006PX00000i1jcrYAA",
-        "name": "Nored Telcom",
-        "amount": 1550,
-        "accountName": "Nored Telcom",
-        "closeDate": "2026-11-20"
       }
     ],
     "monthlyTrends": [
@@ -246,12 +246,12 @@
         "winRate": null
       }
     ],
-    "lastUpdated": "2026-11-30T12:45:06.907Z"
+    "lastUpdated": "2026-11-30T18:07:14.731Z"
   },
   "callIntelligence": {
     "callsThisWeek": 100,
-    "callsYesterday": 0,
-    "lastRunProcessed": 10,
+    "callsYesterday": 100,
+    "lastRunProcessed": 0,
     "flaggedFollowUps": 0,
     "topThemes": [
       "Pricing objection",
@@ -261,53 +261,53 @@
     ],
     "recentCalls": [
       {
-        "title": "Ptah Robinson - Robert Perozak",
-        "date": "2026-11-25",
+        "title": "Blake Boatright - Sammy Joselewitz",
+        "date": "2026-11-30",
         "durationMin": 0,
         "state": "ENDED"
       },
       {
-        "title": "Ptah Robinson - Shayne Santalucia",
-        "date": "2026-11-25",
-        "durationMin": 0,
+        "title": "Jamie Butler - Gary Carr",
+        "date": "2026-11-30",
+        "durationMin": 1,
         "state": "ENDED"
       },
       {
-        "title": "Ptah Robinson - Michael Mazick",
-        "date": "2026-11-25",
+        "title": "Blake Boatright - Roberta Pratt",
+        "date": "2026-11-30",
         "durationMin": 0,
         "state": "ENDED"
       }
     ],
-    "lastUpdated": "2026-11-30T12:45:07.224Z"
+    "lastUpdated": "2026-11-30T18:07:15.205Z"
   },
   "newBusiness": {
-    "newDealsOpenedMtd": 59,
+    "newDealsOpenedMtd": 58,
     "sequencesActive": 38,
-    "newEnrollmentsThisWeek": 9728,
+    "newEnrollmentsThisWeek": 9797,
     "repliesThisWeek": 242,
-    "meetingsBookedMtd": 83,
+    "meetingsBookedMtd": 82,
     "topSequences": [
       {
         "name": "MSP Sequence Q4'26",
-        "enrolled": 4302,
-        "openRate": 0.479,
+        "enrolled": 4371,
+        "openRate": 0.477,
         "replyRate": 0.001
       },
       {
-        "name": "Telecom Sequence Q4'26",
-        "enrolled": 221,
-        "openRate": 0.431,
-        "replyRate": 0
+        "name": "CBR Sequence - Q4'26",
+        "enrolled": 125,
+        "openRate": 0.522,
+        "replyRate": 0.109
       },
       {
-        "name": "PSA Web - Post Sale Sequence",
-        "enrolled": 1,
-        "openRate": 1,
-        "replyRate": 0
+        "name": "TP --> New Rev.io Migration ",
+        "enrolled": 127,
+        "openRate": 0.402,
+        "replyRate": 0.058
       }
     ],
-    "lastUpdated": "2026-11-30T12:45:07.759Z"
+    "lastUpdated": "2026-11-30T18:07:15.659Z"
   },
   "customerHealth": {
     "onboardingActive": 0,
@@ -321,7 +321,7 @@
     "communityNewPosts": 0,
     "communityUnanswered": 0,
     "atRiskAccounts": [],
-    "lastUpdated": "2026-11-30T12:45:12.226Z"
+    "lastUpdated": "2026-11-30T18:07:19.957Z"
   },
   "agentHealth": {
     "cronJobsTotal": 49,
@@ -336,39 +336,49 @@
       {
         "name": "heartbeat-main",
         "id": "371b6292",
-        "lastError": "heartbeat skipped: quiet-hours",
+        "lastError": "heartbeat skipped: empty-heartbeat-file",
+        "since": "2026-11-30"
+      },
+      {
+        "name": "Nightly Self-Improvement — Work Phase",
+        "id": "6ce2e805",
+        "lastError": "NIGHTLY_WORK_FAILED\n\nAll 12 required commands exited `0`. BI-559–561 refreshed current Loop 1 status, replaced stale cron rows, and documented the three-job collision group. Handoff date/preflight assertions passed; index exited `0`.\n\nValidator exited `1`:\n\n```json\n{\n  \"ok\": false,\n  \"error\": \"evidence validation failed\",\n  \"evidenceErrors\": [\n    \"X monitor produced zero items because every configured source failed; current source-linked improvements cannot be validated\",\n    \"xHighlights must contain at least one source-linked item unless x_ideas.out proves a successful zero-item monitor run\"\n  ]\n}\n```\n\nAll 15 X sources returned `HTTP 402 Payment Required: credits depleted`. No prior-day artifacts were reused.",
         "since": "2026-11-30"
       },
       {
         "name": "Weekly New Rev.io Onboarding Snapshot Ledger + Deck",
         "id": "2b945e1f",
         "lastError": "ERROR:\nHTTP 200 | Notion DB dba0a0aa-c29e-42d7-ac7e-968e0245f4c4 page 1 | records 100\nHTTP 200 | Notion DB dba0a0aa-c29e-42d7-ac7e-968e0245f4c4 page 2 | records 100\nHTTP 200 | Notion DB dba0a0aa-c29e-42d7-ac7e-968e0245f4c4 page 3 | records 100\nHTTP 200 | Notion DB dba0a0aa-c29e-42d7-ac7e-968e0245f4c4 page 4 | records 32\nHTTP 200 | Notion DB dba0a0aa-c29e-42d7-ac7e-968e0245f4c4 total records 332\nHTTP 200 | Notion DB 336a59b7-e7b2-812f-8011-fa4a47f348bd page 1 | records 95\nHTTP 200 | Notion DB 336a59b7-e7b2-812f-8011-fa4a47f348bd total records 95\nHTTP 200 | Notion DB 36ca59b7-e7b2-8196-927a-fa43d2e461c0 page 1 | records 3\nHTTP 200 | Notion DB 36ca59b7-e7b2-8196-927a-fa43d2e461c0 total records 3\nHTTP 200 | Notion DB 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 page 1 | records 18\nHTTP 200 | Notion DB 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 total records 18\nHTTP 200 | Notion DB 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 page 1 | records 18\nHTTP 200 | Notion DB 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 total records 18\nHTTP 200 | Create Notion page in 36ca59b7-e7b2-8196-927a-fa43d2e461c0 | records 1\nHTTP 200 | Create Notion page in 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 | records 1\nHTTP 200 | Create Notion page in 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 | records 1\nHTTP 200 | Create Notion page in 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 | records 1\nHTTP 200 | Create Notion page in 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 | records 1\nHTTP 200 | Create Notion page in 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 | records 1\nHTTP 200 | Create Notion page in 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 | records 1\nHTTP 200 | Create Notion page in 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 | records 1\nHTTP 200 | Create Notion page in 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 | records 1\nHTTP 200 | Create Notion page in 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 | records 1\nHTTP 200 | Create Notion page in 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 | records 1\nHTTP 200 | Create Notion page in 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 | records 1\nHTTP 200…",
-        "since": "2026-11-23"
-      },
-      {
-        "name": "Nightly Self-Improvement — Work Phase",
-        "id": "6ce2e805",
-        "lastError": "NIGHTLY_WORK_FAILED\n\nAll 12 required commands exited `0`; prevalidation assertions and self-improvement indexing passed. Implemented BI-556–558 with direct fixture verification.\n\nFinal validator exited `1`:\n\n```json\n{\n  \"ok\": false,\n  \"error\": \"evidence validation failed\",\n  \"evidenceErrors\": [\n    \"X monitor produced zero items because every configured source failed; current source-linked improvements cannot be validated\",\n    \"xHighlights must contain at least one source-linked item unless x_ideas.out proves a successful zero-item monitor run\"\n  ]\n}\n```\n\nAll 15 X sources returned `HTTP 402 Payment Required: credits depleted`. No prior-day artifacts were reused.",
         "since": "2026-11-30"
       }
     ],
     "allJobs": [
       {
-        "id": "b31d4f94",
-        "name": "Ops Command Center Morning Refresh",
+        "id": "12f0d64a",
+        "name": "Ops Command Center — Daily Snapshot",
         "enabled": true,
         "status": "ok",
-        "lastRunAt": "2026-11-27T12:45:00.016Z",
+        "lastRunAt": "2026-11-27T18:07:00.015Z",
         "lastError": null,
-        "schedule": "45 6 * * 1-5",
+        "schedule": "7 12 * * 1-5",
         "category": "Delivery"
+      },
+      {
+        "id": "e31a2ae9",
+        "name": "New Rev.io minimum transition response watcher",
+        "enabled": true,
+        "status": "ok",
+        "lastRunAt": "2026-11-30T18:00:08.568Z",
+        "lastError": null,
+        "schedule": "*/30 8-20 * * 1-5",
+        "category": "System"
       },
       {
         "id": "8bd20462",
         "name": "Local Infrastructure Watchdog — hourly fallback",
         "enabled": true,
         "status": "ok",
-        "lastRunAt": "2026-11-30T11:55:13.724Z",
+        "lastRunAt": "2026-11-30T17:55:13.816Z",
         "lastError": null,
         "schedule": "every",
         "category": "System"
@@ -378,7 +388,7 @@
         "name": "Outreach Token Auto-Refresh",
         "enabled": true,
         "status": "ok",
-        "lastRunAt": "2026-11-30T11:55:37.823Z",
+        "lastRunAt": "2026-11-30T17:55:37.908Z",
         "lastError": null,
         "schedule": "every",
         "category": "Infrastructure"
@@ -388,59 +398,9 @@
         "name": "heartbeat-main",
         "enabled": true,
         "status": "skipped",
-        "lastRunAt": "2026-11-30T11:55:54.817Z",
-        "lastError": "heartbeat skipped: quiet-hours",
+        "lastRunAt": "2026-11-30T17:55:57.302Z",
+        "lastError": "heartbeat skipped: empty-heartbeat-file",
         "schedule": "every",
-        "category": "System"
-      },
-      {
-        "id": "cc85c724",
-        "name": "Monday Week Ahead Brief",
-        "enabled": true,
-        "status": "ok",
-        "lastRunAt": "2026-11-23T13:05:00.015Z",
-        "lastError": null,
-        "schedule": "5 7 * * 1",
-        "category": "Delivery"
-      },
-      {
-        "id": "13e36df8",
-        "name": "Kaia Intelligence Pipeline (Monday — 3-day window)",
-        "enabled": true,
-        "status": "ok",
-        "lastRunAt": "2026-11-23T13:21:00.019Z",
-        "lastError": "Kaia intelligence pipeline succeeded (`DONE`, exit code 0).\n\n- Calls analyzed: 4 T1 + 6 T2\n- Notion rows: 10\n- Analysis: 10 succeeded, 0 failed\n- Discord posts: Product ✓ | GTM ✓",
-        "schedule": "21 7 * * 1",
-        "category": "Intelligence"
-      },
-      {
-        "id": "848dd2e6",
-        "name": "Kaia Pipeline Health Check",
-        "enabled": true,
-        "status": "ok",
-        "lastRunAt": "2026-11-27T13:30:00.016Z",
-        "lastError": null,
-        "schedule": "30 7 * * 1-5",
-        "category": "Intelligence"
-      },
-      {
-        "id": "e31a2ae9",
-        "name": "New Rev.io minimum transition response watcher",
-        "enabled": true,
-        "status": "ok",
-        "lastRunAt": "2026-11-28T02:30:08.562Z",
-        "lastError": null,
-        "schedule": "*/30 8-20 * * 1-5",
-        "category": "System"
-      },
-      {
-        "id": "9e362558",
-        "name": "Daily Cron Health Check",
-        "enabled": true,
-        "status": "ok",
-        "lastRunAt": "2026-11-27T14:12:00.015Z",
-        "lastError": null,
-        "schedule": "12 8 * * 1-5",
         "category": "System"
       },
       {
@@ -448,19 +408,9 @@
         "name": "New Rev.io Auto-Brief Generator",
         "enabled": true,
         "status": "ok",
-        "lastRunAt": "2026-11-28T03:15:00.017Z",
+        "lastRunAt": "2026-11-30T14:15:00.016Z",
         "lastError": "NO_REPLY",
         "schedule": "15 8,13,18,21 * * 1-5",
-        "category": "System"
-      },
-      {
-        "id": "2b945e1f",
-        "name": "Weekly New Rev.io Onboarding Snapshot Ledger + Deck",
-        "enabled": true,
-        "status": "false_green_diagnostic_failure",
-        "lastRunAt": "2026-11-23T14:20:00.016Z",
-        "lastError": "ERROR:\nHTTP 200 | Notion DB dba0a0aa-c29e-42d7-ac7e-968e0245f4c4 page 1 | records 100\nHTTP 200 | Notion DB dba0a0aa-c29e-42d7-ac7e-968e0245f4c4 page 2 | records 100\nHTTP 200 | Notion DB dba0a0aa-c29e-42d7-ac7e-968e0245f4c4 page 3 | records 100\nHTTP 200 | Notion DB dba0a0aa-c29e-42d7-ac7e-968e0245f4c4 page 4 | records 32\nHTTP 200 | Notion DB dba0a0aa-c29e-42d7-ac7e-968e0245f4c4 total records 332\nHTTP 200 | Notion DB 336a59b7-e7b2-812f-8011-fa4a47f348bd page 1 | records 95\nHTTP 200 | Notion DB 336a59b7-e7b2-812f-8011-fa4a47f348bd total records 95\nHTTP 200 | Notion DB 36ca59b7-e7b2-8196-927a-fa43d2e461c0 page 1 | records 3\nHTTP 200 | Notion DB 36ca59b7-e7b2-8196-927a-fa43d2e461c0 total records 3\nHTTP 200 | Notion DB 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 page 1 | records 18\nHTTP 200 | Notion DB 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 total records 18\nHTTP 200 | Notion DB 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 page 1 | records 18\nHTTP 200 | Notion DB 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 total records 18\nHTTP 200 | Create Notion page in 36ca59b7-e7b2-8196-927a-fa43d2e461c0 | records 1\nHTTP 200 | Create Notion page in 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 | records 1\nHTTP 200 | Create Notion page in 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 | records 1\nHTTP 200 | Create Notion page in 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 | records 1\nHTTP 200 | Create Notion page in 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 | records 1\nHTTP 200 | Create Notion page in 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 | records 1\nHTTP 200 | Create Notion page in 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 | records 1\nHTTP 200 | Create Notion page in 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 | records 1\nHTTP 200 | Create Notion page in 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 | records 1\nHTTP 200 | Create Notion page in 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 | records 1\nHTTP 200 | Create Notion page in 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 | records 1\nHTTP 200 | Create Notion page in 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 | records 1\nHTTP 200…",
-        "schedule": "20 8 * * 1",
         "category": "System"
       },
       {
@@ -468,89 +418,9 @@
         "name": "Billing Auto-Brief Generator",
         "enabled": true,
         "status": "ok",
-        "lastRunAt": "2026-11-28T03:20:00.015Z",
+        "lastRunAt": "2026-11-30T14:20:00.023Z",
         "lastError": null,
         "schedule": "20 8,13,18,21 * * 1-5",
-        "category": "Delivery"
-      },
-      {
-        "id": "35fc94ad",
-        "name": "Weekly Roadmap Digest",
-        "enabled": true,
-        "status": "ok",
-        "lastRunAt": "2026-11-23T14:25:00.015Z",
-        "lastError": null,
-        "schedule": "25 8 * * 1",
-        "category": "Intelligence"
-      },
-      {
-        "id": "afc5c57b",
-        "name": "Onboarding Digest Cleanup Run",
-        "enabled": true,
-        "status": "ok",
-        "lastRunAt": "2026-11-27T14:27:00.015Z",
-        "lastError": "SUCCESS — raw exit code: 0\n\nExact final counts:\n- Transcripts found: 0\n- Onboarding calls: 0 total, 0 new\n- New calls processed: 0",
-        "schedule": "27 8 * * 1-5",
-        "category": "Intelligence"
-      },
-      {
-        "id": "6af65023",
-        "name": "Onboarding Brief Coverage Guard",
-        "enabled": true,
-        "status": "ok",
-        "lastRunAt": "2026-11-28T03:35:00.015Z",
-        "lastError": null,
-        "schedule": "35 8,13,18,21 * * 1-5",
-        "category": "System"
-      },
-      {
-        "id": "694a91b3",
-        "name": "Bookings Pacing Refresh",
-        "enabled": true,
-        "status": "ok",
-        "lastRunAt": "2026-11-27T23:35:08.005Z",
-        "lastError": null,
-        "schedule": "33 14,19,23 * * 1-5",
-        "category": "Delivery"
-      },
-      {
-        "id": "f1a646d6",
-        "name": "Cloudflare Weekly Seat Cleanup",
-        "enabled": true,
-        "status": "ok",
-        "lastRunAt": "2026-11-23T14:40:00.015Z",
-        "lastError": null,
-        "schedule": "40 8 * * 1",
-        "category": "System"
-      },
-      {
-        "id": "4530a7d8",
-        "name": "Twice-Daily Consolidated Operations Digest",
-        "enabled": true,
-        "status": "ok",
-        "lastRunAt": "2026-11-29T23:00:00.016Z",
-        "lastError": null,
-        "schedule": "0 9,17 * * *",
-        "category": "System"
-      },
-      {
-        "id": "782903ab",
-        "name": "Onboarding Digest Cleanup Run 2",
-        "enabled": true,
-        "status": "ok",
-        "lastRunAt": "2026-11-27T15:23:00.016Z",
-        "lastError": "SUCCESS — raw exit code: 0\n\nFinal counts:\n- Transcripts found: 0\n- Onboarding calls: 0 total, 0 new\n- Calls processed: 0",
-        "schedule": "23 9 * * 1-5",
-        "category": "Intelligence"
-      },
-      {
-        "id": "12f0d64a",
-        "name": "Ops Command Center — Daily Snapshot",
-        "enabled": true,
-        "status": "ok",
-        "lastRunAt": "2026-11-27T18:07:00.015Z",
-        "lastError": null,
-        "schedule": "7 12 * * 1-5",
         "category": "Delivery"
       },
       {
@@ -572,6 +442,26 @@
         "lastError": null,
         "schedule": "32 13 * * 1-5",
         "category": "System"
+      },
+      {
+        "id": "6af65023",
+        "name": "Onboarding Brief Coverage Guard",
+        "enabled": true,
+        "status": "ok",
+        "lastRunAt": "2026-11-30T14:35:00.015Z",
+        "lastError": null,
+        "schedule": "35 8,13,18,21 * * 1-5",
+        "category": "System"
+      },
+      {
+        "id": "694a91b3",
+        "name": "Bookings Pacing Refresh",
+        "enabled": true,
+        "status": "ok",
+        "lastRunAt": "2026-11-30T14:35:08.081Z",
+        "lastError": null,
+        "schedule": "33 14,19,23 * * 1-5",
+        "category": "Delivery"
       },
       {
         "id": "6216fa3b",
@@ -634,6 +524,16 @@
         "category": "Intelligence"
       },
       {
+        "id": "4530a7d8",
+        "name": "Twice-Daily Consolidated Operations Digest",
+        "enabled": true,
+        "status": "ok",
+        "lastRunAt": "2026-11-30T15:00:00.018Z",
+        "lastError": null,
+        "schedule": "0 9,17 * * *",
+        "category": "System"
+      },
+      {
         "id": "f38a183a",
         "name": "Onboarding Intelligence Brief — Monday 5 PM CT",
         "enabled": true,
@@ -679,7 +579,7 @@
         "enabled": true,
         "status": "false_green_diagnostic_failure",
         "lastRunAt": "2026-11-30T09:04:00.022Z",
-        "lastError": "NIGHTLY_WORK_FAILED\n\nAll 12 required commands exited `0`; prevalidation assertions and self-improvement indexing passed. Implemented BI-556–558 with direct fixture verification.\n\nFinal validator exited `1`:\n\n```json\n{\n  \"ok\": false,\n  \"error\": \"evidence validation failed\",\n  \"evidenceErrors\": [\n    \"X monitor produced zero items because every configured source failed; current source-linked improvements cannot be validated\",\n    \"xHighlights must contain at least one source-linked item unless x_ideas.out proves a successful zero-item monitor run\"\n  ]\n}\n```\n\nAll 15 X sources returned `HTTP 402 Payment Required: credits depleted`. No prior-day artifacts were reused.",
+        "lastError": "NIGHTLY_WORK_FAILED\n\nAll 12 required commands exited `0`. BI-559–561 refreshed current Loop 1 status, replaced stale cron rows, and documented the three-job collision group. Handoff date/preflight assertions passed; index exited `0`.\n\nValidator exited `1`:\n\n```json\n{\n  \"ok\": false,\n  \"error\": \"evidence validation failed\",\n  \"evidenceErrors\": [\n    \"X monitor produced zero items because every configured source failed; current source-linked improvements cannot be validated\",\n    \"xHighlights must contain at least one source-linked item unless x_ideas.out proves a successful zero-item monitor run\"\n  ]\n}\n```\n\nAll 15 X sources returned `HTTP 402 Payment Required: credits depleted`. No prior-day artifacts were reused.",
         "schedule": "4 3 * * *",
         "category": "System"
       },
@@ -744,6 +644,56 @@
         "category": "System"
       },
       {
+        "id": "b31d4f94",
+        "name": "Ops Command Center Morning Refresh",
+        "enabled": true,
+        "status": "ok",
+        "lastRunAt": "2026-11-30T12:45:00.017Z",
+        "lastError": null,
+        "schedule": "45 6 * * 1-5",
+        "category": "Delivery"
+      },
+      {
+        "id": "848dd2e6",
+        "name": "Kaia Pipeline Health Check",
+        "enabled": true,
+        "status": "ok",
+        "lastRunAt": "2026-11-30T13:30:00.015Z",
+        "lastError": null,
+        "schedule": "30 7 * * 1-5",
+        "category": "Intelligence"
+      },
+      {
+        "id": "9e362558",
+        "name": "Daily Cron Health Check",
+        "enabled": true,
+        "status": "ok",
+        "lastRunAt": "2026-11-30T14:12:00.017Z",
+        "lastError": null,
+        "schedule": "12 8 * * 1-5",
+        "category": "System"
+      },
+      {
+        "id": "afc5c57b",
+        "name": "Onboarding Digest Cleanup Run",
+        "enabled": true,
+        "status": "ok",
+        "lastRunAt": "2026-11-30T14:27:00.016Z",
+        "lastError": "SUCCESS — raw exit code: 0\n\nExact final counts:\n- Transcripts found: 0\n- Onboarding calls: 0 total, 0 new\n- New calls processed: 0",
+        "schedule": "27 8 * * 1-5",
+        "category": "Intelligence"
+      },
+      {
+        "id": "782903ab",
+        "name": "Onboarding Digest Cleanup Run 2",
+        "enabled": true,
+        "status": "ok",
+        "lastRunAt": "2026-11-30T15:23:00.016Z",
+        "lastError": "SUCCESS — raw exit code: 0\n\nFinal counts:\n- Transcripts found: 0\n- Onboarding calls: 0 total, 0 new\n- Calls processed: 0",
+        "schedule": "23 9 * * 1-5",
+        "category": "Intelligence"
+      },
+      {
         "id": "975c5f7e",
         "name": "Weekly New Rev.io onboarding forecast brief",
         "enabled": true,
@@ -759,7 +709,7 @@
         "enabled": true,
         "status": "ok",
         "lastRunAt": "2026-11-30T12:18:00.016Z",
-        "lastError": "ConnectWise faces a critical ScreenConnect exploit targeting MSP technician PCs: <https://thehackernews.com/2026/11/hackers-exploit-critical-screenconnect.html>. Kaseya launched first-party MCP servers, prebuilt skills, and a unified cyber-resilience portal: <https://www.technewshub.co.uk/post/kaseya-expands-it-management-platform-with-first-party-mcp-servers-pre-built-skills-and-unified-cy>. SecuVeo introduced client-based pricing with unlimited users and reports plus HaloPSA integration: <https://securitybrief.news/story/secuveo-launches-security-review-platform-for-msps>. The full 17-item brief was emailed to the distribution list.",
+        "lastError": "The full 15-item brief was emailed to the distribution list. Top signal: attackers are exploiting a patched critical ScreenConnect flaw targeting MSP servers <https://www.realinfosec.net/news/hackers-exploit-critical-screenconnect-flaw-to-hijack-msp-technician-pcs-without-warning-2da724>. Kaseya opened its IT-management platform to external AI agents, while 48% of surveyed MSPs identified AI and automation as customers’ leading IT need <https://www.channelpartner.de/article/4253049/kaseya-offnet-it-management-plattform-fur-externe-ki-agenten.html>. Meanwhile, 74% of MSP webinar respondents named customer resistance to added security spending as their biggest obstacle <https://wisevoter.com/world/2026/11/26/msps-struggle-customer-security-budgets>.",
         "schedule": "18 6 * * 1,3,5",
         "category": "Intelligence"
       },
@@ -842,50 +792,60 @@
         "lastError": null,
         "schedule": "16 4 * * 0",
         "category": "Infrastructure"
+      },
+      {
+        "id": "cc85c724",
+        "name": "Monday Week Ahead Brief",
+        "enabled": true,
+        "status": "ok",
+        "lastRunAt": "2026-11-30T13:05:00.020Z",
+        "lastError": null,
+        "schedule": "5 7 * * 1",
+        "category": "Delivery"
+      },
+      {
+        "id": "13e36df8",
+        "name": "Kaia Intelligence Pipeline (Monday — 3-day window)",
+        "enabled": true,
+        "status": "ok",
+        "lastRunAt": "2026-11-30T13:21:00.017Z",
+        "lastError": "Kaia pipeline completed successfully (exit 0). No new recordings.",
+        "schedule": "21 7 * * 1",
+        "category": "Intelligence"
+      },
+      {
+        "id": "2b945e1f",
+        "name": "Weekly New Rev.io Onboarding Snapshot Ledger + Deck",
+        "enabled": true,
+        "status": "false_green_diagnostic_failure",
+        "lastRunAt": "2026-11-30T14:20:00.015Z",
+        "lastError": "ERROR:\nHTTP 200 | Notion DB dba0a0aa-c29e-42d7-ac7e-968e0245f4c4 page 1 | records 100\nHTTP 200 | Notion DB dba0a0aa-c29e-42d7-ac7e-968e0245f4c4 page 2 | records 100\nHTTP 200 | Notion DB dba0a0aa-c29e-42d7-ac7e-968e0245f4c4 page 3 | records 100\nHTTP 200 | Notion DB dba0a0aa-c29e-42d7-ac7e-968e0245f4c4 page 4 | records 32\nHTTP 200 | Notion DB dba0a0aa-c29e-42d7-ac7e-968e0245f4c4 total records 332\nHTTP 200 | Notion DB 336a59b7-e7b2-812f-8011-fa4a47f348bd page 1 | records 95\nHTTP 200 | Notion DB 336a59b7-e7b2-812f-8011-fa4a47f348bd total records 95\nHTTP 200 | Notion DB 36ca59b7-e7b2-8196-927a-fa43d2e461c0 page 1 | records 3\nHTTP 200 | Notion DB 36ca59b7-e7b2-8196-927a-fa43d2e461c0 total records 3\nHTTP 200 | Notion DB 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 page 1 | records 18\nHTTP 200 | Notion DB 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 total records 18\nHTTP 200 | Notion DB 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 page 1 | records 18\nHTTP 200 | Notion DB 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 total records 18\nHTTP 200 | Create Notion page in 36ca59b7-e7b2-8196-927a-fa43d2e461c0 | records 1\nHTTP 200 | Create Notion page in 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 | records 1\nHTTP 200 | Create Notion page in 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 | records 1\nHTTP 200 | Create Notion page in 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 | records 1\nHTTP 200 | Create Notion page in 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 | records 1\nHTTP 200 | Create Notion page in 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 | records 1\nHTTP 200 | Create Notion page in 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 | records 1\nHTTP 200 | Create Notion page in 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 | records 1\nHTTP 200 | Create Notion page in 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 | records 1\nHTTP 200 | Create Notion page in 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 | records 1\nHTTP 200 | Create Notion page in 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 | records 1\nHTTP 200 | Create Notion page in 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 | records 1\nHTTP 200…",
+        "schedule": "20 8 * * 1",
+        "category": "System"
+      },
+      {
+        "id": "35fc94ad",
+        "name": "Weekly Roadmap Digest",
+        "enabled": true,
+        "status": "ok",
+        "lastRunAt": "2026-11-30T14:25:00.016Z",
+        "lastError": null,
+        "schedule": "25 8 * * 1",
+        "category": "Intelligence"
+      },
+      {
+        "id": "f1a646d6",
+        "name": "Cloudflare Weekly Seat Cleanup",
+        "enabled": true,
+        "status": "ok",
+        "lastRunAt": "2026-11-30T14:40:00.014Z",
+        "lastError": null,
+        "schedule": "40 8 * * 1",
+        "category": "System"
       }
     ],
     "byCategory": {
       "Delivery": [
-        {
-          "id": "b31d4f94",
-          "name": "Ops Command Center Morning Refresh",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-11-27T12:45:00.016Z",
-          "lastError": null,
-          "schedule": "45 6 * * 1-5",
-          "category": "Delivery"
-        },
-        {
-          "id": "cc85c724",
-          "name": "Monday Week Ahead Brief",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-11-23T13:05:00.015Z",
-          "lastError": null,
-          "schedule": "5 7 * * 1",
-          "category": "Delivery"
-        },
-        {
-          "id": "c763deb2",
-          "name": "Billing Auto-Brief Generator",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-11-28T03:20:00.015Z",
-          "lastError": null,
-          "schedule": "20 8,13,18,21 * * 1-5",
-          "category": "Delivery"
-        },
-        {
-          "id": "694a91b3",
-          "name": "Bookings Pacing Refresh",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-11-27T23:35:08.005Z",
-          "lastError": null,
-          "schedule": "33 14,19,23 * * 1-5",
-          "category": "Delivery"
-        },
         {
           "id": "12f0d64a",
           "name": "Ops Command Center — Daily Snapshot",
@@ -897,6 +857,26 @@
           "category": "Delivery"
         },
         {
+          "id": "c763deb2",
+          "name": "Billing Auto-Brief Generator",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-11-30T14:20:00.023Z",
+          "lastError": null,
+          "schedule": "20 8,13,18,21 * * 1-5",
+          "category": "Delivery"
+        },
+        {
+          "id": "694a91b3",
+          "name": "Bookings Pacing Refresh",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-11-30T14:35:08.081Z",
+          "lastError": null,
+          "schedule": "33 14,19,23 * * 1-5",
+          "category": "Delivery"
+        },
+        {
           "id": "82b4e119",
           "name": "daily-sales-snapshot",
           "enabled": true,
@@ -904,6 +884,16 @@
           "lastRunAt": "2026-11-27T20:02:00.015Z",
           "lastError": null,
           "schedule": "2 14 * * 1-5",
+          "category": "Delivery"
+        },
+        {
+          "id": "b31d4f94",
+          "name": "Ops Command Center Morning Refresh",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-11-30T12:45:00.017Z",
+          "lastError": null,
+          "schedule": "45 6 * * 1-5",
           "category": "Delivery"
         },
         {
@@ -945,15 +935,35 @@
           "lastError": null,
           "schedule": "56 17 * * 0,6",
           "category": "Delivery"
+        },
+        {
+          "id": "cc85c724",
+          "name": "Monday Week Ahead Brief",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-11-30T13:05:00.020Z",
+          "lastError": null,
+          "schedule": "5 7 * * 1",
+          "category": "Delivery"
         }
       ],
       "System": [
+        {
+          "id": "e31a2ae9",
+          "name": "New Rev.io minimum transition response watcher",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-11-30T18:00:08.568Z",
+          "lastError": null,
+          "schedule": "*/30 8-20 * * 1-5",
+          "category": "System"
+        },
         {
           "id": "8bd20462",
           "name": "Local Infrastructure Watchdog — hourly fallback",
           "enabled": true,
           "status": "ok",
-          "lastRunAt": "2026-11-30T11:55:13.724Z",
+          "lastRunAt": "2026-11-30T17:55:13.816Z",
           "lastError": null,
           "schedule": "every",
           "category": "System"
@@ -963,29 +973,9 @@
           "name": "heartbeat-main",
           "enabled": true,
           "status": "skipped",
-          "lastRunAt": "2026-11-30T11:55:54.817Z",
-          "lastError": "heartbeat skipped: quiet-hours",
+          "lastRunAt": "2026-11-30T17:55:57.302Z",
+          "lastError": "heartbeat skipped: empty-heartbeat-file",
           "schedule": "every",
-          "category": "System"
-        },
-        {
-          "id": "e31a2ae9",
-          "name": "New Rev.io minimum transition response watcher",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-11-28T02:30:08.562Z",
-          "lastError": null,
-          "schedule": "*/30 8-20 * * 1-5",
-          "category": "System"
-        },
-        {
-          "id": "9e362558",
-          "name": "Daily Cron Health Check",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-11-27T14:12:00.015Z",
-          "lastError": null,
-          "schedule": "12 8 * * 1-5",
           "category": "System"
         },
         {
@@ -993,49 +983,9 @@
           "name": "New Rev.io Auto-Brief Generator",
           "enabled": true,
           "status": "ok",
-          "lastRunAt": "2026-11-28T03:15:00.017Z",
+          "lastRunAt": "2026-11-30T14:15:00.016Z",
           "lastError": "NO_REPLY",
           "schedule": "15 8,13,18,21 * * 1-5",
-          "category": "System"
-        },
-        {
-          "id": "2b945e1f",
-          "name": "Weekly New Rev.io Onboarding Snapshot Ledger + Deck",
-          "enabled": true,
-          "status": "false_green_diagnostic_failure",
-          "lastRunAt": "2026-11-23T14:20:00.016Z",
-          "lastError": "ERROR:\nHTTP 200 | Notion DB dba0a0aa-c29e-42d7-ac7e-968e0245f4c4 page 1 | records 100\nHTTP 200 | Notion DB dba0a0aa-c29e-42d7-ac7e-968e0245f4c4 page 2 | records 100\nHTTP 200 | Notion DB dba0a0aa-c29e-42d7-ac7e-968e0245f4c4 page 3 | records 100\nHTTP 200 | Notion DB dba0a0aa-c29e-42d7-ac7e-968e0245f4c4 page 4 | records 32\nHTTP 200 | Notion DB dba0a0aa-c29e-42d7-ac7e-968e0245f4c4 total records 332\nHTTP 200 | Notion DB 336a59b7-e7b2-812f-8011-fa4a47f348bd page 1 | records 95\nHTTP 200 | Notion DB 336a59b7-e7b2-812f-8011-fa4a47f348bd total records 95\nHTTP 200 | Notion DB 36ca59b7-e7b2-8196-927a-fa43d2e461c0 page 1 | records 3\nHTTP 200 | Notion DB 36ca59b7-e7b2-8196-927a-fa43d2e461c0 total records 3\nHTTP 200 | Notion DB 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 page 1 | records 18\nHTTP 200 | Notion DB 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 total records 18\nHTTP 200 | Notion DB 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 page 1 | records 18\nHTTP 200 | Notion DB 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 total records 18\nHTTP 200 | Create Notion page in 36ca59b7-e7b2-8196-927a-fa43d2e461c0 | records 1\nHTTP 200 | Create Notion page in 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 | records 1\nHTTP 200 | Create Notion page in 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 | records 1\nHTTP 200 | Create Notion page in 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 | records 1\nHTTP 200 | Create Notion page in 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 | records 1\nHTTP 200 | Create Notion page in 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 | records 1\nHTTP 200 | Create Notion page in 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 | records 1\nHTTP 200 | Create Notion page in 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 | records 1\nHTTP 200 | Create Notion page in 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 | records 1\nHTTP 200 | Create Notion page in 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 | records 1\nHTTP 200 | Create Notion page in 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 | records 1\nHTTP 200 | Create Notion page in 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 | records 1\nHTTP 200…",
-          "schedule": "20 8 * * 1",
-          "category": "System"
-        },
-        {
-          "id": "6af65023",
-          "name": "Onboarding Brief Coverage Guard",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-11-28T03:35:00.015Z",
-          "lastError": null,
-          "schedule": "35 8,13,18,21 * * 1-5",
-          "category": "System"
-        },
-        {
-          "id": "f1a646d6",
-          "name": "Cloudflare Weekly Seat Cleanup",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-11-23T14:40:00.015Z",
-          "lastError": null,
-          "schedule": "40 8 * * 1",
-          "category": "System"
-        },
-        {
-          "id": "4530a7d8",
-          "name": "Twice-Daily Consolidated Operations Digest",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-11-29T23:00:00.016Z",
-          "lastError": null,
-          "schedule": "0 9,17 * * *",
           "category": "System"
         },
         {
@@ -1049,6 +999,16 @@
           "category": "System"
         },
         {
+          "id": "6af65023",
+          "name": "Onboarding Brief Coverage Guard",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-11-30T14:35:00.015Z",
+          "lastError": null,
+          "schedule": "35 8,13,18,21 * * 1-5",
+          "category": "System"
+        },
+        {
           "id": "6216fa3b",
           "name": "Prospecting Pipeline Health Check",
           "enabled": true,
@@ -1056,6 +1016,16 @@
           "lastRunAt": "2026-11-27T19:36:00.013Z",
           "lastError": "HEALTHY",
           "schedule": "36 13 * * 1-5",
+          "category": "System"
+        },
+        {
+          "id": "4530a7d8",
+          "name": "Twice-Daily Consolidated Operations Digest",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-11-30T15:00:00.018Z",
+          "lastError": null,
+          "schedule": "0 9,17 * * *",
           "category": "System"
         },
         {
@@ -1104,7 +1074,7 @@
           "enabled": true,
           "status": "false_green_diagnostic_failure",
           "lastRunAt": "2026-11-30T09:04:00.022Z",
-          "lastError": "NIGHTLY_WORK_FAILED\n\nAll 12 required commands exited `0`; prevalidation assertions and self-improvement indexing passed. Implemented BI-556–558 with direct fixture verification.\n\nFinal validator exited `1`:\n\n```json\n{\n  \"ok\": false,\n  \"error\": \"evidence validation failed\",\n  \"evidenceErrors\": [\n    \"X monitor produced zero items because every configured source failed; current source-linked improvements cannot be validated\",\n    \"xHighlights must contain at least one source-linked item unless x_ideas.out proves a successful zero-item monitor run\"\n  ]\n}\n```\n\nAll 15 X sources returned `HTTP 402 Payment Required: credits depleted`. No prior-day artifacts were reused.",
+          "lastError": "NIGHTLY_WORK_FAILED\n\nAll 12 required commands exited `0`. BI-559–561 refreshed current Loop 1 status, replaced stale cron rows, and documented the three-job collision group. Handoff date/preflight assertions passed; index exited `0`.\n\nValidator exited `1`:\n\n```json\n{\n  \"ok\": false,\n  \"error\": \"evidence validation failed\",\n  \"evidenceErrors\": [\n    \"X monitor produced zero items because every configured source failed; current source-linked improvements cannot be validated\",\n    \"xHighlights must contain at least one source-linked item unless x_ideas.out proves a successful zero-item monitor run\"\n  ]\n}\n```\n\nAll 15 X sources returned `HTTP 402 Payment Required: credits depleted`. No prior-day artifacts were reused.",
           "schedule": "4 3 * * *",
           "category": "System"
         },
@@ -1149,6 +1119,16 @@
           "category": "System"
         },
         {
+          "id": "9e362558",
+          "name": "Daily Cron Health Check",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-11-30T14:12:00.017Z",
+          "lastError": null,
+          "schedule": "12 8 * * 1-5",
+          "category": "System"
+        },
+        {
           "id": "975c5f7e",
           "name": "Weekly New Rev.io onboarding forecast brief",
           "enabled": true,
@@ -1167,6 +1147,26 @@
           "lastError": null,
           "schedule": "every",
           "category": "System"
+        },
+        {
+          "id": "2b945e1f",
+          "name": "Weekly New Rev.io Onboarding Snapshot Ledger + Deck",
+          "enabled": true,
+          "status": "false_green_diagnostic_failure",
+          "lastRunAt": "2026-11-30T14:20:00.015Z",
+          "lastError": "ERROR:\nHTTP 200 | Notion DB dba0a0aa-c29e-42d7-ac7e-968e0245f4c4 page 1 | records 100\nHTTP 200 | Notion DB dba0a0aa-c29e-42d7-ac7e-968e0245f4c4 page 2 | records 100\nHTTP 200 | Notion DB dba0a0aa-c29e-42d7-ac7e-968e0245f4c4 page 3 | records 100\nHTTP 200 | Notion DB dba0a0aa-c29e-42d7-ac7e-968e0245f4c4 page 4 | records 32\nHTTP 200 | Notion DB dba0a0aa-c29e-42d7-ac7e-968e0245f4c4 total records 332\nHTTP 200 | Notion DB 336a59b7-e7b2-812f-8011-fa4a47f348bd page 1 | records 95\nHTTP 200 | Notion DB 336a59b7-e7b2-812f-8011-fa4a47f348bd total records 95\nHTTP 200 | Notion DB 36ca59b7-e7b2-8196-927a-fa43d2e461c0 page 1 | records 3\nHTTP 200 | Notion DB 36ca59b7-e7b2-8196-927a-fa43d2e461c0 total records 3\nHTTP 200 | Notion DB 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 page 1 | records 18\nHTTP 200 | Notion DB 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 total records 18\nHTTP 200 | Notion DB 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 page 1 | records 18\nHTTP 200 | Notion DB 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 total records 18\nHTTP 200 | Create Notion page in 36ca59b7-e7b2-8196-927a-fa43d2e461c0 | records 1\nHTTP 200 | Create Notion page in 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 | records 1\nHTTP 200 | Create Notion page in 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 | records 1\nHTTP 200 | Create Notion page in 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 | records 1\nHTTP 200 | Create Notion page in 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 | records 1\nHTTP 200 | Create Notion page in 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 | records 1\nHTTP 200 | Create Notion page in 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 | records 1\nHTTP 200 | Create Notion page in 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 | records 1\nHTTP 200 | Create Notion page in 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 | records 1\nHTTP 200 | Create Notion page in 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 | records 1\nHTTP 200 | Create Notion page in 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 | records 1\nHTTP 200 | Create Notion page in 36ca59b7-e7b2-81b0-ae7f-ce62ac1fc872 | records 1\nHTTP 200…",
+          "schedule": "20 8 * * 1",
+          "category": "System"
+        },
+        {
+          "id": "f1a646d6",
+          "name": "Cloudflare Weekly Seat Cleanup",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-11-30T14:40:00.014Z",
+          "lastError": null,
+          "schedule": "40 8 * * 1",
+          "category": "System"
         }
       ],
       "Infrastructure": [
@@ -1175,7 +1175,7 @@
           "name": "Outreach Token Auto-Refresh",
           "enabled": true,
           "status": "ok",
-          "lastRunAt": "2026-11-30T11:55:37.823Z",
+          "lastRunAt": "2026-11-30T17:55:37.908Z",
           "lastError": null,
           "schedule": "every",
           "category": "Infrastructure"
@@ -1212,56 +1212,6 @@
         }
       ],
       "Intelligence": [
-        {
-          "id": "13e36df8",
-          "name": "Kaia Intelligence Pipeline (Monday — 3-day window)",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-11-23T13:21:00.019Z",
-          "lastError": "Kaia intelligence pipeline succeeded (`DONE`, exit code 0).\n\n- Calls analyzed: 4 T1 + 6 T2\n- Notion rows: 10\n- Analysis: 10 succeeded, 0 failed\n- Discord posts: Product ✓ | GTM ✓",
-          "schedule": "21 7 * * 1",
-          "category": "Intelligence"
-        },
-        {
-          "id": "848dd2e6",
-          "name": "Kaia Pipeline Health Check",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-11-27T13:30:00.016Z",
-          "lastError": null,
-          "schedule": "30 7 * * 1-5",
-          "category": "Intelligence"
-        },
-        {
-          "id": "35fc94ad",
-          "name": "Weekly Roadmap Digest",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-11-23T14:25:00.015Z",
-          "lastError": null,
-          "schedule": "25 8 * * 1",
-          "category": "Intelligence"
-        },
-        {
-          "id": "afc5c57b",
-          "name": "Onboarding Digest Cleanup Run",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-11-27T14:27:00.015Z",
-          "lastError": "SUCCESS — raw exit code: 0\n\nExact final counts:\n- Transcripts found: 0\n- Onboarding calls: 0 total, 0 new\n- New calls processed: 0",
-          "schedule": "27 8 * * 1-5",
-          "category": "Intelligence"
-        },
-        {
-          "id": "782903ab",
-          "name": "Onboarding Digest Cleanup Run 2",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-11-27T15:23:00.016Z",
-          "lastError": "SUCCESS — raw exit code: 0\n\nFinal counts:\n- Transcripts found: 0\n- Onboarding calls: 0 total, 0 new\n- Calls processed: 0",
-          "schedule": "23 9 * * 1-5",
-          "category": "Intelligence"
-        },
         {
           "id": "4e1d90e2",
           "name": "Prospecting Call Analyzer",
@@ -1313,12 +1263,42 @@
           "category": "Intelligence"
         },
         {
+          "id": "848dd2e6",
+          "name": "Kaia Pipeline Health Check",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-11-30T13:30:00.015Z",
+          "lastError": null,
+          "schedule": "30 7 * * 1-5",
+          "category": "Intelligence"
+        },
+        {
+          "id": "afc5c57b",
+          "name": "Onboarding Digest Cleanup Run",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-11-30T14:27:00.016Z",
+          "lastError": "SUCCESS — raw exit code: 0\n\nExact final counts:\n- Transcripts found: 0\n- Onboarding calls: 0 total, 0 new\n- New calls processed: 0",
+          "schedule": "27 8 * * 1-5",
+          "category": "Intelligence"
+        },
+        {
+          "id": "782903ab",
+          "name": "Onboarding Digest Cleanup Run 2",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-11-30T15:23:00.016Z",
+          "lastError": "SUCCESS — raw exit code: 0\n\nFinal counts:\n- Transcripts found: 0\n- Onboarding calls: 0 total, 0 new\n- Calls processed: 0",
+          "schedule": "23 9 * * 1-5",
+          "category": "Intelligence"
+        },
+        {
           "id": "c8d20948",
           "name": "MSP Competitor Intelligence Brief",
           "enabled": true,
           "status": "ok",
           "lastRunAt": "2026-11-30T12:18:00.016Z",
-          "lastError": "ConnectWise faces a critical ScreenConnect exploit targeting MSP technician PCs: <https://thehackernews.com/2026/11/hackers-exploit-critical-screenconnect.html>. Kaseya launched first-party MCP servers, prebuilt skills, and a unified cyber-resilience portal: <https://www.technewshub.co.uk/post/kaseya-expands-it-management-platform-with-first-party-mcp-servers-pre-built-skills-and-unified-cy>. SecuVeo introduced client-based pricing with unlimited users and reports plus HaloPSA integration: <https://securitybrief.news/story/secuveo-launches-security-review-platform-for-msps>. The full 17-item brief was emailed to the distribution list.",
+          "lastError": "The full 15-item brief was emailed to the distribution list. Top signal: attackers are exploiting a patched critical ScreenConnect flaw targeting MSP servers <https://www.realinfosec.net/news/hackers-exploit-critical-screenconnect-flaw-to-hijack-msp-technician-pcs-without-warning-2da724>. Kaseya opened its IT-management platform to external AI agents, while 48% of surveyed MSPs identified AI and automation as customers’ leading IT need <https://www.channelpartner.de/article/4253049/kaseya-offnet-it-management-plattform-fur-externe-ki-agenten.html>. Meanwhile, 74% of MSP webinar respondents named customer resistance to added security spending as their biggest obstacle <https://wisevoter.com/world/2026/11/26/msps-struggle-customer-security-budgets>.",
           "schedule": "18 6 * * 1,3,5",
           "category": "Intelligence"
         },
@@ -1341,10 +1321,30 @@
           "lastError": null,
           "schedule": "11 3 * * 0",
           "category": "Intelligence"
+        },
+        {
+          "id": "13e36df8",
+          "name": "Kaia Intelligence Pipeline (Monday — 3-day window)",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-11-30T13:21:00.017Z",
+          "lastError": "Kaia pipeline completed successfully (exit 0). No new recordings.",
+          "schedule": "21 7 * * 1",
+          "category": "Intelligence"
+        },
+        {
+          "id": "35fc94ad",
+          "name": "Weekly Roadmap Digest",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-11-30T14:25:00.016Z",
+          "lastError": null,
+          "schedule": "25 8 * * 1",
+          "category": "Intelligence"
         }
       ]
     },
-    "lastUpdated": "2026-11-30T12:45:13.173Z"
+    "lastUpdated": "2026-11-30T18:07:20.879Z"
   },
   "competitorIntel": {
     "topCompetitors": [
@@ -1439,17 +1439,17 @@
     "lossCount": 174,
     "totalTier1": 602,
     "generatedAt": "2026-11-27T20:07:18.374Z",
-    "lastUpdated": "2026-11-30T12:45:13.173Z"
+    "lastUpdated": "2026-11-30T18:07:20.880Z"
   },
   "dealBriefs": {
-    "lastPsaRun": "2026-11-28T03:15:07.449Z",
+    "lastPsaRun": "2026-11-30T14:15:10.040Z",
     "lastPsaCount": 1,
-    "lastBillingRun": "2026-11-28T03:20:10.518Z",
+    "lastBillingRun": "2026-11-30T14:20:09.670Z",
     "totalPsaProcessed": 114,
     "totalBillingProcessed": 15,
-    "psaStatus": "stale",
-    "billingStatus": "stale",
-    "lastUpdated": "2026-11-30T12:45:13.174Z"
+    "psaStatus": "fresh",
+    "billingStatus": "fresh",
+    "lastUpdated": "2026-11-30T18:07:20.880Z"
   },
   "marketProduct": {
     "mspLastRun": "2026-11-30T12:18:49.812Z",
@@ -1461,6 +1461,6 @@
       "topCompetitor": "QuickBooks",
       "topCompetitorCount": 409
     },
-    "lastUpdated": "2026-11-30T12:45:13.174Z"
+    "lastUpdated": "2026-11-30T18:07:20.880Z"
   }
 }
