@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated": "2026-12-10T12:45:03.772Z",
+    "generated": "2026-12-10T18:07:03.980Z",
     "status": "LIVE",
     "builder": "ops-snapshot-builder.js v2"
   },
@@ -69,37 +69,37 @@
     ],
     "meetingCount": 6,
     "vipEmails": [],
-    "generatedAt": "2026-12-10T12:45:04.118Z",
-    "lastUpdated": "2026-12-10T12:45:04.118Z"
+    "generatedAt": "2026-12-10T18:07:04.571Z",
+    "lastUpdated": "2026-12-10T18:07:04.571Z"
   },
   "pipeline": {
-    "openPipelineMrr": 196175,
-    "openDeals": 70,
-    "weightedMrr": 88279,
-    "closingThisMonth": 70,
-    "closingThisMonthMrr": 196175,
-    "avgDealMrr": 2803,
-    "winRateMtd": 0.2,
+    "openPipelineMrr": 197068,
+    "openDeals": 74,
+    "weightedMrr": 88681,
+    "closingThisMonth": 74,
+    "closingThisMonthMrr": 197068,
+    "avgDealMrr": 2663,
+    "winRateMtd": 0.19047619047619047,
     "stageBreakdown": [
       {
         "stage": "3 - Initial Product Demo",
-        "count": 20,
-        "mrr": 94110
+        "count": 19,
+        "mrr": 92850
       },
       {
         "stage": "2 - Discovery Completed",
-        "count": 20,
-        "mrr": 59096
+        "count": 23,
+        "mrr": 59246
       },
       {
         "stage": "1- Discovery Scheduled",
-        "count": 14,
-        "mrr": 24352
+        "count": 16,
+        "mrr": 26352
       },
       {
         "stage": "4 - Proposal Sent",
         "count": 8,
-        "mrr": 14235
+        "mrr": 14238
       },
       {
         "stage": "5 - Product / Contract Validated",
@@ -120,7 +120,7 @@
       "daysRemaining": 21,
       "requiredDailyRunRate": 3428,
       "wonCount": 4,
-      "lastUpdated": "2026-12-10T12:45:05.479Z"
+      "lastUpdated": "2026-12-10T18:07:06.187Z"
     },
     "recentWins": [
       {
@@ -203,7 +203,7 @@
         "winRate": null
       }
     ],
-    "lastUpdated": "2026-12-10T12:45:05.479Z"
+    "lastUpdated": "2026-12-10T18:07:06.188Z"
   },
   "callIntelligence": {
     "callsThisWeek": 100,
@@ -218,53 +218,53 @@
     ],
     "recentCalls": [
       {
-        "title": "Jake Borah - Kevin Schleinitz",
-        "date": "2026-12-09",
+        "title": "Katerra Stephenson Greenwood - Scott Howsare",
+        "date": "2026-12-10",
         "durationMin": 0,
         "state": "ENDED"
       },
       {
-        "title": "Jake Borah - Scott Smith",
-        "date": "2026-12-09",
-        "durationMin": 2,
+        "title": "Katerra Stephenson Greenwood - Colm Heaney",
+        "date": "2026-12-10",
+        "durationMin": 0,
         "state": "ENDED"
       },
       {
-        "title": "Jake Borah - Joe Montoya",
-        "date": "2026-12-09",
+        "title": "Katerra Stephenson Greenwood - Troy Robinson",
+        "date": "2026-12-10",
         "durationMin": 0,
         "state": "ENDED"
       }
     ],
-    "lastUpdated": "2026-12-10T12:45:05.974Z"
+    "lastUpdated": "2026-12-10T18:07:06.546Z"
   },
   "newBusiness": {
-    "newDealsOpenedMtd": 43,
+    "newDealsOpenedMtd": 46,
     "sequencesActive": 40,
-    "newEnrollmentsThisWeek": 10727,
+    "newEnrollmentsThisWeek": 10745,
     "repliesThisWeek": 249,
-    "meetingsBookedMtd": 48,
+    "meetingsBookedMtd": 52,
     "topSequences": [
       {
-        "name": "Telecom Sequence Q4'26",
-        "enrolled": 231,
-        "openRate": 0.397,
-        "replyRate": 0
-      },
-      {
         "name": "MSP Sequence Q4'26",
-        "enrolled": 5451,
+        "enrolled": 5463,
         "openRate": 0.467,
         "replyRate": 0.001
       },
       {
+        "name": "Telecom Sequence Q4'26",
+        "enrolled": 232,
+        "openRate": 0.396,
+        "replyRate": 0
+      },
+      {
         "name": "Q4'26\" Integrator Sequence",
-        "enrolled": 1291,
-        "openRate": 0.295,
+        "enrolled": 1296,
+        "openRate": 0.296,
         "replyRate": 0
       }
     ],
-    "lastUpdated": "2026-12-10T12:45:06.544Z"
+    "lastUpdated": "2026-12-10T18:07:06.951Z"
   },
   "customerHealth": {
     "onboardingActive": 0,
@@ -278,7 +278,7 @@
     "communityNewPosts": 0,
     "communityUnanswered": 0,
     "atRiskAccounts": [],
-    "lastUpdated": "2026-12-10T12:45:10.031Z"
+    "lastUpdated": "2026-12-10T18:07:10.861Z"
   },
   "agentHealth": {
     "cronJobsTotal": 49,
@@ -293,51 +293,71 @@
       {
         "name": "heartbeat-main",
         "id": "371b6292",
-        "lastError": "heartbeat skipped: quiet-hours",
+        "lastError": "heartbeat skipped: empty-heartbeat-file",
+        "since": "2026-12-10"
+      },
+      {
+        "name": "Twice-Daily Consolidated Operations Digest",
+        "id": "4530a7d8",
+        "lastError": "⚡ **Operations Health — Dec 9, 2026, 5:01 PM CT**\n**Jobs:** 49/49 enabled · 46/49 latest runs healthy · 3 actionable failures\n\n**Attention:**\n- **Nightly Self-Improvement — Work Phase** — `nightly-handoff-validate.js` exited 1: all 15 X sources returned HTTP 402 “credits depleted,” preventing source-linked evidence validation.\n- **Onboarding Digest Cleanup Run** — Exit 1: `CRITICAL: Onboarding analysis incomplete — 4/4 calls analyzed, 4 error(s).` All were Product Intelligence Notion HTTP 400 schema-size errors; `Features Requested` was the largest property.\n- **Onboarding Digest Cleanup Run 2** — Exit 1: same Notion schema limit; 4/4 calls produced errors.\n\n**Key takeaways:**\n- Prospecting analyzed 8 calls from 9 contact calls; 0 meetings set. Two referral/email buying signals surfaced.\n- NYSS scored 61/100, High risk: missing taxes, recurring-item classification, and project structure create manual work and a gap from what was sold.\n- Southern Telecom scored 98/100 and is ready to graduate to Client Success next week.\n- One new Rev.io deal, Fuse Cloud, received its generated brief and onboarding deliveries.\n- MSP intelligence surfaced 13 verified items without collection errors, including No-IP’s MSP platform expansion and Kaseya’s IT-operations MCP push.\n\n**Since last digest:** No new failures. All three continue; both onboarding jobs reran, and Cleanup Run 2 increased from 3 to 4 errors. Per-job lookups were attempted but restricted to this automation; causes above come from the live health output.",
+        "since": "2026-12-10"
+      },
+      {
+        "name": "Nightly Self-Improvement — Work Phase",
+        "id": "6ce2e805",
+        "lastError": "NIGHTLY_WORK_FAILED\n\n- Fresh run directory: `data/nightly-run-2026-12-10`\n- All 12 required commands exited `0`.\n- Implemented BI-589–BI-591: refreshed cron health, recorded the 15th X-credit failure, and refreshed context/session state.\n- Date and artifact assertions passed.\n- Self-improvement index succeeded with 46 sections.\n- `nightly-handoff-validate.js` exited `1`.\n\nRaw validator error:\n\n```json\n{\n  \"ok\": false,\n  \"file\": \"/home/openclaw/.openclaw/workspace/data/nightly-self-improvement-handoff.json\",\n  \"error\": \"evidence validation failed\",\n  \"evidenceErrors\": [\n    \"X monitor produced zero items because every configured source failed; current source-linked improvements cannot be validated\",\n    \"xHighlights must contain at least one source-linked item unless x_ideas.out proves a successful zero-item monitor run\"\n  ]\n}\n```\n\nAll 15 X sources returned HTTP 402 `credits depleted`. No prior-day artifacts were reused.",
         "since": "2026-12-10"
       },
       {
         "name": "Onboarding Digest Cleanup Run",
         "id": "afc5c57b",
-        "lastError": "FAILED — raw exit code: **1**; signal: **none**.\n\nExact final counts:\n- Transcripts found: **25**\n- Onboarding calls: **13 total, 13 new**\n- Calls analyzed/processed: **4/4**\n- Deferred by cap: **9**\n- Clients: **4**\n- Logged to Notion: **4**\n- Risk: **0 Critical, 0 High, 3 Medium, 1 Low**\n- Analysis errors: **1**\n\nRaw error:\n`Product Intelligence Notion write failed HTTP 400: {\"object\":\"error\",\"status\":400,\"code\":\"validation_error\",\"message\":\"Your database schema has exceeded the maximum size. The largest property is 'Features Requested' (ID: vi|r at 490561 bytes). Consider removing unused select options or properties to reduce schema size.\",\"request_id\":\"61711aad-977f-4d2f-8393-0306b7128683\"}`",
-        "since": "2026-12-09"
-      },
-      {
-        "name": "Twice-Daily Consolidated Operations Digest",
-        "id": "4530a7d8",
-        "lastError": "⚡ **Operations Health — Dec 8, 2026, 5:01 PM CT**\n**Jobs:** 49/49 enabled · 45/49 latest runs healthy · 4 actionable failures\n\n**Attention:**\n- **Nightly Self-Improvement — Work Phase** — Validator exited 1: all 15 X sources returned HTTP 402 “credits depleted,” leaving no source-linked evidence.\n- **Daily External Meeting Intel Brief** — Secondary identity search failed HTTP 429 due to provider quota.\n- **Onboarding Digest Cleanup Run** — Exit 1: Product Intelligence Notion write failed HTTP 400; database schema exceeded maximum size (`Features Requested`: 490,561 bytes).\n- **Onboarding Digest Cleanup Run 2** — Exit 1: same Notion schema limit; final error: `CRITICAL: Onboarding analysis incomplete — 4/4 calls analyzed, 3 error(s).`\n\n**Key takeaways:**\n- Prospecting analyzed 8 calls from 14 contacts; 0 meetings set. Five follow-up/referral signals surfaced, while “Not the Right Time” led objections (4).\n- All Secure scored 66/100, High risk: migrated contracts/activation dates may have caused missing or unintended catch-up invoices.\n- Today’s intelligence deck rebuilt and deployed successfully; pipeline health check reported healthy.\n\n**Since last digest:** All four problems continue; both onboarding failures refreshed with today’s runs. Per-job run lookups were attempted but blocked by automation scope, so causes above come from the live health script’s latest-run summaries.",
-        "since": "2026-12-09"
+        "lastError": "FAILED — raw exit code: **1**\n\nExact final counts:\n- Processed: **4 calls**\n- Analysis errors: **4**\n- Risk: **0 Critical, 0 High, 2 Medium, 2 Low**\n- Clients: **4**\n- Average score: **77/100**\n- Logged to Notion: **4**\n- Deferred to cleanup cron: **12**\n\nRaw final error:\n`CRITICAL: Onboarding analysis incomplete — 4/4 calls analyzed, 4 error(s).`\n\nAll four failures were Product Intelligence Notion HTTP 400 validation errors: database schema exceeded maximum size; largest property was `Features Requested`.",
+        "since": "2026-12-10"
       },
       {
         "name": "Onboarding Digest Cleanup Run 2",
         "id": "782903ab",
-        "lastError": "FAILED — raw exit code: **1** (no signal).\n\nExact final counts:\n- Transcripts found: **23**\n- Onboarding calls: **13 total, 11 new**\n- Processed/analyzed: **4/4**\n- Logged to Notion: **4**\n- Analysis errors: **3**\n- Risk: **0 Critical, 1 High, 3 Medium, 0 Low**\n- Remaining for cleanup cron: **7**\n\nRaw error: `Product Intelligence Notion write failed HTTP 400` — Notion database schema exceeded maximum size; largest property was `Features Requested`.\n\nFinal process error: `CRITICAL: Onboarding analysis incomplete — 4/4 calls analyzed, 3 error(s).`",
-        "since": "2026-12-09"
-      },
-      {
-        "name": "Nightly Self-Improvement — Work Phase",
-        "id": "6ce2e805",
-        "lastError": "NIGHTLY_WORK_FAILED\n\n- Fresh run: `data/nightly-run-2026-12-09`\n- All 12 required commands exited `0`.\n- Implemented BI-586–BI-588: refreshed cron health, recorded the 14th X-credit failure, and refreshed context/session state.\n- Handoff date and artifact assertions passed.\n- Self-improvement index completed successfully.\n- `nightly-handoff-validate.js` exited `1`.\n\nRaw validator error:\n\n```json\n{\n  \"ok\": false,\n  \"error\": \"evidence validation failed\",\n  \"evidenceErrors\": [\n    \"X monitor produced zero items because every configured source failed; current source-linked improvements cannot be validated\",\n    \"xHighlights must contain at least one source-linked item unless x_ideas.out proves a successful zero-item monitor run\"\n  ]\n}\n```\n\nAll 15 X sources returned `HTTP 402 Payment Required: credits depleted`. No prior-day artifacts were reused.",
+        "lastError": "FAILED — raw exit code: **1**; signal: **none**.\n\nExact final counts:\n- Processed/analyzed: **4/4 calls**\n- Clients: **4**\n- Analysis errors: **4**\n- Logged to Notion: **4**\n- Risk: **0 Critical, 1 High, 1 Medium, 2 Low**\n- Average score: **77/100**\n- Remaining deferred by cap: **13**\n\nRaw final error: `CRITICAL: Onboarding analysis incomplete — 4/4 calls analyzed, 4 error(s).`\n\nAll four errors were Notion HTTP 400 `validation_error`: database schema exceeded maximum size; largest property was `Features Requested`.",
         "since": "2026-12-10"
       }
     ],
     "allJobs": [
       {
-        "id": "b31d4f94",
-        "name": "Ops Command Center Morning Refresh",
+        "id": "12f0d64a",
+        "name": "Ops Command Center — Daily Snapshot",
         "enabled": true,
         "status": "ok",
-        "lastRunAt": "2026-12-09T12:45:00.021Z",
+        "lastRunAt": "2026-12-09T18:07:00.015Z",
         "lastError": null,
-        "schedule": "45 6 * * 1-5",
+        "schedule": "7 12 * * 1-5",
         "category": "Delivery"
+      },
+      {
+        "id": "de15ed4b",
+        "name": "Outreach Token Auto-Refresh",
+        "enabled": true,
+        "status": "ok",
+        "lastRunAt": "2026-12-10T17:07:13.764Z",
+        "lastError": null,
+        "schedule": "every",
+        "category": "Infrastructure"
+      },
+      {
+        "id": "e31a2ae9",
+        "name": "New Rev.io minimum transition response watcher",
+        "enabled": true,
+        "status": "ok",
+        "lastRunAt": "2026-12-10T18:00:08.558Z",
+        "lastError": null,
+        "schedule": "*/30 8-20 * * 1-5",
+        "category": "System"
       },
       {
         "id": "8bd20462",
         "name": "Local Infrastructure Watchdog — hourly fallback",
         "enabled": true,
         "status": "ok",
-        "lastRunAt": "2026-12-10T11:49:05.040Z",
+        "lastRunAt": "2026-12-10T17:49:05.133Z",
         "lastError": null,
         "schedule": "every",
         "category": "System"
@@ -347,49 +367,9 @@
         "name": "heartbeat-main",
         "enabled": true,
         "status": "skipped",
-        "lastRunAt": "2026-12-10T11:56:05.281Z",
-        "lastError": "heartbeat skipped: quiet-hours",
+        "lastRunAt": "2026-12-10T17:56:05.369Z",
+        "lastError": "heartbeat skipped: empty-heartbeat-file",
         "schedule": "every",
-        "category": "System"
-      },
-      {
-        "id": "de15ed4b",
-        "name": "Outreach Token Auto-Refresh",
-        "enabled": true,
-        "status": "ok",
-        "lastRunAt": "2026-12-10T12:07:13.679Z",
-        "lastError": null,
-        "schedule": "every",
-        "category": "Infrastructure"
-      },
-      {
-        "id": "848dd2e6",
-        "name": "Kaia Pipeline Health Check",
-        "enabled": true,
-        "status": "ok",
-        "lastRunAt": "2026-12-09T13:30:00.017Z",
-        "lastError": null,
-        "schedule": "30 7 * * 1-5",
-        "category": "Intelligence"
-      },
-      {
-        "id": "e31a2ae9",
-        "name": "New Rev.io minimum transition response watcher",
-        "enabled": true,
-        "status": "ok",
-        "lastRunAt": "2026-12-10T02:30:08.563Z",
-        "lastError": null,
-        "schedule": "*/30 8-20 * * 1-5",
-        "category": "System"
-      },
-      {
-        "id": "9e362558",
-        "name": "Daily Cron Health Check",
-        "enabled": true,
-        "status": "ok",
-        "lastRunAt": "2026-12-09T14:12:00.016Z",
-        "lastError": null,
-        "schedule": "12 8 * * 1-5",
         "category": "System"
       },
       {
@@ -397,7 +377,7 @@
         "name": "New Rev.io Auto-Brief Generator",
         "enabled": true,
         "status": "ok",
-        "lastRunAt": "2026-12-10T03:15:00.016Z",
+        "lastRunAt": "2026-12-10T14:15:00.018Z",
         "lastError": "NO_REPLY",
         "schedule": "15 8,13,18,21 * * 1-5",
         "category": "System"
@@ -407,69 +387,9 @@
         "name": "Billing Auto-Brief Generator",
         "enabled": true,
         "status": "ok",
-        "lastRunAt": "2026-12-10T03:20:00.014Z",
+        "lastRunAt": "2026-12-10T14:20:00.015Z",
         "lastError": null,
         "schedule": "20 8,13,18,21 * * 1-5",
-        "category": "Delivery"
-      },
-      {
-        "id": "afc5c57b",
-        "name": "Onboarding Digest Cleanup Run",
-        "enabled": true,
-        "status": "false_green_diagnostic_failure",
-        "lastRunAt": "2026-12-09T14:27:00.015Z",
-        "lastError": "FAILED — raw exit code: **1**; signal: **none**.\n\nExact final counts:\n- Transcripts found: **25**\n- Onboarding calls: **13 total, 13 new**\n- Calls analyzed/processed: **4/4**\n- Deferred by cap: **9**\n- Clients: **4**\n- Logged to Notion: **4**\n- Risk: **0 Critical, 0 High, 3 Medium, 1 Low**\n- Analysis errors: **1**\n\nRaw error:\n`Product Intelligence Notion write failed HTTP 400: {\"object\":\"error\",\"status\":400,\"code\":\"validation_error\",\"message\":\"Your database schema has exceeded the maximum size. The largest property is 'Features Requested' (ID: vi|r at 490561 bytes). Consider removing unused select options or properties to reduce schema size.\",\"request_id\":\"61711aad-977f-4d2f-8393-0306b7128683\"}`",
-        "schedule": "27 8 * * 1-5",
-        "category": "Intelligence"
-      },
-      {
-        "id": "6af65023",
-        "name": "Onboarding Brief Coverage Guard",
-        "enabled": true,
-        "status": "ok",
-        "lastRunAt": "2026-12-10T03:35:00.018Z",
-        "lastError": null,
-        "schedule": "35 8,13,18,21 * * 1-5",
-        "category": "System"
-      },
-      {
-        "id": "694a91b3",
-        "name": "Bookings Pacing Refresh",
-        "enabled": true,
-        "status": "ok",
-        "lastRunAt": "2026-12-09T23:35:08.004Z",
-        "lastError": null,
-        "schedule": "33 14,19,23 * * 1-5",
-        "category": "Delivery"
-      },
-      {
-        "id": "4530a7d8",
-        "name": "Twice-Daily Consolidated Operations Digest",
-        "enabled": true,
-        "status": "false_green_diagnostic_failure",
-        "lastRunAt": "2026-12-09T23:00:00.016Z",
-        "lastError": "⚡ **Operations Health — Dec 8, 2026, 5:01 PM CT**\n**Jobs:** 49/49 enabled · 45/49 latest runs healthy · 4 actionable failures\n\n**Attention:**\n- **Nightly Self-Improvement — Work Phase** — Validator exited 1: all 15 X sources returned HTTP 402 “credits depleted,” leaving no source-linked evidence.\n- **Daily External Meeting Intel Brief** — Secondary identity search failed HTTP 429 due to provider quota.\n- **Onboarding Digest Cleanup Run** — Exit 1: Product Intelligence Notion write failed HTTP 400; database schema exceeded maximum size (`Features Requested`: 490,561 bytes).\n- **Onboarding Digest Cleanup Run 2** — Exit 1: same Notion schema limit; final error: `CRITICAL: Onboarding analysis incomplete — 4/4 calls analyzed, 3 error(s).`\n\n**Key takeaways:**\n- Prospecting analyzed 8 calls from 14 contacts; 0 meetings set. Five follow-up/referral signals surfaced, while “Not the Right Time” led objections (4).\n- All Secure scored 66/100, High risk: migrated contracts/activation dates may have caused missing or unintended catch-up invoices.\n- Today’s intelligence deck rebuilt and deployed successfully; pipeline health check reported healthy.\n\n**Since last digest:** All four problems continue; both onboarding failures refreshed with today’s runs. Per-job run lookups were attempted but blocked by automation scope, so causes above come from the live health script’s latest-run summaries.",
-        "schedule": "0 9,17 * * *",
-        "category": "System"
-      },
-      {
-        "id": "782903ab",
-        "name": "Onboarding Digest Cleanup Run 2",
-        "enabled": true,
-        "status": "false_green_diagnostic_failure",
-        "lastRunAt": "2026-12-09T15:23:00.016Z",
-        "lastError": "FAILED — raw exit code: **1** (no signal).\n\nExact final counts:\n- Transcripts found: **23**\n- Onboarding calls: **13 total, 11 new**\n- Processed/analyzed: **4/4**\n- Logged to Notion: **4**\n- Analysis errors: **3**\n- Risk: **0 Critical, 1 High, 3 Medium, 0 Low**\n- Remaining for cleanup cron: **7**\n\nRaw error: `Product Intelligence Notion write failed HTTP 400` — Notion database schema exceeded maximum size; largest property was `Features Requested`.\n\nFinal process error: `CRITICAL: Onboarding analysis incomplete — 4/4 calls analyzed, 3 error(s).`",
-        "schedule": "23 9 * * 1-5",
-        "category": "Intelligence"
-      },
-      {
-        "id": "12f0d64a",
-        "name": "Ops Command Center — Daily Snapshot",
-        "enabled": true,
-        "status": "ok",
-        "lastRunAt": "2026-12-09T18:07:00.015Z",
-        "lastError": null,
-        "schedule": "7 12 * * 1-5",
         "category": "Delivery"
       },
       {
@@ -493,6 +413,26 @@
         "category": "System"
       },
       {
+        "id": "6af65023",
+        "name": "Onboarding Brief Coverage Guard",
+        "enabled": true,
+        "status": "ok",
+        "lastRunAt": "2026-12-10T14:35:00.019Z",
+        "lastError": null,
+        "schedule": "35 8,13,18,21 * * 1-5",
+        "category": "System"
+      },
+      {
+        "id": "694a91b3",
+        "name": "Bookings Pacing Refresh",
+        "enabled": true,
+        "status": "ok",
+        "lastRunAt": "2026-12-10T14:35:08.004Z",
+        "lastError": null,
+        "schedule": "33 14,19,23 * * 1-5",
+        "category": "Delivery"
+      },
+      {
         "id": "6216fa3b",
         "name": "Prospecting Pipeline Health Check",
         "enabled": true,
@@ -508,7 +448,7 @@
         "enabled": true,
         "status": "ok",
         "lastRunAt": "2026-12-09T19:42:00.017Z",
-        "lastError": "Intelligence deck rebuilt and deployed successfully.\n\nLive: <https://erice320.github.io/revay/revio-intelligence-deck.html>\n\nHealth check returned HTTP 301, likely normal GitHub Pages propagation/redirect.",
+        "lastError": "Intelligence deck rebuilt and deployed successfully.\n\nLive URL: <https://erice320.github.io/revay/revio-intelligence-deck.html>\n\nHealth check returned HTTP 301, likely normal GitHub Pages propagation/redirect.",
         "schedule": "42 13 * * 1-5",
         "category": "Intelligence"
       },
@@ -553,6 +493,16 @@
         "category": "Intelligence"
       },
       {
+        "id": "4530a7d8",
+        "name": "Twice-Daily Consolidated Operations Digest",
+        "enabled": true,
+        "status": "false_green_diagnostic_failure",
+        "lastRunAt": "2026-12-10T15:00:00.017Z",
+        "lastError": "⚡ **Operations Health — Dec 9, 2026, 5:01 PM CT**\n**Jobs:** 49/49 enabled · 46/49 latest runs healthy · 3 actionable failures\n\n**Attention:**\n- **Nightly Self-Improvement — Work Phase** — `nightly-handoff-validate.js` exited 1: all 15 X sources returned HTTP 402 “credits depleted,” preventing source-linked evidence validation.\n- **Onboarding Digest Cleanup Run** — Exit 1: `CRITICAL: Onboarding analysis incomplete — 4/4 calls analyzed, 4 error(s).` All were Product Intelligence Notion HTTP 400 schema-size errors; `Features Requested` was the largest property.\n- **Onboarding Digest Cleanup Run 2** — Exit 1: same Notion schema limit; 4/4 calls produced errors.\n\n**Key takeaways:**\n- Prospecting analyzed 8 calls from 9 contact calls; 0 meetings set. Two referral/email buying signals surfaced.\n- NYSS scored 61/100, High risk: missing taxes, recurring-item classification, and project structure create manual work and a gap from what was sold.\n- Southern Telecom scored 98/100 and is ready to graduate to Client Success next week.\n- One new Rev.io deal, Fuse Cloud, received its generated brief and onboarding deliveries.\n- MSP intelligence surfaced 13 verified items without collection errors, including No-IP’s MSP platform expansion and Kaseya’s IT-operations MCP push.\n\n**Since last digest:** No new failures. All three continue; both onboarding jobs reran, and Cleanup Run 2 increased from 3 to 4 errors. Per-job lookups were attempted but restricted to this automation; causes above come from the live health output.",
+        "schedule": "0 9,17 * * *",
+        "category": "System"
+      },
+      {
         "id": "14e6f507",
         "name": "Daily Community Must-Review",
         "enabled": true,
@@ -588,7 +538,7 @@
         "enabled": true,
         "status": "false_green_diagnostic_failure",
         "lastRunAt": "2026-12-10T09:04:00.016Z",
-        "lastError": "NIGHTLY_WORK_FAILED\n\n- Fresh run: `data/nightly-run-2026-12-09`\n- All 12 required commands exited `0`.\n- Implemented BI-586–BI-588: refreshed cron health, recorded the 14th X-credit failure, and refreshed context/session state.\n- Handoff date and artifact assertions passed.\n- Self-improvement index completed successfully.\n- `nightly-handoff-validate.js` exited `1`.\n\nRaw validator error:\n\n```json\n{\n  \"ok\": false,\n  \"error\": \"evidence validation failed\",\n  \"evidenceErrors\": [\n    \"X monitor produced zero items because every configured source failed; current source-linked improvements cannot be validated\",\n    \"xHighlights must contain at least one source-linked item unless x_ideas.out proves a successful zero-item monitor run\"\n  ]\n}\n```\n\nAll 15 X sources returned `HTTP 402 Payment Required: credits depleted`. No prior-day artifacts were reused.",
+        "lastError": "NIGHTLY_WORK_FAILED\n\n- Fresh run directory: `data/nightly-run-2026-12-10`\n- All 12 required commands exited `0`.\n- Implemented BI-589–BI-591: refreshed cron health, recorded the 15th X-credit failure, and refreshed context/session state.\n- Date and artifact assertions passed.\n- Self-improvement index succeeded with 46 sections.\n- `nightly-handoff-validate.js` exited `1`.\n\nRaw validator error:\n\n```json\n{\n  \"ok\": false,\n  \"file\": \"/home/openclaw/.openclaw/workspace/data/nightly-self-improvement-handoff.json\",\n  \"error\": \"evidence validation failed\",\n  \"evidenceErrors\": [\n    \"X monitor produced zero items because every configured source failed; current source-linked improvements cannot be validated\",\n    \"xHighlights must contain at least one source-linked item unless x_ideas.out proves a successful zero-item monitor run\"\n  ]\n}\n```\n\nAll 15 X sources returned HTTP 402 `credits depleted`. No prior-day artifacts were reused.",
         "schedule": "4 3 * * *",
         "category": "System"
       },
@@ -650,6 +600,56 @@
         "lastRunAt": "2026-12-10T12:30:00.017Z",
         "lastError": null,
         "schedule": "30 6 * * 1-5",
+        "category": "Intelligence"
+      },
+      {
+        "id": "b31d4f94",
+        "name": "Ops Command Center Morning Refresh",
+        "enabled": true,
+        "status": "ok",
+        "lastRunAt": "2026-12-10T12:45:00.016Z",
+        "lastError": null,
+        "schedule": "45 6 * * 1-5",
+        "category": "Delivery"
+      },
+      {
+        "id": "848dd2e6",
+        "name": "Kaia Pipeline Health Check",
+        "enabled": true,
+        "status": "ok",
+        "lastRunAt": "2026-12-10T13:30:00.016Z",
+        "lastError": null,
+        "schedule": "30 7 * * 1-5",
+        "category": "Intelligence"
+      },
+      {
+        "id": "9e362558",
+        "name": "Daily Cron Health Check",
+        "enabled": true,
+        "status": "ok",
+        "lastRunAt": "2026-12-10T14:12:00.017Z",
+        "lastError": null,
+        "schedule": "12 8 * * 1-5",
+        "category": "System"
+      },
+      {
+        "id": "afc5c57b",
+        "name": "Onboarding Digest Cleanup Run",
+        "enabled": true,
+        "status": "false_green_diagnostic_failure",
+        "lastRunAt": "2026-12-10T14:27:00.016Z",
+        "lastError": "FAILED — raw exit code: **1**\n\nExact final counts:\n- Processed: **4 calls**\n- Analysis errors: **4**\n- Risk: **0 Critical, 0 High, 2 Medium, 2 Low**\n- Clients: **4**\n- Average score: **77/100**\n- Logged to Notion: **4**\n- Deferred to cleanup cron: **12**\n\nRaw final error:\n`CRITICAL: Onboarding analysis incomplete — 4/4 calls analyzed, 4 error(s).`\n\nAll four failures were Product Intelligence Notion HTTP 400 validation errors: database schema exceeded maximum size; largest property was `Features Requested`.",
+        "schedule": "27 8 * * 1-5",
+        "category": "Intelligence"
+      },
+      {
+        "id": "782903ab",
+        "name": "Onboarding Digest Cleanup Run 2",
+        "enabled": true,
+        "status": "false_green_diagnostic_failure",
+        "lastRunAt": "2026-12-10T15:23:00.016Z",
+        "lastError": "FAILED — raw exit code: **1**; signal: **none**.\n\nExact final counts:\n- Processed/analyzed: **4/4 calls**\n- Clients: **4**\n- Analysis errors: **4**\n- Logged to Notion: **4**\n- Risk: **0 Critical, 1 High, 1 Medium, 2 Low**\n- Average score: **77/100**\n- Remaining deferred by cap: **13**\n\nRaw final error: `CRITICAL: Onboarding analysis incomplete — 4/4 calls analyzed, 4 error(s).`\n\nAll four errors were Notion HTTP 400 `validation_error`: database schema exceeded maximum size; largest property was `Features Requested`.",
+        "schedule": "23 9 * * 1-5",
         "category": "Intelligence"
       },
       {
@@ -816,36 +816,6 @@
     "byCategory": {
       "Delivery": [
         {
-          "id": "b31d4f94",
-          "name": "Ops Command Center Morning Refresh",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-12-09T12:45:00.021Z",
-          "lastError": null,
-          "schedule": "45 6 * * 1-5",
-          "category": "Delivery"
-        },
-        {
-          "id": "c763deb2",
-          "name": "Billing Auto-Brief Generator",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-12-10T03:20:00.014Z",
-          "lastError": null,
-          "schedule": "20 8,13,18,21 * * 1-5",
-          "category": "Delivery"
-        },
-        {
-          "id": "694a91b3",
-          "name": "Bookings Pacing Refresh",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-12-09T23:35:08.004Z",
-          "lastError": null,
-          "schedule": "33 14,19,23 * * 1-5",
-          "category": "Delivery"
-        },
-        {
           "id": "12f0d64a",
           "name": "Ops Command Center — Daily Snapshot",
           "enabled": true,
@@ -856,6 +826,26 @@
           "category": "Delivery"
         },
         {
+          "id": "c763deb2",
+          "name": "Billing Auto-Brief Generator",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-12-10T14:20:00.015Z",
+          "lastError": null,
+          "schedule": "20 8,13,18,21 * * 1-5",
+          "category": "Delivery"
+        },
+        {
+          "id": "694a91b3",
+          "name": "Bookings Pacing Refresh",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-12-10T14:35:08.004Z",
+          "lastError": null,
+          "schedule": "33 14,19,23 * * 1-5",
+          "category": "Delivery"
+        },
+        {
           "id": "82b4e119",
           "name": "daily-sales-snapshot",
           "enabled": true,
@@ -863,6 +853,16 @@
           "lastRunAt": "2026-12-09T20:02:00.014Z",
           "lastError": null,
           "schedule": "2 14 * * 1-5",
+          "category": "Delivery"
+        },
+        {
+          "id": "b31d4f94",
+          "name": "Ops Command Center Morning Refresh",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-12-10T12:45:00.016Z",
+          "lastError": null,
+          "schedule": "45 6 * * 1-5",
           "category": "Delivery"
         },
         {
@@ -916,13 +916,65 @@
           "category": "Delivery"
         }
       ],
+      "Infrastructure": [
+        {
+          "id": "de15ed4b",
+          "name": "Outreach Token Auto-Refresh",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-12-10T17:07:13.764Z",
+          "lastError": null,
+          "schedule": "every",
+          "category": "Infrastructure"
+        },
+        {
+          "id": "e9496695",
+          "name": "Microsoft Graph Auth Health Check",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-12-09T20:12:00.014Z",
+          "lastError": null,
+          "schedule": "12 14 * * 1-5",
+          "category": "Infrastructure"
+        },
+        {
+          "id": "c12c38b0",
+          "name": "Nightly Git Backup",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-12-10T10:09:00.018Z",
+          "lastError": "DONE",
+          "schedule": "9 4 * * *",
+          "category": "Infrastructure"
+        },
+        {
+          "id": "25658eb9",
+          "name": "AzCopy Log Cleanup",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-12-06T10:16:00.015Z",
+          "lastError": null,
+          "schedule": "16 4 * * 0",
+          "category": "Infrastructure"
+        }
+      ],
       "System": [
+        {
+          "id": "e31a2ae9",
+          "name": "New Rev.io minimum transition response watcher",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-12-10T18:00:08.558Z",
+          "lastError": null,
+          "schedule": "*/30 8-20 * * 1-5",
+          "category": "System"
+        },
         {
           "id": "8bd20462",
           "name": "Local Infrastructure Watchdog — hourly fallback",
           "enabled": true,
           "status": "ok",
-          "lastRunAt": "2026-12-10T11:49:05.040Z",
+          "lastRunAt": "2026-12-10T17:49:05.133Z",
           "lastError": null,
           "schedule": "every",
           "category": "System"
@@ -932,29 +984,9 @@
           "name": "heartbeat-main",
           "enabled": true,
           "status": "skipped",
-          "lastRunAt": "2026-12-10T11:56:05.281Z",
-          "lastError": "heartbeat skipped: quiet-hours",
+          "lastRunAt": "2026-12-10T17:56:05.369Z",
+          "lastError": "heartbeat skipped: empty-heartbeat-file",
           "schedule": "every",
-          "category": "System"
-        },
-        {
-          "id": "e31a2ae9",
-          "name": "New Rev.io minimum transition response watcher",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-12-10T02:30:08.563Z",
-          "lastError": null,
-          "schedule": "*/30 8-20 * * 1-5",
-          "category": "System"
-        },
-        {
-          "id": "9e362558",
-          "name": "Daily Cron Health Check",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-12-09T14:12:00.016Z",
-          "lastError": null,
-          "schedule": "12 8 * * 1-5",
           "category": "System"
         },
         {
@@ -962,29 +994,9 @@
           "name": "New Rev.io Auto-Brief Generator",
           "enabled": true,
           "status": "ok",
-          "lastRunAt": "2026-12-10T03:15:00.016Z",
+          "lastRunAt": "2026-12-10T14:15:00.018Z",
           "lastError": "NO_REPLY",
           "schedule": "15 8,13,18,21 * * 1-5",
-          "category": "System"
-        },
-        {
-          "id": "6af65023",
-          "name": "Onboarding Brief Coverage Guard",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-12-10T03:35:00.018Z",
-          "lastError": null,
-          "schedule": "35 8,13,18,21 * * 1-5",
-          "category": "System"
-        },
-        {
-          "id": "4530a7d8",
-          "name": "Twice-Daily Consolidated Operations Digest",
-          "enabled": true,
-          "status": "false_green_diagnostic_failure",
-          "lastRunAt": "2026-12-09T23:00:00.016Z",
-          "lastError": "⚡ **Operations Health — Dec 8, 2026, 5:01 PM CT**\n**Jobs:** 49/49 enabled · 45/49 latest runs healthy · 4 actionable failures\n\n**Attention:**\n- **Nightly Self-Improvement — Work Phase** — Validator exited 1: all 15 X sources returned HTTP 402 “credits depleted,” leaving no source-linked evidence.\n- **Daily External Meeting Intel Brief** — Secondary identity search failed HTTP 429 due to provider quota.\n- **Onboarding Digest Cleanup Run** — Exit 1: Product Intelligence Notion write failed HTTP 400; database schema exceeded maximum size (`Features Requested`: 490,561 bytes).\n- **Onboarding Digest Cleanup Run 2** — Exit 1: same Notion schema limit; final error: `CRITICAL: Onboarding analysis incomplete — 4/4 calls analyzed, 3 error(s).`\n\n**Key takeaways:**\n- Prospecting analyzed 8 calls from 14 contacts; 0 meetings set. Five follow-up/referral signals surfaced, while “Not the Right Time” led objections (4).\n- All Secure scored 66/100, High risk: migrated contracts/activation dates may have caused missing or unintended catch-up invoices.\n- Today’s intelligence deck rebuilt and deployed successfully; pipeline health check reported healthy.\n\n**Since last digest:** All four problems continue; both onboarding failures refreshed with today’s runs. Per-job run lookups were attempted but blocked by automation scope, so causes above come from the live health script’s latest-run summaries.",
-          "schedule": "0 9,17 * * *",
           "category": "System"
         },
         {
@@ -998,6 +1010,16 @@
           "category": "System"
         },
         {
+          "id": "6af65023",
+          "name": "Onboarding Brief Coverage Guard",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-12-10T14:35:00.019Z",
+          "lastError": null,
+          "schedule": "35 8,13,18,21 * * 1-5",
+          "category": "System"
+        },
+        {
           "id": "6216fa3b",
           "name": "Prospecting Pipeline Health Check",
           "enabled": true,
@@ -1005,6 +1027,16 @@
           "lastRunAt": "2026-12-09T19:36:00.016Z",
           "lastError": "HEALTHY",
           "schedule": "36 13 * * 1-5",
+          "category": "System"
+        },
+        {
+          "id": "4530a7d8",
+          "name": "Twice-Daily Consolidated Operations Digest",
+          "enabled": true,
+          "status": "false_green_diagnostic_failure",
+          "lastRunAt": "2026-12-10T15:00:00.017Z",
+          "lastError": "⚡ **Operations Health — Dec 9, 2026, 5:01 PM CT**\n**Jobs:** 49/49 enabled · 46/49 latest runs healthy · 3 actionable failures\n\n**Attention:**\n- **Nightly Self-Improvement — Work Phase** — `nightly-handoff-validate.js` exited 1: all 15 X sources returned HTTP 402 “credits depleted,” preventing source-linked evidence validation.\n- **Onboarding Digest Cleanup Run** — Exit 1: `CRITICAL: Onboarding analysis incomplete — 4/4 calls analyzed, 4 error(s).` All were Product Intelligence Notion HTTP 400 schema-size errors; `Features Requested` was the largest property.\n- **Onboarding Digest Cleanup Run 2** — Exit 1: same Notion schema limit; 4/4 calls produced errors.\n\n**Key takeaways:**\n- Prospecting analyzed 8 calls from 9 contact calls; 0 meetings set. Two referral/email buying signals surfaced.\n- NYSS scored 61/100, High risk: missing taxes, recurring-item classification, and project structure create manual work and a gap from what was sold.\n- Southern Telecom scored 98/100 and is ready to graduate to Client Success next week.\n- One new Rev.io deal, Fuse Cloud, received its generated brief and onboarding deliveries.\n- MSP intelligence surfaced 13 verified items without collection errors, including No-IP’s MSP platform expansion and Kaseya’s IT-operations MCP push.\n\n**Since last digest:** No new failures. All three continue; both onboarding jobs reran, and Cleanup Run 2 increased from 3 to 4 errors. Per-job lookups were attempted but restricted to this automation; causes above come from the live health output.",
+          "schedule": "0 9,17 * * *",
           "category": "System"
         },
         {
@@ -1043,7 +1075,7 @@
           "enabled": true,
           "status": "false_green_diagnostic_failure",
           "lastRunAt": "2026-12-10T09:04:00.016Z",
-          "lastError": "NIGHTLY_WORK_FAILED\n\n- Fresh run: `data/nightly-run-2026-12-09`\n- All 12 required commands exited `0`.\n- Implemented BI-586–BI-588: refreshed cron health, recorded the 14th X-credit failure, and refreshed context/session state.\n- Handoff date and artifact assertions passed.\n- Self-improvement index completed successfully.\n- `nightly-handoff-validate.js` exited `1`.\n\nRaw validator error:\n\n```json\n{\n  \"ok\": false,\n  \"error\": \"evidence validation failed\",\n  \"evidenceErrors\": [\n    \"X monitor produced zero items because every configured source failed; current source-linked improvements cannot be validated\",\n    \"xHighlights must contain at least one source-linked item unless x_ideas.out proves a successful zero-item monitor run\"\n  ]\n}\n```\n\nAll 15 X sources returned `HTTP 402 Payment Required: credits depleted`. No prior-day artifacts were reused.",
+          "lastError": "NIGHTLY_WORK_FAILED\n\n- Fresh run directory: `data/nightly-run-2026-12-10`\n- All 12 required commands exited `0`.\n- Implemented BI-589–BI-591: refreshed cron health, recorded the 15th X-credit failure, and refreshed context/session state.\n- Date and artifact assertions passed.\n- Self-improvement index succeeded with 46 sections.\n- `nightly-handoff-validate.js` exited `1`.\n\nRaw validator error:\n\n```json\n{\n  \"ok\": false,\n  \"file\": \"/home/openclaw/.openclaw/workspace/data/nightly-self-improvement-handoff.json\",\n  \"error\": \"evidence validation failed\",\n  \"evidenceErrors\": [\n    \"X monitor produced zero items because every configured source failed; current source-linked improvements cannot be validated\",\n    \"xHighlights must contain at least one source-linked item unless x_ideas.out proves a successful zero-item monitor run\"\n  ]\n}\n```\n\nAll 15 X sources returned HTTP 402 `credits depleted`. No prior-day artifacts were reused.",
           "schedule": "4 3 * * *",
           "category": "System"
         },
@@ -1075,6 +1107,16 @@
           "lastRunAt": "2026-12-10T11:30:00.018Z",
           "lastError": null,
           "schedule": "30 5 * * *",
+          "category": "System"
+        },
+        {
+          "id": "9e362558",
+          "name": "Daily Cron Health Check",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-12-10T14:12:00.017Z",
+          "lastError": null,
+          "schedule": "12 8 * * 1-5",
           "category": "System"
         },
         {
@@ -1138,79 +1180,7 @@
           "category": "System"
         }
       ],
-      "Infrastructure": [
-        {
-          "id": "de15ed4b",
-          "name": "Outreach Token Auto-Refresh",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-12-10T12:07:13.679Z",
-          "lastError": null,
-          "schedule": "every",
-          "category": "Infrastructure"
-        },
-        {
-          "id": "e9496695",
-          "name": "Microsoft Graph Auth Health Check",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-12-09T20:12:00.014Z",
-          "lastError": null,
-          "schedule": "12 14 * * 1-5",
-          "category": "Infrastructure"
-        },
-        {
-          "id": "c12c38b0",
-          "name": "Nightly Git Backup",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-12-10T10:09:00.018Z",
-          "lastError": "DONE",
-          "schedule": "9 4 * * *",
-          "category": "Infrastructure"
-        },
-        {
-          "id": "25658eb9",
-          "name": "AzCopy Log Cleanup",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-12-06T10:16:00.015Z",
-          "lastError": null,
-          "schedule": "16 4 * * 0",
-          "category": "Infrastructure"
-        }
-      ],
       "Intelligence": [
-        {
-          "id": "848dd2e6",
-          "name": "Kaia Pipeline Health Check",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-12-09T13:30:00.017Z",
-          "lastError": null,
-          "schedule": "30 7 * * 1-5",
-          "category": "Intelligence"
-        },
-        {
-          "id": "afc5c57b",
-          "name": "Onboarding Digest Cleanup Run",
-          "enabled": true,
-          "status": "false_green_diagnostic_failure",
-          "lastRunAt": "2026-12-09T14:27:00.015Z",
-          "lastError": "FAILED — raw exit code: **1**; signal: **none**.\n\nExact final counts:\n- Transcripts found: **25**\n- Onboarding calls: **13 total, 13 new**\n- Calls analyzed/processed: **4/4**\n- Deferred by cap: **9**\n- Clients: **4**\n- Logged to Notion: **4**\n- Risk: **0 Critical, 0 High, 3 Medium, 1 Low**\n- Analysis errors: **1**\n\nRaw error:\n`Product Intelligence Notion write failed HTTP 400: {\"object\":\"error\",\"status\":400,\"code\":\"validation_error\",\"message\":\"Your database schema has exceeded the maximum size. The largest property is 'Features Requested' (ID: vi|r at 490561 bytes). Consider removing unused select options or properties to reduce schema size.\",\"request_id\":\"61711aad-977f-4d2f-8393-0306b7128683\"}`",
-          "schedule": "27 8 * * 1-5",
-          "category": "Intelligence"
-        },
-        {
-          "id": "782903ab",
-          "name": "Onboarding Digest Cleanup Run 2",
-          "enabled": true,
-          "status": "false_green_diagnostic_failure",
-          "lastRunAt": "2026-12-09T15:23:00.016Z",
-          "lastError": "FAILED — raw exit code: **1** (no signal).\n\nExact final counts:\n- Transcripts found: **23**\n- Onboarding calls: **13 total, 11 new**\n- Processed/analyzed: **4/4**\n- Logged to Notion: **4**\n- Analysis errors: **3**\n- Risk: **0 Critical, 1 High, 3 Medium, 0 Low**\n- Remaining for cleanup cron: **7**\n\nRaw error: `Product Intelligence Notion write failed HTTP 400` — Notion database schema exceeded maximum size; largest property was `Features Requested`.\n\nFinal process error: `CRITICAL: Onboarding analysis incomplete — 4/4 calls analyzed, 3 error(s).`",
-          "schedule": "23 9 * * 1-5",
-          "category": "Intelligence"
-        },
         {
           "id": "4e1d90e2",
           "name": "Prospecting Call Analyzer",
@@ -1227,7 +1197,7 @@
           "enabled": true,
           "status": "ok",
           "lastRunAt": "2026-12-09T19:42:00.017Z",
-          "lastError": "Intelligence deck rebuilt and deployed successfully.\n\nLive: <https://erice320.github.io/revay/revio-intelligence-deck.html>\n\nHealth check returned HTTP 301, likely normal GitHub Pages propagation/redirect.",
+          "lastError": "Intelligence deck rebuilt and deployed successfully.\n\nLive URL: <https://erice320.github.io/revay/revio-intelligence-deck.html>\n\nHealth check returned HTTP 301, likely normal GitHub Pages propagation/redirect.",
           "schedule": "42 13 * * 1-5",
           "category": "Intelligence"
         },
@@ -1272,6 +1242,36 @@
           "category": "Intelligence"
         },
         {
+          "id": "848dd2e6",
+          "name": "Kaia Pipeline Health Check",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-12-10T13:30:00.016Z",
+          "lastError": null,
+          "schedule": "30 7 * * 1-5",
+          "category": "Intelligence"
+        },
+        {
+          "id": "afc5c57b",
+          "name": "Onboarding Digest Cleanup Run",
+          "enabled": true,
+          "status": "false_green_diagnostic_failure",
+          "lastRunAt": "2026-12-10T14:27:00.016Z",
+          "lastError": "FAILED — raw exit code: **1**\n\nExact final counts:\n- Processed: **4 calls**\n- Analysis errors: **4**\n- Risk: **0 Critical, 0 High, 2 Medium, 2 Low**\n- Clients: **4**\n- Average score: **77/100**\n- Logged to Notion: **4**\n- Deferred to cleanup cron: **12**\n\nRaw final error:\n`CRITICAL: Onboarding analysis incomplete — 4/4 calls analyzed, 4 error(s).`\n\nAll four failures were Product Intelligence Notion HTTP 400 validation errors: database schema exceeded maximum size; largest property was `Features Requested`.",
+          "schedule": "27 8 * * 1-5",
+          "category": "Intelligence"
+        },
+        {
+          "id": "782903ab",
+          "name": "Onboarding Digest Cleanup Run 2",
+          "enabled": true,
+          "status": "false_green_diagnostic_failure",
+          "lastRunAt": "2026-12-10T15:23:00.016Z",
+          "lastError": "FAILED — raw exit code: **1**; signal: **none**.\n\nExact final counts:\n- Processed/analyzed: **4/4 calls**\n- Clients: **4**\n- Analysis errors: **4**\n- Logged to Notion: **4**\n- Risk: **0 Critical, 1 High, 1 Medium, 2 Low**\n- Average score: **77/100**\n- Remaining deferred by cap: **13**\n\nRaw final error: `CRITICAL: Onboarding analysis incomplete — 4/4 calls analyzed, 4 error(s).`\n\nAll four errors were Notion HTTP 400 `validation_error`: database schema exceeded maximum size; largest property was `Features Requested`.",
+          "schedule": "23 9 * * 1-5",
+          "category": "Intelligence"
+        },
+        {
           "id": "0f793687",
           "name": "Win Card Generator — Friday EOD",
           "enabled": true,
@@ -1313,7 +1313,7 @@
         }
       ]
     },
-    "lastUpdated": "2026-12-10T12:45:10.991Z"
+    "lastUpdated": "2026-12-10T18:07:11.787Z"
   },
   "competitorIntel": {
     "topCompetitors": [
@@ -1408,17 +1408,17 @@
     "lossCount": 174,
     "totalTier1": 602,
     "generatedAt": "2026-12-09T20:07:13.211Z",
-    "lastUpdated": "2026-12-10T12:45:10.992Z"
+    "lastUpdated": "2026-12-10T18:07:11.788Z"
   },
   "dealBriefs": {
-    "lastPsaRun": "2026-12-10T03:15:04.686Z",
+    "lastPsaRun": "2026-12-10T14:15:03.304Z",
     "lastPsaCount": 1,
-    "lastBillingRun": "2026-12-10T03:20:03.900Z",
+    "lastBillingRun": "2026-12-10T14:20:03.963Z",
     "totalPsaProcessed": 116,
     "totalBillingProcessed": 15,
-    "psaStatus": "ok",
-    "billingStatus": "ok",
-    "lastUpdated": "2026-12-10T12:45:10.992Z"
+    "psaStatus": "fresh",
+    "billingStatus": "fresh",
+    "lastUpdated": "2026-12-10T18:07:11.788Z"
   },
   "marketProduct": {
     "mspLastRun": "2026-12-09T12:18:44.037Z",
@@ -1430,6 +1430,6 @@
       "topCompetitor": "QuickBooks",
       "topCompetitorCount": 409
     },
-    "lastUpdated": "2026-12-10T12:45:10.992Z"
+    "lastUpdated": "2026-12-10T18:07:11.788Z"
   }
 }
