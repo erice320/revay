@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated": "2026-12-24T12:45:04.576Z",
+    "generated": "2026-12-24T18:07:04.119Z",
     "status": "LIVE",
     "builder": "ops-snapshot-builder.js v2"
   },
@@ -52,8 +52,8 @@
     ],
     "meetingCount": 5,
     "vipEmails": [],
-    "generatedAt": "2026-12-24T12:45:04.840Z",
-    "lastUpdated": "2026-12-24T12:45:04.840Z"
+    "generatedAt": "2026-12-24T18:07:04.560Z",
+    "lastUpdated": "2026-12-24T18:07:04.560Z"
   },
   "pipeline": {
     "openPipelineMrr": 180125,
@@ -98,7 +98,7 @@
       "daysRemaining": 7,
       "requiredDailyRunRate": 8901,
       "wonCount": 16,
-      "lastUpdated": "2026-12-24T12:45:05.913Z"
+      "lastUpdated": "2026-12-24T18:07:05.760Z"
     },
     "recentWins": [
       {
@@ -181,7 +181,7 @@
         "winRate": null
       }
     ],
-    "lastUpdated": "2026-12-24T12:45:05.913Z"
+    "lastUpdated": "2026-12-24T18:07:05.760Z"
   },
   "callIntelligence": {
     "callsThisWeek": 100,
@@ -214,7 +214,7 @@
         "state": "ENDED"
       }
     ],
-    "lastUpdated": "2026-12-24T12:45:06.368Z"
+    "lastUpdated": "2026-12-24T18:07:06.180Z"
   },
   "newBusiness": {
     "newDealsOpenedMtd": 48,
@@ -224,6 +224,12 @@
     "meetingsBookedMtd": 80,
     "topSequences": [
       {
+        "name": "MSP Sequence Q4'26",
+        "enrolled": 6556,
+        "openRate": 0.452,
+        "replyRate": 0.001
+      },
+      {
         "name": "Telecom Sequence Q4'26",
         "enrolled": 297,
         "openRate": 0.376,
@@ -232,17 +238,11 @@
       {
         "name": "Christmas 2026",
         "enrolled": 134,
-        "openRate": 0.418,
+        "openRate": 0.425,
         "replyRate": 0.007
-      },
-      {
-        "name": "MSP Sequence Q4'26",
-        "enrolled": 6556,
-        "openRate": 0.452,
-        "replyRate": 0.001
       }
     ],
-    "lastUpdated": "2026-12-24T12:45:06.887Z"
+    "lastUpdated": "2026-12-24T18:07:06.598Z"
   },
   "customerHealth": {
     "onboardingActive": 0,
@@ -256,7 +256,7 @@
     "communityNewPosts": 0,
     "communityUnanswered": 0,
     "atRiskAccounts": [],
-    "lastUpdated": "2026-12-24T12:45:10.190Z"
+    "lastUpdated": "2026-12-24T18:07:10.439Z"
   },
   "agentHealth": {
     "cronJobsTotal": 49,
@@ -269,9 +269,15 @@
     "lastOnboardingStatus": "unknown",
     "errorJobs": [
       {
+        "name": "Ops Command Center — Daily Snapshot",
+        "id": "12f0d64a",
+        "lastError": "LIVE — Ops snapshot built and published successfully.\n\nNon-critical section issue:\n- **Customer Health:** Zendesk authentication failed with HTTP 401. PSA health continued successfully.\n\nNo FATAL errors.",
+        "since": "2026-12-23"
+      },
+      {
         "name": "heartbeat-main",
         "id": "371b6292",
-        "lastError": "heartbeat skipped: quiet-hours",
+        "lastError": "heartbeat skipped: empty-heartbeat-file",
         "since": "2026-12-24"
       },
       {
@@ -279,31 +285,45 @@
         "id": "46e77f37",
         "lastError": "FAILURE: Auto-brief generator exited with code 1 and produced no final success summary.\n\n- New Rev.io deals: 4\n- Delivery statuses: none; brief generation did not begin\n- Cause: brief template URL returned HTTP 404 (`sales-brief.html`)",
         "since": "2026-12-24"
-      },
-      {
-        "name": "Ops Command Center — Daily Snapshot",
-        "id": "12f0d64a",
-        "lastError": "LIVE — Ops snapshot built and published successfully.\n\nNon-critical section issue:\n- **Customer Health:** Zendesk authentication failed with HTTP 401. PSA health continued successfully.\n\nNo FATAL errors.",
-        "since": "2026-12-23"
       }
     ],
     "allJobs": [
       {
-        "id": "b31d4f94",
-        "name": "Ops Command Center Morning Refresh",
+        "id": "12f0d64a",
+        "name": "Ops Command Center — Daily Snapshot",
+        "enabled": true,
+        "status": "false_green_diagnostic_failure",
+        "lastRunAt": "2026-12-23T18:07:00.014Z",
+        "lastError": "LIVE — Ops snapshot built and published successfully.\n\nNon-critical section issue:\n- **Customer Health:** Zendesk authentication failed with HTTP 401. PSA health continued successfully.\n\nNo FATAL errors.",
+        "schedule": "7 12 * * 1-5",
+        "category": "Delivery"
+      },
+      {
+        "id": "de15ed4b",
+        "name": "Outreach Token Auto-Refresh",
         "enabled": true,
         "status": "ok",
-        "lastRunAt": "2026-12-23T12:45:00.016Z",
+        "lastRunAt": "2026-12-24T17:07:43.996Z",
         "lastError": null,
-        "schedule": "45 6 * * 1-5",
-        "category": "Delivery"
+        "schedule": "every",
+        "category": "Infrastructure"
+      },
+      {
+        "id": "e31a2ae9",
+        "name": "New Rev.io minimum transition response watcher",
+        "enabled": true,
+        "status": "ok",
+        "lastRunAt": "2026-12-24T18:00:08.558Z",
+        "lastError": null,
+        "schedule": "*/30 8-20 * * 1-5",
+        "category": "System"
       },
       {
         "id": "8bd20462",
         "name": "Local Infrastructure Watchdog — hourly fallback",
         "enabled": true,
         "status": "ok",
-        "lastRunAt": "2026-12-24T11:49:10.266Z",
+        "lastRunAt": "2026-12-24T17:49:10.361Z",
         "lastError": null,
         "schedule": "every",
         "category": "System"
@@ -313,49 +333,9 @@
         "name": "heartbeat-main",
         "enabled": true,
         "status": "skipped",
-        "lastRunAt": "2026-12-24T11:56:13.689Z",
-        "lastError": "heartbeat skipped: quiet-hours",
+        "lastRunAt": "2026-12-24T17:56:13.779Z",
+        "lastError": "heartbeat skipped: empty-heartbeat-file",
         "schedule": "every",
-        "category": "System"
-      },
-      {
-        "id": "de15ed4b",
-        "name": "Outreach Token Auto-Refresh",
-        "enabled": true,
-        "status": "ok",
-        "lastRunAt": "2026-12-24T12:07:43.903Z",
-        "lastError": null,
-        "schedule": "every",
-        "category": "Infrastructure"
-      },
-      {
-        "id": "848dd2e6",
-        "name": "Kaia Pipeline Health Check",
-        "enabled": true,
-        "status": "ok",
-        "lastRunAt": "2026-12-23T13:30:00.017Z",
-        "lastError": null,
-        "schedule": "30 7 * * 1-5",
-        "category": "Intelligence"
-      },
-      {
-        "id": "e31a2ae9",
-        "name": "New Rev.io minimum transition response watcher",
-        "enabled": true,
-        "status": "ok",
-        "lastRunAt": "2026-12-24T02:30:08.559Z",
-        "lastError": null,
-        "schedule": "*/30 8-20 * * 1-5",
-        "category": "System"
-      },
-      {
-        "id": "9e362558",
-        "name": "Daily Cron Health Check",
-        "enabled": true,
-        "status": "ok",
-        "lastRunAt": "2026-12-23T14:12:00.016Z",
-        "lastError": null,
-        "schedule": "12 8 * * 1-5",
         "category": "System"
       },
       {
@@ -363,7 +343,7 @@
         "name": "New Rev.io Auto-Brief Generator",
         "enabled": true,
         "status": "false_green_diagnostic_failure",
-        "lastRunAt": "2026-12-24T03:15:00.015Z",
+        "lastRunAt": "2026-12-24T14:15:00.016Z",
         "lastError": "FAILURE: Auto-brief generator exited with code 1 and produced no final success summary.\n\n- New Rev.io deals: 4\n- Delivery statuses: none; brief generation did not begin\n- Cause: brief template URL returned HTTP 404 (`sales-brief.html`)",
         "schedule": "15 8,13,18,21 * * 1-5",
         "category": "System"
@@ -373,69 +353,9 @@
         "name": "Billing Auto-Brief Generator",
         "enabled": true,
         "status": "ok",
-        "lastRunAt": "2026-12-24T03:20:00.016Z",
+        "lastRunAt": "2026-12-24T14:20:00.016Z",
         "lastError": null,
         "schedule": "20 8,13,18,21 * * 1-5",
-        "category": "Delivery"
-      },
-      {
-        "id": "afc5c57b",
-        "name": "Onboarding Digest Cleanup Run",
-        "enabled": true,
-        "status": "ok",
-        "lastRunAt": "2026-12-23T14:27:00.017Z",
-        "lastError": "SUCCESS — raw exit code: 0\n\nFinal counts:\n- Transcripts found: 30\n- Onboarding calls: 19 total, 18 new\n- Calls processed: 4\n- Deferred to cleanup cron: 14\n- Clients analyzed: 4\n- Logged to Notion: 4\n- Analysis errors: 0\n- Average score: 69/100\n- Risk: 0 Critical, 1 High, 3 Medium, 0 Low\n- Discord digests sent: 0 (suppressed)",
-        "schedule": "27 8 * * 1-5",
-        "category": "Intelligence"
-      },
-      {
-        "id": "6af65023",
-        "name": "Onboarding Brief Coverage Guard",
-        "enabled": true,
-        "status": "ok",
-        "lastRunAt": "2026-12-24T03:35:00.016Z",
-        "lastError": null,
-        "schedule": "35 8,13,18,21 * * 1-5",
-        "category": "System"
-      },
-      {
-        "id": "694a91b3",
-        "name": "Bookings Pacing Refresh",
-        "enabled": true,
-        "status": "ok",
-        "lastRunAt": "2026-12-23T23:35:08.004Z",
-        "lastError": null,
-        "schedule": "33 14,19,23 * * 1-5",
-        "category": "Delivery"
-      },
-      {
-        "id": "4530a7d8",
-        "name": "Twice-Daily Consolidated Operations Digest",
-        "enabled": true,
-        "status": "ok",
-        "lastRunAt": "2026-12-23T23:00:00.017Z",
-        "lastError": null,
-        "schedule": "0 9,17 * * *",
-        "category": "System"
-      },
-      {
-        "id": "782903ab",
-        "name": "Onboarding Digest Cleanup Run 2",
-        "enabled": true,
-        "status": "ok",
-        "lastRunAt": "2026-12-23T15:23:00.015Z",
-        "lastError": "SUCCESS — raw exit code: **0**\n\nFinal counts:\n- Processed calls: **4**\n- Clients: **4**\n- Analysis errors: **0**\n- Logged to Notion: **4**\n- Average score: **63/100**\n- Risk: **0 Critical, 1 High, 3 Medium, 0 Low**\n- Deferred to cleanup cron: **8**",
-        "schedule": "23 9 * * 1-5",
-        "category": "Intelligence"
-      },
-      {
-        "id": "12f0d64a",
-        "name": "Ops Command Center — Daily Snapshot",
-        "enabled": true,
-        "status": "false_green_diagnostic_failure",
-        "lastRunAt": "2026-12-23T18:07:00.014Z",
-        "lastError": "LIVE — Ops snapshot built and published successfully.\n\nNon-critical section issue:\n- **Customer Health:** Zendesk authentication failed with HTTP 401. PSA health continued successfully.\n\nNo FATAL errors.",
-        "schedule": "7 12 * * 1-5",
         "category": "Delivery"
       },
       {
@@ -457,6 +377,26 @@
         "lastError": null,
         "schedule": "32 13 * * 1-5",
         "category": "System"
+      },
+      {
+        "id": "6af65023",
+        "name": "Onboarding Brief Coverage Guard",
+        "enabled": true,
+        "status": "ok",
+        "lastRunAt": "2026-12-24T14:35:00.017Z",
+        "lastError": null,
+        "schedule": "35 8,13,18,21 * * 1-5",
+        "category": "System"
+      },
+      {
+        "id": "694a91b3",
+        "name": "Bookings Pacing Refresh",
+        "enabled": true,
+        "status": "ok",
+        "lastRunAt": "2026-12-24T14:35:08.006Z",
+        "lastError": null,
+        "schedule": "33 14,19,23 * * 1-5",
+        "category": "Delivery"
       },
       {
         "id": "6216fa3b",
@@ -517,6 +457,16 @@
         "lastError": null,
         "schedule": "38 15 * * 1-5",
         "category": "Intelligence"
+      },
+      {
+        "id": "4530a7d8",
+        "name": "Twice-Daily Consolidated Operations Digest",
+        "enabled": true,
+        "status": "ok",
+        "lastRunAt": "2026-12-24T15:00:00.017Z",
+        "lastError": null,
+        "schedule": "0 9,17 * * *",
+        "category": "System"
       },
       {
         "id": "14e6f507",
@@ -616,6 +566,56 @@
         "lastRunAt": "2026-12-24T12:30:00.018Z",
         "lastError": null,
         "schedule": "30 6 * * 1-5",
+        "category": "Intelligence"
+      },
+      {
+        "id": "b31d4f94",
+        "name": "Ops Command Center Morning Refresh",
+        "enabled": true,
+        "status": "ok",
+        "lastRunAt": "2026-12-24T12:45:00.016Z",
+        "lastError": null,
+        "schedule": "45 6 * * 1-5",
+        "category": "Delivery"
+      },
+      {
+        "id": "848dd2e6",
+        "name": "Kaia Pipeline Health Check",
+        "enabled": true,
+        "status": "ok",
+        "lastRunAt": "2026-12-24T13:30:00.017Z",
+        "lastError": null,
+        "schedule": "30 7 * * 1-5",
+        "category": "Intelligence"
+      },
+      {
+        "id": "9e362558",
+        "name": "Daily Cron Health Check",
+        "enabled": true,
+        "status": "ok",
+        "lastRunAt": "2026-12-24T14:12:00.016Z",
+        "lastError": null,
+        "schedule": "12 8 * * 1-5",
+        "category": "System"
+      },
+      {
+        "id": "afc5c57b",
+        "name": "Onboarding Digest Cleanup Run",
+        "enabled": true,
+        "status": "ok",
+        "lastRunAt": "2026-12-24T14:27:00.015Z",
+        "lastError": "SUCCESS — raw exit code: 0\n\nFinal counts:\n- Transcripts found: 30\n- Onboarding calls: 19 total, 18 new\n- Calls processed: 4\n- Deferred to cleanup cron: 14\n- Clients analyzed: 4\n- Logged to Notion: 4\n- Analysis errors: 0\n- Average score: 69/100\n- Risk: 0 Critical, 1 High, 3 Medium, 0 Low\n- Discord digests sent: 0 (suppressed)",
+        "schedule": "27 8 * * 1-5",
+        "category": "Intelligence"
+      },
+      {
+        "id": "782903ab",
+        "name": "Onboarding Digest Cleanup Run 2",
+        "enabled": true,
+        "status": "ok",
+        "lastRunAt": "2026-12-24T15:23:00.016Z",
+        "lastError": "SUCCESS — raw exit code: **0**\n\nFinal counts:\n- Processed calls: **4**\n- Clients: **4**\n- Analysis errors: **0**\n- Logged to Notion: **4**\n- Average score: **63/100**\n- Risk: **0 Critical, 1 High, 3 Medium, 0 Low**\n- Deferred to cleanup cron: **8**",
+        "schedule": "23 9 * * 1-5",
         "category": "Intelligence"
       },
       {
@@ -782,36 +782,6 @@
     "byCategory": {
       "Delivery": [
         {
-          "id": "b31d4f94",
-          "name": "Ops Command Center Morning Refresh",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-12-23T12:45:00.016Z",
-          "lastError": null,
-          "schedule": "45 6 * * 1-5",
-          "category": "Delivery"
-        },
-        {
-          "id": "c763deb2",
-          "name": "Billing Auto-Brief Generator",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-12-24T03:20:00.016Z",
-          "lastError": null,
-          "schedule": "20 8,13,18,21 * * 1-5",
-          "category": "Delivery"
-        },
-        {
-          "id": "694a91b3",
-          "name": "Bookings Pacing Refresh",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-12-23T23:35:08.004Z",
-          "lastError": null,
-          "schedule": "33 14,19,23 * * 1-5",
-          "category": "Delivery"
-        },
-        {
           "id": "12f0d64a",
           "name": "Ops Command Center — Daily Snapshot",
           "enabled": true,
@@ -822,6 +792,26 @@
           "category": "Delivery"
         },
         {
+          "id": "c763deb2",
+          "name": "Billing Auto-Brief Generator",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-12-24T14:20:00.016Z",
+          "lastError": null,
+          "schedule": "20 8,13,18,21 * * 1-5",
+          "category": "Delivery"
+        },
+        {
+          "id": "694a91b3",
+          "name": "Bookings Pacing Refresh",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-12-24T14:35:08.006Z",
+          "lastError": null,
+          "schedule": "33 14,19,23 * * 1-5",
+          "category": "Delivery"
+        },
+        {
           "id": "82b4e119",
           "name": "daily-sales-snapshot",
           "enabled": true,
@@ -829,6 +819,16 @@
           "lastRunAt": "2026-12-23T20:02:00.015Z",
           "lastError": null,
           "schedule": "2 14 * * 1-5",
+          "category": "Delivery"
+        },
+        {
+          "id": "b31d4f94",
+          "name": "Ops Command Center Morning Refresh",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-12-24T12:45:00.016Z",
+          "lastError": null,
+          "schedule": "45 6 * * 1-5",
           "category": "Delivery"
         },
         {
@@ -882,13 +882,65 @@
           "category": "Delivery"
         }
       ],
+      "Infrastructure": [
+        {
+          "id": "de15ed4b",
+          "name": "Outreach Token Auto-Refresh",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-12-24T17:07:43.996Z",
+          "lastError": null,
+          "schedule": "every",
+          "category": "Infrastructure"
+        },
+        {
+          "id": "e9496695",
+          "name": "Microsoft Graph Auth Health Check",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-12-23T20:12:00.015Z",
+          "lastError": null,
+          "schedule": "12 14 * * 1-5",
+          "category": "Infrastructure"
+        },
+        {
+          "id": "c12c38b0",
+          "name": "Nightly Git Backup",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-12-24T10:09:00.015Z",
+          "lastError": "DONE",
+          "schedule": "9 4 * * *",
+          "category": "Infrastructure"
+        },
+        {
+          "id": "25658eb9",
+          "name": "AzCopy Log Cleanup",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-12-20T10:16:00.015Z",
+          "lastError": null,
+          "schedule": "16 4 * * 0",
+          "category": "Infrastructure"
+        }
+      ],
       "System": [
+        {
+          "id": "e31a2ae9",
+          "name": "New Rev.io minimum transition response watcher",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-12-24T18:00:08.558Z",
+          "lastError": null,
+          "schedule": "*/30 8-20 * * 1-5",
+          "category": "System"
+        },
         {
           "id": "8bd20462",
           "name": "Local Infrastructure Watchdog — hourly fallback",
           "enabled": true,
           "status": "ok",
-          "lastRunAt": "2026-12-24T11:49:10.266Z",
+          "lastRunAt": "2026-12-24T17:49:10.361Z",
           "lastError": null,
           "schedule": "every",
           "category": "System"
@@ -898,29 +950,9 @@
           "name": "heartbeat-main",
           "enabled": true,
           "status": "skipped",
-          "lastRunAt": "2026-12-24T11:56:13.689Z",
-          "lastError": "heartbeat skipped: quiet-hours",
+          "lastRunAt": "2026-12-24T17:56:13.779Z",
+          "lastError": "heartbeat skipped: empty-heartbeat-file",
           "schedule": "every",
-          "category": "System"
-        },
-        {
-          "id": "e31a2ae9",
-          "name": "New Rev.io minimum transition response watcher",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-12-24T02:30:08.559Z",
-          "lastError": null,
-          "schedule": "*/30 8-20 * * 1-5",
-          "category": "System"
-        },
-        {
-          "id": "9e362558",
-          "name": "Daily Cron Health Check",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-12-23T14:12:00.016Z",
-          "lastError": null,
-          "schedule": "12 8 * * 1-5",
           "category": "System"
         },
         {
@@ -928,29 +960,9 @@
           "name": "New Rev.io Auto-Brief Generator",
           "enabled": true,
           "status": "false_green_diagnostic_failure",
-          "lastRunAt": "2026-12-24T03:15:00.015Z",
+          "lastRunAt": "2026-12-24T14:15:00.016Z",
           "lastError": "FAILURE: Auto-brief generator exited with code 1 and produced no final success summary.\n\n- New Rev.io deals: 4\n- Delivery statuses: none; brief generation did not begin\n- Cause: brief template URL returned HTTP 404 (`sales-brief.html`)",
           "schedule": "15 8,13,18,21 * * 1-5",
-          "category": "System"
-        },
-        {
-          "id": "6af65023",
-          "name": "Onboarding Brief Coverage Guard",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-12-24T03:35:00.016Z",
-          "lastError": null,
-          "schedule": "35 8,13,18,21 * * 1-5",
-          "category": "System"
-        },
-        {
-          "id": "4530a7d8",
-          "name": "Twice-Daily Consolidated Operations Digest",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-12-23T23:00:00.017Z",
-          "lastError": null,
-          "schedule": "0 9,17 * * *",
           "category": "System"
         },
         {
@@ -964,6 +976,16 @@
           "category": "System"
         },
         {
+          "id": "6af65023",
+          "name": "Onboarding Brief Coverage Guard",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-12-24T14:35:00.017Z",
+          "lastError": null,
+          "schedule": "35 8,13,18,21 * * 1-5",
+          "category": "System"
+        },
+        {
           "id": "6216fa3b",
           "name": "Prospecting Pipeline Health Check",
           "enabled": true,
@@ -971,6 +993,16 @@
           "lastRunAt": "2026-12-23T19:36:00.015Z",
           "lastError": "HEALTHY",
           "schedule": "36 13 * * 1-5",
+          "category": "System"
+        },
+        {
+          "id": "4530a7d8",
+          "name": "Twice-Daily Consolidated Operations Digest",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-12-24T15:00:00.017Z",
+          "lastError": null,
+          "schedule": "0 9,17 * * *",
           "category": "System"
         },
         {
@@ -1044,6 +1076,16 @@
           "category": "System"
         },
         {
+          "id": "9e362558",
+          "name": "Daily Cron Health Check",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-12-24T14:12:00.016Z",
+          "lastError": null,
+          "schedule": "12 8 * * 1-5",
+          "category": "System"
+        },
+        {
           "id": "2b945e1f",
           "name": "Weekly New Rev.io Onboarding Snapshot Ledger + Deck",
           "enabled": true,
@@ -1104,79 +1146,7 @@
           "category": "System"
         }
       ],
-      "Infrastructure": [
-        {
-          "id": "de15ed4b",
-          "name": "Outreach Token Auto-Refresh",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-12-24T12:07:43.903Z",
-          "lastError": null,
-          "schedule": "every",
-          "category": "Infrastructure"
-        },
-        {
-          "id": "e9496695",
-          "name": "Microsoft Graph Auth Health Check",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-12-23T20:12:00.015Z",
-          "lastError": null,
-          "schedule": "12 14 * * 1-5",
-          "category": "Infrastructure"
-        },
-        {
-          "id": "c12c38b0",
-          "name": "Nightly Git Backup",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-12-24T10:09:00.015Z",
-          "lastError": "DONE",
-          "schedule": "9 4 * * *",
-          "category": "Infrastructure"
-        },
-        {
-          "id": "25658eb9",
-          "name": "AzCopy Log Cleanup",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-12-20T10:16:00.015Z",
-          "lastError": null,
-          "schedule": "16 4 * * 0",
-          "category": "Infrastructure"
-        }
-      ],
       "Intelligence": [
-        {
-          "id": "848dd2e6",
-          "name": "Kaia Pipeline Health Check",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-12-23T13:30:00.017Z",
-          "lastError": null,
-          "schedule": "30 7 * * 1-5",
-          "category": "Intelligence"
-        },
-        {
-          "id": "afc5c57b",
-          "name": "Onboarding Digest Cleanup Run",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-12-23T14:27:00.017Z",
-          "lastError": "SUCCESS — raw exit code: 0\n\nFinal counts:\n- Transcripts found: 30\n- Onboarding calls: 19 total, 18 new\n- Calls processed: 4\n- Deferred to cleanup cron: 14\n- Clients analyzed: 4\n- Logged to Notion: 4\n- Analysis errors: 0\n- Average score: 69/100\n- Risk: 0 Critical, 1 High, 3 Medium, 0 Low\n- Discord digests sent: 0 (suppressed)",
-          "schedule": "27 8 * * 1-5",
-          "category": "Intelligence"
-        },
-        {
-          "id": "782903ab",
-          "name": "Onboarding Digest Cleanup Run 2",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-12-23T15:23:00.015Z",
-          "lastError": "SUCCESS — raw exit code: **0**\n\nFinal counts:\n- Processed calls: **4**\n- Clients: **4**\n- Analysis errors: **0**\n- Logged to Notion: **4**\n- Average score: **63/100**\n- Risk: **0 Critical, 1 High, 3 Medium, 0 Low**\n- Deferred to cleanup cron: **8**",
-          "schedule": "23 9 * * 1-5",
-          "category": "Intelligence"
-        },
         {
           "id": "4e1d90e2",
           "name": "Prospecting Call Analyzer",
@@ -1238,6 +1208,36 @@
           "category": "Intelligence"
         },
         {
+          "id": "848dd2e6",
+          "name": "Kaia Pipeline Health Check",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-12-24T13:30:00.017Z",
+          "lastError": null,
+          "schedule": "30 7 * * 1-5",
+          "category": "Intelligence"
+        },
+        {
+          "id": "afc5c57b",
+          "name": "Onboarding Digest Cleanup Run",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-12-24T14:27:00.015Z",
+          "lastError": "SUCCESS — raw exit code: 0\n\nFinal counts:\n- Transcripts found: 30\n- Onboarding calls: 19 total, 18 new\n- Calls processed: 4\n- Deferred to cleanup cron: 14\n- Clients analyzed: 4\n- Logged to Notion: 4\n- Analysis errors: 0\n- Average score: 69/100\n- Risk: 0 Critical, 1 High, 3 Medium, 0 Low\n- Discord digests sent: 0 (suppressed)",
+          "schedule": "27 8 * * 1-5",
+          "category": "Intelligence"
+        },
+        {
+          "id": "782903ab",
+          "name": "Onboarding Digest Cleanup Run 2",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-12-24T15:23:00.016Z",
+          "lastError": "SUCCESS — raw exit code: **0**\n\nFinal counts:\n- Processed calls: **4**\n- Clients: **4**\n- Analysis errors: **0**\n- Logged to Notion: **4**\n- Average score: **63/100**\n- Risk: **0 Critical, 1 High, 3 Medium, 0 Low**\n- Deferred to cleanup cron: **8**",
+          "schedule": "23 9 * * 1-5",
+          "category": "Intelligence"
+        },
+        {
           "id": "0f793687",
           "name": "Win Card Generator — Friday EOD",
           "enabled": true,
@@ -1279,7 +1279,7 @@
         }
       ]
     },
-    "lastUpdated": "2026-12-24T12:45:11.133Z"
+    "lastUpdated": "2026-12-24T18:07:11.346Z"
   },
   "competitorIntel": {
     "topCompetitors": [
@@ -1374,17 +1374,17 @@
     "lossCount": 174,
     "totalTier1": 602,
     "generatedAt": "2026-12-23T20:07:15.697Z",
-    "lastUpdated": "2026-12-24T12:45:11.133Z"
+    "lastUpdated": "2026-12-24T18:07:11.346Z"
   },
   "dealBriefs": {
     "lastPsaRun": "2026-12-16T19:15:04.468Z",
     "lastPsaCount": 1,
-    "lastBillingRun": "2026-12-24T03:20:04.439Z",
+    "lastBillingRun": "2026-12-24T14:20:04.304Z",
     "totalPsaProcessed": 118,
     "totalBillingProcessed": 15,
     "psaStatus": "stale",
-    "billingStatus": "ok",
-    "lastUpdated": "2026-12-24T12:45:11.133Z"
+    "billingStatus": "fresh",
+    "lastUpdated": "2026-12-24T18:07:11.347Z"
   },
   "marketProduct": {
     "mspLastRun": "2026-12-23T12:18:43.614Z",
@@ -1396,6 +1396,6 @@
       "topCompetitor": "QuickBooks",
       "topCompetitorCount": 409
     },
-    "lastUpdated": "2026-12-24T12:45:11.133Z"
+    "lastUpdated": "2026-12-24T18:07:11.347Z"
   }
 }
