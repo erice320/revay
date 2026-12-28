@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated": "2026-12-28T12:45:03.921Z",
+    "generated": "2026-12-28T18:07:03.928Z",
     "status": "LIVE",
     "builder": "ops-snapshot-builder.js v2"
   },
@@ -97,27 +97,27 @@
     ],
     "meetingCount": 8,
     "vipEmails": [],
-    "generatedAt": "2026-12-28T12:45:04.254Z",
-    "lastUpdated": "2026-12-28T12:45:04.254Z"
+    "generatedAt": "2026-12-28T18:07:04.427Z",
+    "lastUpdated": "2026-12-28T18:07:04.427Z"
   },
   "pipeline": {
-    "openPipelineMrr": 180125,
-    "openDeals": 58,
-    "weightedMrr": 81056,
-    "closingThisMonth": 58,
-    "closingThisMonthMrr": 180125,
-    "avgDealMrr": 3106,
-    "winRateMtd": 0.26666666666666666,
+    "openPipelineMrr": 172451,
+    "openDeals": 56,
+    "weightedMrr": 77603,
+    "closingThisMonth": 56,
+    "closingThisMonthMrr": 172451,
+    "avgDealMrr": 3079,
+    "winRateMtd": 0.265625,
     "stageBreakdown": [
       {
         "stage": "3 - Initial Product Demo",
-        "count": 11,
-        "mrr": 82554
+        "count": 10,
+        "mrr": 84034
       },
       {
         "stage": "2 - Discovery Completed",
-        "count": 21,
-        "mrr": 60910
+        "count": 20,
+        "mrr": 51483
       },
       {
         "stage": "1- Discovery Scheduled",
@@ -126,26 +126,33 @@
       },
       {
         "stage": "4 - Proposal Sent",
-        "count": 10,
-        "mrr": 14995
+        "count": 11,
+        "mrr": 15257
       },
       {
-        "stage": "6 - Verbal Commit",
-        "count": 2,
-        "mrr": 209
+        "stage": "5 - Product / Contract Validated",
+        "count": 1,
+        "mrr": 220
       }
     ],
     "bookingsPacing": {
-      "actualMrr": 12691,
+      "actualMrr": 12778,
       "targetMrr": 75000,
       "pacePct": 17,
       "daysIntoMonth": 28,
       "daysRemaining": 3,
-      "requiredDailyRunRate": 20770,
-      "wonCount": 16,
-      "lastUpdated": "2026-12-28T12:45:05.513Z"
+      "requiredDailyRunRate": 20741,
+      "wonCount": 17,
+      "lastUpdated": "2026-12-28T18:07:05.638Z"
     },
     "recentWins": [
+      {
+        "id": "006PX00000iTg7OYAS",
+        "name": "Southeast Network-AR Payments (CC only)",
+        "amount": 87,
+        "accountName": "Southeast Network Specialists",
+        "closeDate": "2026-12-28"
+      },
       {
         "id": "006PX00000kCstQYAS",
         "name": "OTSworx",
@@ -172,13 +179,6 @@
         "name": "Memory Lane Computer - Monthly Min Increase",
         "amount": 73,
         "accountName": "Memory Lane Computers",
-        "closeDate": "2026-12-17"
-      },
-      {
-        "id": "006PX00000jiZ09YAE",
-        "name": "KassNet",
-        "amount": 1200,
-        "accountName": "KassNet, Inc.",
         "closeDate": "2026-12-17"
       }
     ],
@@ -226,12 +226,12 @@
         "winRate": null
       }
     ],
-    "lastUpdated": "2026-12-28T12:45:05.514Z"
+    "lastUpdated": "2026-12-28T18:07:05.638Z"
   },
   "callIntelligence": {
     "callsThisWeek": 100,
-    "callsYesterday": 0,
-    "lastRunProcessed": 10,
+    "callsYesterday": 100,
+    "lastRunProcessed": 0,
     "flaggedFollowUps": 0,
     "topThemes": [
       "Pricing objection",
@@ -241,53 +241,53 @@
     ],
     "recentCalls": [
       {
-        "title": "Jake Borah - Michael Walsh",
-        "date": "2026-12-23",
-        "durationMin": 0,
+        "title": "Petrit Xhigoli - Talha Zaheer",
+        "date": "2026-12-28",
+        "durationMin": 1,
         "state": "ENDED"
       },
       {
-        "title": "Petrit Xhigoli - Patrick Searcy",
-        "date": "2026-12-23",
-        "durationMin": 0,
+        "title": "Petrit Xhigoli - James -",
+        "date": "2026-12-28",
+        "durationMin": 1,
         "state": "ENDED"
       },
       {
-        "title": "Jake Borah - Joe Hite",
-        "date": "2026-12-23",
-        "durationMin": 0,
+        "title": "Blake Boatright - Larry Lavorgna",
+        "date": "2026-12-28",
+        "durationMin": 6,
         "state": "ENDED"
       }
     ],
-    "lastUpdated": "2026-12-28T12:45:05.980Z"
+    "lastUpdated": "2026-12-28T18:07:06.180Z"
   },
   "newBusiness": {
-    "newDealsOpenedMtd": 48,
-    "sequencesActive": 41,
-    "newEnrollmentsThisWeek": 12234,
-    "repliesThisWeek": 256,
-    "meetingsBookedMtd": 80,
+    "newDealsOpenedMtd": 46,
+    "sequencesActive": 42,
+    "newEnrollmentsThisWeek": 12194,
+    "repliesThisWeek": 257,
+    "meetingsBookedMtd": 81,
     "topSequences": [
       {
-        "name": "Telecom Sequence Q4'26",
-        "enrolled": 297,
-        "openRate": 0.377,
-        "replyRate": 0
+        "name": "New Year",
+        "enrolled": 0,
+        "openRate": null,
+        "replyRate": null
+      },
+      {
+        "name": "CBR Sequence - Q4'26",
+        "enrolled": 134,
+        "openRate": 0.535,
+        "replyRate": 0.114
       },
       {
         "name": "MSP Sequence Q4'26",
-        "enrolled": 6555,
-        "openRate": 0.451,
+        "enrolled": 6585,
+        "openRate": 0.447,
         "replyRate": 0.001
-      },
-      {
-        "name": "Christmas 2026",
-        "enrolled": 137,
-        "openRate": 0.445,
-        "replyRate": 0.015
       }
     ],
-    "lastUpdated": "2026-12-28T12:45:06.426Z"
+    "lastUpdated": "2026-12-28T18:07:06.580Z"
   },
   "customerHealth": {
     "onboardingActive": 0,
@@ -301,7 +301,7 @@
     "communityNewPosts": 0,
     "communityUnanswered": 0,
     "atRiskAccounts": [],
-    "lastUpdated": "2026-12-28T12:45:10.345Z"
+    "lastUpdated": "2026-12-28T18:07:10.241Z"
   },
   "agentHealth": {
     "cronJobsTotal": 49,
@@ -316,33 +316,53 @@
       {
         "name": "heartbeat-main",
         "id": "371b6292",
-        "lastError": "heartbeat skipped: quiet-hours",
+        "lastError": "heartbeat skipped: empty-heartbeat-file",
         "since": "2026-12-28"
       },
       {
         "name": "New Rev.io Auto-Brief Generator",
         "id": "46e77f37",
         "lastError": "FAILURE: Auto-Brief Generator exited with code 1 and produced no final success summary.\n\n- New Rev.io deals found: 4\n- Excluded monthly/minimum increase deals: 1\n- Delivery statuses: none—the brief template fetch failed with HTTP 404 from GitHub Pages.",
-        "since": "2026-12-26"
+        "since": "2026-12-28"
       }
     ],
     "allJobs": [
       {
-        "id": "b31d4f94",
-        "name": "Ops Command Center Morning Refresh",
+        "id": "12f0d64a",
+        "name": "Ops Command Center — Daily Snapshot",
         "enabled": true,
         "status": "ok",
-        "lastRunAt": "2026-12-25T12:45:00.017Z",
+        "lastRunAt": "2026-12-25T18:07:00.014Z",
         "lastError": null,
-        "schedule": "45 6 * * 1-5",
+        "schedule": "7 12 * * 1-5",
         "category": "Delivery"
+      },
+      {
+        "id": "de15ed4b",
+        "name": "Outreach Token Auto-Refresh",
+        "enabled": true,
+        "status": "ok",
+        "lastRunAt": "2026-12-28T17:07:49.924Z",
+        "lastError": null,
+        "schedule": "every",
+        "category": "Infrastructure"
+      },
+      {
+        "id": "e31a2ae9",
+        "name": "New Rev.io minimum transition response watcher",
+        "enabled": true,
+        "status": "ok",
+        "lastRunAt": "2026-12-28T18:00:08.558Z",
+        "lastError": null,
+        "schedule": "*/30 8-20 * * 1-5",
+        "category": "System"
       },
       {
         "id": "8bd20462",
         "name": "Local Infrastructure Watchdog — hourly fallback",
         "enabled": true,
         "status": "ok",
-        "lastRunAt": "2026-12-28T11:49:11.783Z",
+        "lastRunAt": "2026-12-28T17:49:11.879Z",
         "lastError": null,
         "schedule": "every",
         "category": "System"
@@ -352,69 +372,9 @@
         "name": "heartbeat-main",
         "enabled": true,
         "status": "skipped",
-        "lastRunAt": "2026-12-28T11:56:15.099Z",
-        "lastError": "heartbeat skipped: quiet-hours",
+        "lastRunAt": "2026-12-28T17:56:15.187Z",
+        "lastError": "heartbeat skipped: empty-heartbeat-file",
         "schedule": "every",
-        "category": "System"
-      },
-      {
-        "id": "cc85c724",
-        "name": "Monday Week Ahead Brief",
-        "enabled": true,
-        "status": "ok",
-        "lastRunAt": "2026-12-21T13:05:00.015Z",
-        "lastError": null,
-        "schedule": "5 7 * * 1",
-        "category": "Delivery"
-      },
-      {
-        "id": "de15ed4b",
-        "name": "Outreach Token Auto-Refresh",
-        "enabled": true,
-        "status": "ok",
-        "lastRunAt": "2026-12-28T12:07:49.828Z",
-        "lastError": null,
-        "schedule": "every",
-        "category": "Infrastructure"
-      },
-      {
-        "id": "13e36df8",
-        "name": "Kaia Intelligence Pipeline (Monday — 3-day window)",
-        "enabled": true,
-        "status": "ok",
-        "lastRunAt": "2026-12-21T13:21:00.017Z",
-        "lastError": "Kaia pipeline succeeded (`DONE`, exit code 0).\n\n- Calls: 4 T1 + 6 T2\n- Analysis: 10 succeeded, 0 failed\n- Notion rows: 10 written\n- Discord: Product ✓ | GTM ✓",
-        "schedule": "21 7 * * 1",
-        "category": "Intelligence"
-      },
-      {
-        "id": "848dd2e6",
-        "name": "Kaia Pipeline Health Check",
-        "enabled": true,
-        "status": "ok",
-        "lastRunAt": "2026-12-25T13:30:00.019Z",
-        "lastError": null,
-        "schedule": "30 7 * * 1-5",
-        "category": "Intelligence"
-      },
-      {
-        "id": "e31a2ae9",
-        "name": "New Rev.io minimum transition response watcher",
-        "enabled": true,
-        "status": "ok",
-        "lastRunAt": "2026-12-26T02:30:08.562Z",
-        "lastError": null,
-        "schedule": "*/30 8-20 * * 1-5",
-        "category": "System"
-      },
-      {
-        "id": "9e362558",
-        "name": "Daily Cron Health Check",
-        "enabled": true,
-        "status": "ok",
-        "lastRunAt": "2026-12-25T14:12:00.015Z",
-        "lastError": null,
-        "schedule": "12 8 * * 1-5",
         "category": "System"
       },
       {
@@ -422,19 +382,9 @@
         "name": "New Rev.io Auto-Brief Generator",
         "enabled": true,
         "status": "false_green_diagnostic_failure",
-        "lastRunAt": "2026-12-26T03:15:00.015Z",
+        "lastRunAt": "2026-12-28T14:15:00.016Z",
         "lastError": "FAILURE: Auto-Brief Generator exited with code 1 and produced no final success summary.\n\n- New Rev.io deals found: 4\n- Excluded monthly/minimum increase deals: 1\n- Delivery statuses: none—the brief template fetch failed with HTTP 404 from GitHub Pages.",
         "schedule": "15 8,13,18,21 * * 1-5",
-        "category": "System"
-      },
-      {
-        "id": "2b945e1f",
-        "name": "Weekly New Rev.io Onboarding Snapshot Ledger + Deck",
-        "enabled": true,
-        "status": "ok",
-        "lastRunAt": "2026-12-21T14:20:00.016Z",
-        "lastError": null,
-        "schedule": "20 8 * * 1",
         "category": "System"
       },
       {
@@ -442,89 +392,9 @@
         "name": "Billing Auto-Brief Generator",
         "enabled": true,
         "status": "ok",
-        "lastRunAt": "2026-12-26T03:20:00.014Z",
+        "lastRunAt": "2026-12-28T14:20:00.026Z",
         "lastError": null,
         "schedule": "20 8,13,18,21 * * 1-5",
-        "category": "Delivery"
-      },
-      {
-        "id": "35fc94ad",
-        "name": "Weekly Roadmap Digest",
-        "enabled": true,
-        "status": "ok",
-        "lastRunAt": "2026-12-21T14:25:00.016Z",
-        "lastError": null,
-        "schedule": "25 8 * * 1",
-        "category": "Intelligence"
-      },
-      {
-        "id": "afc5c57b",
-        "name": "Onboarding Digest Cleanup Run",
-        "enabled": true,
-        "status": "ok",
-        "lastRunAt": "2026-12-25T14:27:00.017Z",
-        "lastError": "SUCCESS — raw exit code: 0\n\nExact final counts:\n- Transcripts found: 0\n- Onboarding calls total: 0\n- New onboarding calls: 0\n- Calls processed: 0",
-        "schedule": "27 8 * * 1-5",
-        "category": "Intelligence"
-      },
-      {
-        "id": "6af65023",
-        "name": "Onboarding Brief Coverage Guard",
-        "enabled": true,
-        "status": "ok",
-        "lastRunAt": "2026-12-26T03:35:00.015Z",
-        "lastError": null,
-        "schedule": "35 8,13,18,21 * * 1-5",
-        "category": "System"
-      },
-      {
-        "id": "694a91b3",
-        "name": "Bookings Pacing Refresh",
-        "enabled": true,
-        "status": "ok",
-        "lastRunAt": "2026-12-25T23:35:08.004Z",
-        "lastError": null,
-        "schedule": "33 14,19,23 * * 1-5",
-        "category": "Delivery"
-      },
-      {
-        "id": "f1a646d6",
-        "name": "Cloudflare Weekly Seat Cleanup",
-        "enabled": true,
-        "status": "ok",
-        "lastRunAt": "2026-12-21T14:40:00.014Z",
-        "lastError": null,
-        "schedule": "40 8 * * 1",
-        "category": "System"
-      },
-      {
-        "id": "4530a7d8",
-        "name": "Twice-Daily Consolidated Operations Digest",
-        "enabled": true,
-        "status": "ok",
-        "lastRunAt": "2026-12-27T23:00:00.016Z",
-        "lastError": null,
-        "schedule": "0 9,17 * * *",
-        "category": "System"
-      },
-      {
-        "id": "782903ab",
-        "name": "Onboarding Digest Cleanup Run 2",
-        "enabled": true,
-        "status": "ok",
-        "lastRunAt": "2026-12-25T15:23:00.016Z",
-        "lastError": "SUCCESS — raw exit code: 0\n\nFinal counts:\n- Transcripts found: 0\n- Onboarding calls total: 0\n- New onboarding calls: 0\n- Calls processed: 0",
-        "schedule": "23 9 * * 1-5",
-        "category": "Intelligence"
-      },
-      {
-        "id": "12f0d64a",
-        "name": "Ops Command Center — Daily Snapshot",
-        "enabled": true,
-        "status": "ok",
-        "lastRunAt": "2026-12-25T18:07:00.014Z",
-        "lastError": null,
-        "schedule": "7 12 * * 1-5",
         "category": "Delivery"
       },
       {
@@ -546,6 +416,26 @@
         "lastError": null,
         "schedule": "32 13 * * 1-5",
         "category": "System"
+      },
+      {
+        "id": "6af65023",
+        "name": "Onboarding Brief Coverage Guard",
+        "enabled": true,
+        "status": "ok",
+        "lastRunAt": "2026-12-28T14:35:00.016Z",
+        "lastError": null,
+        "schedule": "35 8,13,18,21 * * 1-5",
+        "category": "System"
+      },
+      {
+        "id": "694a91b3",
+        "name": "Bookings Pacing Refresh",
+        "enabled": true,
+        "status": "ok",
+        "lastRunAt": "2026-12-28T14:35:08.004Z",
+        "lastError": null,
+        "schedule": "33 14,19,23 * * 1-5",
+        "category": "Delivery"
       },
       {
         "id": "6216fa3b",
@@ -606,6 +496,16 @@
         "lastError": null,
         "schedule": "38 15 * * 1-5",
         "category": "Intelligence"
+      },
+      {
+        "id": "4530a7d8",
+        "name": "Twice-Daily Consolidated Operations Digest",
+        "enabled": true,
+        "status": "ok",
+        "lastRunAt": "2026-12-28T15:00:00.024Z",
+        "lastError": null,
+        "schedule": "0 9,17 * * *",
+        "category": "System"
       },
       {
         "id": "f38a183a",
@@ -708,6 +608,56 @@
         "category": "Intelligence"
       },
       {
+        "id": "b31d4f94",
+        "name": "Ops Command Center Morning Refresh",
+        "enabled": true,
+        "status": "ok",
+        "lastRunAt": "2026-12-28T12:45:00.016Z",
+        "lastError": null,
+        "schedule": "45 6 * * 1-5",
+        "category": "Delivery"
+      },
+      {
+        "id": "848dd2e6",
+        "name": "Kaia Pipeline Health Check",
+        "enabled": true,
+        "status": "ok",
+        "lastRunAt": "2026-12-28T13:30:00.015Z",
+        "lastError": null,
+        "schedule": "30 7 * * 1-5",
+        "category": "Intelligence"
+      },
+      {
+        "id": "9e362558",
+        "name": "Daily Cron Health Check",
+        "enabled": true,
+        "status": "ok",
+        "lastRunAt": "2026-12-28T14:12:00.017Z",
+        "lastError": null,
+        "schedule": "12 8 * * 1-5",
+        "category": "System"
+      },
+      {
+        "id": "afc5c57b",
+        "name": "Onboarding Digest Cleanup Run",
+        "enabled": true,
+        "status": "ok",
+        "lastRunAt": "2026-12-28T14:27:00.017Z",
+        "lastError": "SUCCESS — raw exit code: 0\n\nExact final counts:\n- Transcripts found: 0\n- Onboarding calls total: 0\n- New onboarding calls: 0\n- Calls processed: 0",
+        "schedule": "27 8 * * 1-5",
+        "category": "Intelligence"
+      },
+      {
+        "id": "782903ab",
+        "name": "Onboarding Digest Cleanup Run 2",
+        "enabled": true,
+        "status": "ok",
+        "lastRunAt": "2026-12-28T15:23:00.015Z",
+        "lastError": "SUCCESS — raw exit code: 0\n\nFinal counts:\n- Transcripts found: 0\n- Onboarding calls total: 0\n- New onboarding calls: 0\n- Calls processed: 0",
+        "schedule": "23 9 * * 1-5",
+        "category": "Intelligence"
+      },
+      {
         "id": "975c5f7e",
         "name": "Weekly New Rev.io onboarding forecast brief",
         "enabled": true,
@@ -723,7 +673,7 @@
         "enabled": true,
         "status": "ok",
         "lastRunAt": "2026-12-28T12:18:00.016Z",
-        "lastError": "Email brief sent with 17 verified items. Security services, compliance support, and cybersecurity stacks are emerging as higher-value MSP differentiators: <https://stats.conversationalgeek.com/analysis/kaseya-msp-2026-security-services> <https://www.techloy.com/7-shifts-reshaping-the-managed-it-services-market/>. SuperOps and Syncro are positioning unified RMM/PSA platforms with AI, while Kaseya is expanding through channel partnerships. HaloPSA surfaced across hiring, automation workflows, and a new CIPP vacation-mode ticket integration.",
+        "lastError": "The full 10-item brief was emailed. The strongest signal is HaloPSA’s public “Halo2Shell” exploit and subsequent hosted-service restoration: <https://www.huntress.com/blog/halo2shell-halopsa>. ConnectWise says no further action is needed, while guidance recommends reviewing PSA/RMM audit logs for unexpected API activity: <https://blog.ciaops.com/2026/12/28/need-to-know-podcast-supplemental-security-update-week-ending-28-december-2026/>. Managed SOC demand is also projected to grow as agentic AI, 24/7 MDR, and data-residency requirements reshape security operations.",
         "schedule": "18 6 * * 1,3,5",
         "category": "Intelligence"
       },
@@ -816,50 +766,60 @@
         "lastError": null,
         "schedule": "16 4 * * 0",
         "category": "Infrastructure"
+      },
+      {
+        "id": "cc85c724",
+        "name": "Monday Week Ahead Brief",
+        "enabled": true,
+        "status": "ok",
+        "lastRunAt": "2026-12-28T13:05:00.017Z",
+        "lastError": null,
+        "schedule": "5 7 * * 1",
+        "category": "Delivery"
+      },
+      {
+        "id": "13e36df8",
+        "name": "Kaia Intelligence Pipeline (Monday — 3-day window)",
+        "enabled": true,
+        "status": "ok",
+        "lastRunAt": "2026-12-28T13:21:00.018Z",
+        "lastError": "No new recordings — expected. Pipeline exited successfully.",
+        "schedule": "21 7 * * 1",
+        "category": "Intelligence"
+      },
+      {
+        "id": "2b945e1f",
+        "name": "Weekly New Rev.io Onboarding Snapshot Ledger + Deck",
+        "enabled": true,
+        "status": "ok",
+        "lastRunAt": "2026-12-28T14:20:00.018Z",
+        "lastError": null,
+        "schedule": "20 8 * * 1",
+        "category": "System"
+      },
+      {
+        "id": "35fc94ad",
+        "name": "Weekly Roadmap Digest",
+        "enabled": true,
+        "status": "ok",
+        "lastRunAt": "2026-12-28T14:25:00.016Z",
+        "lastError": null,
+        "schedule": "25 8 * * 1",
+        "category": "Intelligence"
+      },
+      {
+        "id": "f1a646d6",
+        "name": "Cloudflare Weekly Seat Cleanup",
+        "enabled": true,
+        "status": "ok",
+        "lastRunAt": "2026-12-28T14:40:00.015Z",
+        "lastError": null,
+        "schedule": "40 8 * * 1",
+        "category": "System"
       }
     ],
     "byCategory": {
       "Delivery": [
-        {
-          "id": "b31d4f94",
-          "name": "Ops Command Center Morning Refresh",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-12-25T12:45:00.017Z",
-          "lastError": null,
-          "schedule": "45 6 * * 1-5",
-          "category": "Delivery"
-        },
-        {
-          "id": "cc85c724",
-          "name": "Monday Week Ahead Brief",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-12-21T13:05:00.015Z",
-          "lastError": null,
-          "schedule": "5 7 * * 1",
-          "category": "Delivery"
-        },
-        {
-          "id": "c763deb2",
-          "name": "Billing Auto-Brief Generator",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-12-26T03:20:00.014Z",
-          "lastError": null,
-          "schedule": "20 8,13,18,21 * * 1-5",
-          "category": "Delivery"
-        },
-        {
-          "id": "694a91b3",
-          "name": "Bookings Pacing Refresh",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-12-25T23:35:08.004Z",
-          "lastError": null,
-          "schedule": "33 14,19,23 * * 1-5",
-          "category": "Delivery"
-        },
         {
           "id": "12f0d64a",
           "name": "Ops Command Center — Daily Snapshot",
@@ -871,6 +831,26 @@
           "category": "Delivery"
         },
         {
+          "id": "c763deb2",
+          "name": "Billing Auto-Brief Generator",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-12-28T14:20:00.026Z",
+          "lastError": null,
+          "schedule": "20 8,13,18,21 * * 1-5",
+          "category": "Delivery"
+        },
+        {
+          "id": "694a91b3",
+          "name": "Bookings Pacing Refresh",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-12-28T14:35:08.004Z",
+          "lastError": null,
+          "schedule": "33 14,19,23 * * 1-5",
+          "category": "Delivery"
+        },
+        {
           "id": "82b4e119",
           "name": "daily-sales-snapshot",
           "enabled": true,
@@ -878,6 +858,16 @@
           "lastRunAt": "2026-12-25T20:02:00.017Z",
           "lastError": null,
           "schedule": "2 14 * * 1-5",
+          "category": "Delivery"
+        },
+        {
+          "id": "b31d4f94",
+          "name": "Ops Command Center Morning Refresh",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-12-28T12:45:00.016Z",
+          "lastError": null,
+          "schedule": "45 6 * * 1-5",
           "category": "Delivery"
         },
         {
@@ -919,15 +909,77 @@
           "lastError": null,
           "schedule": "56 17 * * 0,6",
           "category": "Delivery"
+        },
+        {
+          "id": "cc85c724",
+          "name": "Monday Week Ahead Brief",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-12-28T13:05:00.017Z",
+          "lastError": null,
+          "schedule": "5 7 * * 1",
+          "category": "Delivery"
+        }
+      ],
+      "Infrastructure": [
+        {
+          "id": "de15ed4b",
+          "name": "Outreach Token Auto-Refresh",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-12-28T17:07:49.924Z",
+          "lastError": null,
+          "schedule": "every",
+          "category": "Infrastructure"
+        },
+        {
+          "id": "e9496695",
+          "name": "Microsoft Graph Auth Health Check",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-12-25T20:12:00.014Z",
+          "lastError": null,
+          "schedule": "12 14 * * 1-5",
+          "category": "Infrastructure"
+        },
+        {
+          "id": "c12c38b0",
+          "name": "Nightly Git Backup",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-12-28T10:09:00.015Z",
+          "lastError": "DONE",
+          "schedule": "9 4 * * *",
+          "category": "Infrastructure"
+        },
+        {
+          "id": "25658eb9",
+          "name": "AzCopy Log Cleanup",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-12-27T10:16:00.014Z",
+          "lastError": null,
+          "schedule": "16 4 * * 0",
+          "category": "Infrastructure"
         }
       ],
       "System": [
+        {
+          "id": "e31a2ae9",
+          "name": "New Rev.io minimum transition response watcher",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-12-28T18:00:08.558Z",
+          "lastError": null,
+          "schedule": "*/30 8-20 * * 1-5",
+          "category": "System"
+        },
         {
           "id": "8bd20462",
           "name": "Local Infrastructure Watchdog — hourly fallback",
           "enabled": true,
           "status": "ok",
-          "lastRunAt": "2026-12-28T11:49:11.783Z",
+          "lastRunAt": "2026-12-28T17:49:11.879Z",
           "lastError": null,
           "schedule": "every",
           "category": "System"
@@ -937,29 +989,9 @@
           "name": "heartbeat-main",
           "enabled": true,
           "status": "skipped",
-          "lastRunAt": "2026-12-28T11:56:15.099Z",
-          "lastError": "heartbeat skipped: quiet-hours",
+          "lastRunAt": "2026-12-28T17:56:15.187Z",
+          "lastError": "heartbeat skipped: empty-heartbeat-file",
           "schedule": "every",
-          "category": "System"
-        },
-        {
-          "id": "e31a2ae9",
-          "name": "New Rev.io minimum transition response watcher",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-12-26T02:30:08.562Z",
-          "lastError": null,
-          "schedule": "*/30 8-20 * * 1-5",
-          "category": "System"
-        },
-        {
-          "id": "9e362558",
-          "name": "Daily Cron Health Check",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-12-25T14:12:00.015Z",
-          "lastError": null,
-          "schedule": "12 8 * * 1-5",
           "category": "System"
         },
         {
@@ -967,49 +999,9 @@
           "name": "New Rev.io Auto-Brief Generator",
           "enabled": true,
           "status": "false_green_diagnostic_failure",
-          "lastRunAt": "2026-12-26T03:15:00.015Z",
+          "lastRunAt": "2026-12-28T14:15:00.016Z",
           "lastError": "FAILURE: Auto-Brief Generator exited with code 1 and produced no final success summary.\n\n- New Rev.io deals found: 4\n- Excluded monthly/minimum increase deals: 1\n- Delivery statuses: none—the brief template fetch failed with HTTP 404 from GitHub Pages.",
           "schedule": "15 8,13,18,21 * * 1-5",
-          "category": "System"
-        },
-        {
-          "id": "2b945e1f",
-          "name": "Weekly New Rev.io Onboarding Snapshot Ledger + Deck",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-12-21T14:20:00.016Z",
-          "lastError": null,
-          "schedule": "20 8 * * 1",
-          "category": "System"
-        },
-        {
-          "id": "6af65023",
-          "name": "Onboarding Brief Coverage Guard",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-12-26T03:35:00.015Z",
-          "lastError": null,
-          "schedule": "35 8,13,18,21 * * 1-5",
-          "category": "System"
-        },
-        {
-          "id": "f1a646d6",
-          "name": "Cloudflare Weekly Seat Cleanup",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-12-21T14:40:00.014Z",
-          "lastError": null,
-          "schedule": "40 8 * * 1",
-          "category": "System"
-        },
-        {
-          "id": "4530a7d8",
-          "name": "Twice-Daily Consolidated Operations Digest",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-12-27T23:00:00.016Z",
-          "lastError": null,
-          "schedule": "0 9,17 * * *",
           "category": "System"
         },
         {
@@ -1023,6 +1015,16 @@
           "category": "System"
         },
         {
+          "id": "6af65023",
+          "name": "Onboarding Brief Coverage Guard",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-12-28T14:35:00.016Z",
+          "lastError": null,
+          "schedule": "35 8,13,18,21 * * 1-5",
+          "category": "System"
+        },
+        {
           "id": "6216fa3b",
           "name": "Prospecting Pipeline Health Check",
           "enabled": true,
@@ -1030,6 +1032,16 @@
           "lastRunAt": "2026-12-25T19:36:00.015Z",
           "lastError": "HEALTHY",
           "schedule": "36 13 * * 1-5",
+          "category": "System"
+        },
+        {
+          "id": "4530a7d8",
+          "name": "Twice-Daily Consolidated Operations Digest",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-12-28T15:00:00.024Z",
+          "lastError": null,
+          "schedule": "0 9,17 * * *",
           "category": "System"
         },
         {
@@ -1113,6 +1125,16 @@
           "category": "System"
         },
         {
+          "id": "9e362558",
+          "name": "Daily Cron Health Check",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-12-28T14:12:00.017Z",
+          "lastError": null,
+          "schedule": "12 8 * * 1-5",
+          "category": "System"
+        },
+        {
           "id": "975c5f7e",
           "name": "Weekly New Rev.io onboarding forecast brief",
           "enabled": true,
@@ -1141,101 +1163,29 @@
           "lastError": null,
           "schedule": "36 6 1 * *",
           "category": "System"
-        }
-      ],
-      "Infrastructure": [
-        {
-          "id": "de15ed4b",
-          "name": "Outreach Token Auto-Refresh",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-12-28T12:07:49.828Z",
-          "lastError": null,
-          "schedule": "every",
-          "category": "Infrastructure"
         },
         {
-          "id": "e9496695",
-          "name": "Microsoft Graph Auth Health Check",
+          "id": "2b945e1f",
+          "name": "Weekly New Rev.io Onboarding Snapshot Ledger + Deck",
           "enabled": true,
           "status": "ok",
-          "lastRunAt": "2026-12-25T20:12:00.014Z",
+          "lastRunAt": "2026-12-28T14:20:00.018Z",
           "lastError": null,
-          "schedule": "12 14 * * 1-5",
-          "category": "Infrastructure"
+          "schedule": "20 8 * * 1",
+          "category": "System"
         },
         {
-          "id": "c12c38b0",
-          "name": "Nightly Git Backup",
+          "id": "f1a646d6",
+          "name": "Cloudflare Weekly Seat Cleanup",
           "enabled": true,
           "status": "ok",
-          "lastRunAt": "2026-12-28T10:09:00.015Z",
-          "lastError": "DONE",
-          "schedule": "9 4 * * *",
-          "category": "Infrastructure"
-        },
-        {
-          "id": "25658eb9",
-          "name": "AzCopy Log Cleanup",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-12-27T10:16:00.014Z",
+          "lastRunAt": "2026-12-28T14:40:00.015Z",
           "lastError": null,
-          "schedule": "16 4 * * 0",
-          "category": "Infrastructure"
+          "schedule": "40 8 * * 1",
+          "category": "System"
         }
       ],
       "Intelligence": [
-        {
-          "id": "13e36df8",
-          "name": "Kaia Intelligence Pipeline (Monday — 3-day window)",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-12-21T13:21:00.017Z",
-          "lastError": "Kaia pipeline succeeded (`DONE`, exit code 0).\n\n- Calls: 4 T1 + 6 T2\n- Analysis: 10 succeeded, 0 failed\n- Notion rows: 10 written\n- Discord: Product ✓ | GTM ✓",
-          "schedule": "21 7 * * 1",
-          "category": "Intelligence"
-        },
-        {
-          "id": "848dd2e6",
-          "name": "Kaia Pipeline Health Check",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-12-25T13:30:00.019Z",
-          "lastError": null,
-          "schedule": "30 7 * * 1-5",
-          "category": "Intelligence"
-        },
-        {
-          "id": "35fc94ad",
-          "name": "Weekly Roadmap Digest",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-12-21T14:25:00.016Z",
-          "lastError": null,
-          "schedule": "25 8 * * 1",
-          "category": "Intelligence"
-        },
-        {
-          "id": "afc5c57b",
-          "name": "Onboarding Digest Cleanup Run",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-12-25T14:27:00.017Z",
-          "lastError": "SUCCESS — raw exit code: 0\n\nExact final counts:\n- Transcripts found: 0\n- Onboarding calls total: 0\n- New onboarding calls: 0\n- Calls processed: 0",
-          "schedule": "27 8 * * 1-5",
-          "category": "Intelligence"
-        },
-        {
-          "id": "782903ab",
-          "name": "Onboarding Digest Cleanup Run 2",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-12-25T15:23:00.016Z",
-          "lastError": "SUCCESS — raw exit code: 0\n\nFinal counts:\n- Transcripts found: 0\n- Onboarding calls total: 0\n- New onboarding calls: 0\n- Calls processed: 0",
-          "schedule": "23 9 * * 1-5",
-          "category": "Intelligence"
-        },
         {
           "id": "4e1d90e2",
           "name": "Prospecting Call Analyzer",
@@ -1287,12 +1237,42 @@
           "category": "Intelligence"
         },
         {
+          "id": "848dd2e6",
+          "name": "Kaia Pipeline Health Check",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-12-28T13:30:00.015Z",
+          "lastError": null,
+          "schedule": "30 7 * * 1-5",
+          "category": "Intelligence"
+        },
+        {
+          "id": "afc5c57b",
+          "name": "Onboarding Digest Cleanup Run",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-12-28T14:27:00.017Z",
+          "lastError": "SUCCESS — raw exit code: 0\n\nExact final counts:\n- Transcripts found: 0\n- Onboarding calls total: 0\n- New onboarding calls: 0\n- Calls processed: 0",
+          "schedule": "27 8 * * 1-5",
+          "category": "Intelligence"
+        },
+        {
+          "id": "782903ab",
+          "name": "Onboarding Digest Cleanup Run 2",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-12-28T15:23:00.015Z",
+          "lastError": "SUCCESS — raw exit code: 0\n\nFinal counts:\n- Transcripts found: 0\n- Onboarding calls total: 0\n- New onboarding calls: 0\n- Calls processed: 0",
+          "schedule": "23 9 * * 1-5",
+          "category": "Intelligence"
+        },
+        {
           "id": "c8d20948",
           "name": "MSP Competitor Intelligence Brief",
           "enabled": true,
           "status": "ok",
           "lastRunAt": "2026-12-28T12:18:00.016Z",
-          "lastError": "Email brief sent with 17 verified items. Security services, compliance support, and cybersecurity stacks are emerging as higher-value MSP differentiators: <https://stats.conversationalgeek.com/analysis/kaseya-msp-2026-security-services> <https://www.techloy.com/7-shifts-reshaping-the-managed-it-services-market/>. SuperOps and Syncro are positioning unified RMM/PSA platforms with AI, while Kaseya is expanding through channel partnerships. HaloPSA surfaced across hiring, automation workflows, and a new CIPP vacation-mode ticket integration.",
+          "lastError": "The full 10-item brief was emailed. The strongest signal is HaloPSA’s public “Halo2Shell” exploit and subsequent hosted-service restoration: <https://www.huntress.com/blog/halo2shell-halopsa>. ConnectWise says no further action is needed, while guidance recommends reviewing PSA/RMM audit logs for unexpected API activity: <https://blog.ciaops.com/2026/12/28/need-to-know-podcast-supplemental-security-update-week-ending-28-december-2026/>. Managed SOC demand is also projected to grow as agentic AI, 24/7 MDR, and data-residency requirements reshape security operations.",
           "schedule": "18 6 * * 1,3,5",
           "category": "Intelligence"
         },
@@ -1315,10 +1295,30 @@
           "lastError": null,
           "schedule": "11 3 * * 0",
           "category": "Intelligence"
+        },
+        {
+          "id": "13e36df8",
+          "name": "Kaia Intelligence Pipeline (Monday — 3-day window)",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-12-28T13:21:00.018Z",
+          "lastError": "No new recordings — expected. Pipeline exited successfully.",
+          "schedule": "21 7 * * 1",
+          "category": "Intelligence"
+        },
+        {
+          "id": "35fc94ad",
+          "name": "Weekly Roadmap Digest",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-12-28T14:25:00.016Z",
+          "lastError": null,
+          "schedule": "25 8 * * 1",
+          "category": "Intelligence"
         }
       ]
     },
-    "lastUpdated": "2026-12-28T12:45:11.268Z"
+    "lastUpdated": "2026-12-28T18:07:11.156Z"
   },
   "competitorIntel": {
     "topCompetitors": [
@@ -1413,17 +1413,17 @@
     "lossCount": 174,
     "totalTier1": 602,
     "generatedAt": "2026-12-25T20:07:12.027Z",
-    "lastUpdated": "2026-12-28T12:45:11.269Z"
+    "lastUpdated": "2026-12-28T18:07:11.156Z"
   },
   "dealBriefs": {
     "lastPsaRun": "2026-12-16T19:15:04.468Z",
     "lastPsaCount": 1,
-    "lastBillingRun": "2026-12-26T03:20:05.353Z",
+    "lastBillingRun": "2026-12-28T14:20:06.932Z",
     "totalPsaProcessed": 118,
     "totalBillingProcessed": 15,
     "psaStatus": "stale",
-    "billingStatus": "stale",
-    "lastUpdated": "2026-12-28T12:45:11.269Z"
+    "billingStatus": "fresh",
+    "lastUpdated": "2026-12-28T18:07:11.156Z"
   },
   "marketProduct": {
     "mspLastRun": "2026-12-28T12:18:41.608Z",
@@ -1435,6 +1435,6 @@
       "topCompetitor": "QuickBooks",
       "topCompetitorCount": 409
     },
-    "lastUpdated": "2026-12-28T12:45:11.269Z"
+    "lastUpdated": "2026-12-28T18:07:11.157Z"
   }
 }
