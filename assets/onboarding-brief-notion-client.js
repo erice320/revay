@@ -491,7 +491,7 @@
         const value = fields[field];
         const control = inputForField(field, value);
         grid.append(el('div', { class: 'notion-brief-field' }, [
-          el('label', { for: control.id || undefined, text: field }),
+          el('label', { for: control.id || undefined, text: field.replace("Current / Prior PSA","Current / Prior Service Platform") }),
           control,
         ]));
       }
