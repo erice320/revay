@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated": "2026-12-30T12:45:00.104Z",
+    "generated": "2026-12-30T18:07:00.104Z",
     "status": "LIVE",
     "builder": "ops-snapshot-builder.js v2"
   },
@@ -45,32 +45,32 @@
     ],
     "meetingCount": 4,
     "vipEmails": [],
-    "generatedAt": "2026-12-30T12:45:00.331Z",
-    "lastUpdated": "2026-12-30T12:45:00.331Z"
+    "generatedAt": "2026-12-30T18:07:00.497Z",
+    "lastUpdated": "2026-12-30T18:07:00.497Z"
   },
   "pipeline": {
-    "openPipelineMrr": 114811,
-    "openDeals": 55,
-    "weightedMrr": 51665,
-    "closingThisMonth": 55,
-    "closingThisMonthMrr": 114811,
-    "avgDealMrr": 2087,
-    "winRateMtd": 0.29411764705882354,
+    "openPipelineMrr": 114774,
+    "openDeals": 54,
+    "weightedMrr": 51648,
+    "closingThisMonth": 54,
+    "closingThisMonthMrr": 114774,
+    "avgDealMrr": 2125,
+    "winRateMtd": 0.30434782608695654,
     "stageBreakdown": [
       {
         "stage": "2 - Discovery Completed",
-        "count": 20,
-        "mrr": 53265
+        "count": 19,
+        "mrr": 51615
+      },
+      {
+        "stage": "3 - Initial Product Demo",
+        "count": 10,
+        "mrr": 23984
       },
       {
         "stage": "1- Discovery Scheduled",
         "count": 13,
         "mrr": 23502
-      },
-      {
-        "stage": "3 - Initial Product Demo",
-        "count": 9,
-        "mrr": 22334
       },
       {
         "stage": "4 - Proposal Sent",
@@ -81,22 +81,17 @@
         "stage": "5 - Product / Contract Validated",
         "count": 1,
         "mrr": 220
-      },
-      {
-        "stage": "6 - Verbal Commit",
-        "count": 1,
-        "mrr": 37
       }
     ],
     "bookingsPacing": {
-      "actualMrr": 75313,
+      "actualMrr": 75350,
       "targetMrr": 75000,
       "pacePct": 100,
       "daysIntoMonth": 30,
       "daysRemaining": 1,
       "requiredDailyRunRate": 0,
-      "wonCount": 20,
-      "lastUpdated": "2026-12-30T12:45:01.521Z"
+      "wonCount": 21,
+      "lastUpdated": "2026-12-30T18:07:01.766Z"
     },
     "recentWins": [
       {
@@ -114,6 +109,13 @@
         "closeDate": "2026-12-28"
       },
       {
+        "id": "006PX00000jTO56YAG",
+        "name": "Universal Systems- TP Migration Increase",
+        "amount": 37,
+        "accountName": "Universal Systems",
+        "closeDate": "2026-12-28"
+      },
+      {
         "id": "006PX00000iTg7OYAS",
         "name": "Southeast Network-AR Payments (CC only)",
         "amount": 87,
@@ -126,13 +128,6 @@
         "amount": 61700,
         "accountName": "Spectrotel",
         "closeDate": "2026-12-28"
-      },
-      {
-        "id": "006PX00000kCstQYAS",
-        "name": "OTSworx",
-        "amount": 1000,
-        "accountName": "OTSworx",
-        "closeDate": "2026-12-22"
       }
     ],
     "monthlyTrends": [
@@ -179,7 +174,7 @@
         "winRate": null
       }
     ],
-    "lastUpdated": "2026-12-30T12:45:01.522Z"
+    "lastUpdated": "2026-12-30T18:07:01.767Z"
   },
   "callIntelligence": {
     "callsThisWeek": 100,
@@ -194,53 +189,53 @@
     ],
     "recentCalls": [
       {
-        "title": "Andy Whisenant - Kevin Barrett",
-        "date": "2026-12-29",
-        "durationMin": 4,
-        "state": "ENDED"
-      },
-      {
-        "title": "+19722003219 - Miguel Ocampo",
-        "date": "2026-12-29",
+        "title": "Patrick Davies - Scott Barton",
+        "date": "2026-12-30",
         "durationMin": 0,
         "state": "ENDED"
       },
       {
-        "title": "Patrick Davies - Caleb Palkert",
-        "date": "2026-12-29",
-        "durationMin": 3,
+        "title": "Connor Flynn - Steve Manuel",
+        "date": "2026-12-30",
+        "durationMin": 0,
+        "state": "ENDED"
+      },
+      {
+        "title": "Patrick Davies - Kate Keele",
+        "date": "2026-12-30",
+        "durationMin": 0,
         "state": "ENDED"
       }
     ],
-    "lastUpdated": "2026-12-30T12:45:01.983Z"
+    "lastUpdated": "2026-12-30T18:07:02.203Z"
   },
   "newBusiness": {
-    "newDealsOpenedMtd": 49,
+    "newDealsOpenedMtd": 47,
     "sequencesActive": 42,
-    "newEnrollmentsThisWeek": 12378,
+    "newEnrollmentsThisWeek": 12414,
     "repliesThisWeek": 259,
     "meetingsBookedMtd": 85,
     "topSequences": [
       {
+        "name": "Telecom Sequence Q4'26",
+        "enrolled": 303,
+        "openRate": 0.367,
+        "replyRate": 0
+      },
+      {
         "name": "MSP Sequence Q4'26",
-        "enrolled": 6724,
-        "openRate": 0.444,
+        "enrolled": 6728,
+        "openRate": 0.443,
         "replyRate": 0.001
       },
       {
-        "name": "Telecom Sequence Q4'26",
-        "enrolled": 303,
-        "openRate": 0.37,
-        "replyRate": 0
-      },
-      {
         "name": "Q4'26\" Integrator Sequence",
-        "enrolled": 1336,
-        "openRate": 0.296,
+        "enrolled": 1339,
+        "openRate": 0.297,
         "replyRate": 0
       }
     ],
-    "lastUpdated": "2026-12-30T12:45:02.490Z"
+    "lastUpdated": "2026-12-30T18:07:02.597Z"
   },
   "customerHealth": {
     "onboardingActive": 0,
@@ -254,7 +249,7 @@
     "communityNewPosts": 0,
     "communityUnanswered": 0,
     "atRiskAccounts": [],
-    "lastUpdated": "2026-12-30T12:45:06.203Z"
+    "lastUpdated": "2026-12-30T18:07:06.528Z"
   },
   "agentHealth": {
     "cronJobsTotal": 48,
@@ -273,21 +268,21 @@
         "since": "2026-12-30"
       },
       {
+        "name": "Nightly Git Backup",
+        "id": "c12c38b0",
+        "lastError": "ERROR:\n```json\n{\n  \"path\": \"projects/revio-summit-2026-intro-hype/render-v1/node_modules/@ffmpeg-installer/ffmpeg/.env\",\n  \"reason\": \"sensitive_or_generated_path\"\n}\n```\nPREFLIGHT_EXIT_CODE=1",
+        "since": "2026-12-30"
+      },
+      {
+        "name": "Kaia Pipeline Health Check",
+        "id": "848dd2e6",
+        "lastError": "command exited with code 1",
+        "since": "2026-12-30"
+      },
+      {
         "name": "Onboarding Digest Cleanup Run 2",
         "id": "782903ab",
         "lastError": "FAILED — raw exit code: 1; signal: none. The analyzer found 10 transcripts (8 onboarding calls, 4 new) and attempted 4 analyses; all 4 failed because `openai/gpt-5.6-sol` is disallowed by `agents.defaults.modelPolicy.allow`.\n\nExact final counts: **0 calls analyzed, 0 clients, average score 0/100, 0 logged to Notion; 0 critical, 0 high, 0 medium, 0 low; 4 analysis errors (0/4 analyzed).**",
-        "since": "2026-12-29"
-      },
-      {
-        "name": "Daily Community Must-Review",
-        "id": "14e6f507",
-        "lastError": "The selected model was not found by the provider. Check the model id or choose a different model.",
-        "since": "2026-12-29"
-      },
-      {
-        "name": "Nightly Self-Improvement — Work Phase",
-        "id": "6ce2e805",
-        "lastError": "NIGHTLY_WORK_FAILED — the required workflow did not complete. Preflight succeeded for `2026-12-29`. Session maintenance, pruning, pressure check, and retrospective verification exited 0, but the remaining checks did not finish; no fresh handoff was written or validated. I did not run any X/Twitter collection.",
         "since": "2026-12-30"
       },
       {
@@ -305,21 +300,41 @@
     ],
     "allJobs": [
       {
-        "id": "b31d4f94",
-        "name": "Ops Command Center Morning Refresh",
+        "id": "12f0d64a",
+        "name": "Ops Command Center — Daily Snapshot",
         "enabled": true,
         "status": "ok",
-        "lastRunAt": "2026-12-29T12:45:00.017Z",
+        "lastRunAt": "2026-12-29T18:07:00.008Z",
         "lastError": null,
-        "schedule": "45 6 * * 1-5",
+        "schedule": "7 12 * * 1-5",
         "category": "Delivery"
+      },
+      {
+        "id": "371b6292",
+        "name": "heartbeat-main",
+        "enabled": true,
+        "status": "message_delivery_failure",
+        "lastRunAt": "2026-12-30T17:13:46.915Z",
+        "lastError": "Automation scratch is explicitly empty",
+        "schedule": "every",
+        "category": "System"
+      },
+      {
+        "id": "e31a2ae9",
+        "name": "New Rev.io minimum transition response watcher",
+        "enabled": true,
+        "status": "ok",
+        "lastRunAt": "2026-12-30T18:00:08.558Z",
+        "lastError": null,
+        "schedule": "*/30 8-20 * * 1-5",
+        "category": "System"
       },
       {
         "id": "8bd20462",
         "name": "Local Infrastructure Watchdog — hourly fallback",
         "enabled": true,
         "status": "ok",
-        "lastRunAt": "2026-12-30T12:00:00.393Z",
+        "lastRunAt": "2026-12-30T18:00:00.449Z",
         "lastError": null,
         "schedule": "every",
         "category": "System"
@@ -329,58 +344,18 @@
         "name": "Outreach Token Auto-Refresh",
         "enabled": true,
         "status": "ok",
-        "lastRunAt": "2026-12-30T12:05:57.820Z",
+        "lastRunAt": "2026-12-30T18:05:57.885Z",
         "lastError": null,
         "schedule": "every",
         "category": "Infrastructure"
-      },
-      {
-        "id": "371b6292",
-        "name": "heartbeat-main",
-        "enabled": true,
-        "status": "message_delivery_failure",
-        "lastRunAt": "2026-12-30T12:13:46.861Z",
-        "lastError": "Automation scratch is explicitly empty",
-        "schedule": "every",
-        "category": "System"
-      },
-      {
-        "id": "848dd2e6",
-        "name": "Kaia Pipeline Health Check",
-        "enabled": true,
-        "status": "ok",
-        "lastRunAt": "2026-12-29T13:30:00.018Z",
-        "lastError": null,
-        "schedule": "30 7 * * 1-5",
-        "category": "Intelligence"
-      },
-      {
-        "id": "e31a2ae9",
-        "name": "New Rev.io minimum transition response watcher",
-        "enabled": true,
-        "status": "ok",
-        "lastRunAt": "2026-12-30T02:30:08.554Z",
-        "lastError": null,
-        "schedule": "*/30 8-20 * * 1-5",
-        "category": "System"
-      },
-      {
-        "id": "9e362558",
-        "name": "Daily Cron Health Check",
-        "enabled": true,
-        "status": "ok",
-        "lastRunAt": "2026-12-29T14:12:00.544Z",
-        "lastError": null,
-        "schedule": "12 8 * * 1-5",
-        "category": "System"
       },
       {
         "id": "46e77f37",
         "name": "New Rev.io Auto-Brief Generator",
         "enabled": true,
         "status": "ok",
-        "lastRunAt": "2026-12-30T03:15:00.007Z",
-        "lastError": "{\"finishedAt\":\"2026-12-29T19:15:00.511Z\",\"exit\":0,\"signal\":null,\"status\":\"exited-zero\"} \n⚡ Auto-Brief Generator — 2026-12-29T19:15:00.143Z\n\n📊 Querying Salesforce...\n  5 qualifying New Rev.io wins in last 14 days\n  1 monthly/minimum increase deal(s) excluded from onboarding briefs\n  0 new (not yet processed)\n\n✅ No new deals — done.",
+        "lastRunAt": "2026-12-30T14:15:00.004Z",
+        "lastError": "{\"finishedAt\":\"2026-12-30T14:15:00.504Z\",\"exit\":0,\"signal\":null,\"status\":\"exited-zero\"} \n⚡ Auto-Brief Generator — 2026-12-30T14:15:00.102Z\n\n📊 Querying Salesforce...\n  5 qualifying New Rev.io wins in last 14 days\n  1 monthly/minimum increase deal(s) excluded from onboarding briefs\n  0 new (not yet processed)\n\n✅ No new deals — done.",
         "schedule": "15 8,13,18,21 * * 1-5",
         "category": "System"
       },
@@ -389,69 +364,9 @@
         "name": "Billing Auto-Brief Generator",
         "enabled": true,
         "status": "ok",
-        "lastRunAt": "2026-12-30T03:20:00.009Z",
+        "lastRunAt": "2026-12-30T14:20:00.005Z",
         "lastError": null,
         "schedule": "20 8,13,18,21 * * 1-5",
-        "category": "Delivery"
-      },
-      {
-        "id": "afc5c57b",
-        "name": "Onboarding Digest Cleanup Run",
-        "enabled": true,
-        "status": "ok",
-        "lastRunAt": "2026-12-29T14:30:14.598Z",
-        "lastError": "Exit code: **0** (no signal). Final counts: **4 calls processed**, **4 clients**, **4 logged to Notion**, **0 analysis errors**. Risk: **0 Critical, 2 High, 1 Medium, 1 Low**.",
-        "schedule": "27 8 * * 1-5",
-        "category": "Intelligence"
-      },
-      {
-        "id": "6af65023",
-        "name": "Onboarding Brief Coverage Guard",
-        "enabled": true,
-        "status": "ok",
-        "lastRunAt": "2026-12-30T03:35:00.012Z",
-        "lastError": null,
-        "schedule": "35 8,13,18,21 * * 1-5",
-        "category": "System"
-      },
-      {
-        "id": "694a91b3",
-        "name": "Bookings Pacing Refresh",
-        "enabled": true,
-        "status": "ok",
-        "lastRunAt": "2026-12-29T23:35:08.000Z",
-        "lastError": null,
-        "schedule": "33 14,19,23 * * 1-5",
-        "category": "Delivery"
-      },
-      {
-        "id": "4530a7d8",
-        "name": "Twice-Daily Consolidated Operations Digest",
-        "enabled": true,
-        "status": "ok",
-        "lastRunAt": "2026-12-29T23:00:00.013Z",
-        "lastError": null,
-        "schedule": "0 9,17 * * *",
-        "category": "System"
-      },
-      {
-        "id": "782903ab",
-        "name": "Onboarding Digest Cleanup Run 2",
-        "enabled": true,
-        "status": "false_green_diagnostic_failure",
-        "lastRunAt": "2026-12-29T15:23:00.011Z",
-        "lastError": "FAILED — raw exit code: 1; signal: none. The analyzer found 10 transcripts (8 onboarding calls, 4 new) and attempted 4 analyses; all 4 failed because `openai/gpt-5.6-sol` is disallowed by `agents.defaults.modelPolicy.allow`.\n\nExact final counts: **0 calls analyzed, 0 clients, average score 0/100, 0 logged to Notion; 0 critical, 0 high, 0 medium, 0 low; 4 analysis errors (0/4 analyzed).**",
-        "schedule": "23 9 * * 1-5",
-        "category": "Intelligence"
-      },
-      {
-        "id": "12f0d64a",
-        "name": "Ops Command Center — Daily Snapshot",
-        "enabled": true,
-        "status": "ok",
-        "lastRunAt": "2026-12-29T18:07:00.008Z",
-        "lastError": null,
-        "schedule": "7 12 * * 1-5",
         "category": "Delivery"
       },
       {
@@ -473,6 +388,26 @@
         "lastError": null,
         "schedule": "32 13 * * 1-5",
         "category": "System"
+      },
+      {
+        "id": "6af65023",
+        "name": "Onboarding Brief Coverage Guard",
+        "enabled": true,
+        "status": "ok",
+        "lastRunAt": "2026-12-30T14:35:00.006Z",
+        "lastError": null,
+        "schedule": "35 8,13,18,21 * * 1-5",
+        "category": "System"
+      },
+      {
+        "id": "694a91b3",
+        "name": "Bookings Pacing Refresh",
+        "enabled": true,
+        "status": "ok",
+        "lastRunAt": "2026-12-30T14:35:07.998Z",
+        "lastError": null,
+        "schedule": "33 14,19,23 * * 1-5",
+        "category": "Delivery"
       },
       {
         "id": "6216fa3b",
@@ -535,12 +470,22 @@
         "category": "Intelligence"
       },
       {
+        "id": "4530a7d8",
+        "name": "Twice-Daily Consolidated Operations Digest",
+        "enabled": true,
+        "status": "ok",
+        "lastRunAt": "2026-12-30T15:00:00.006Z",
+        "lastError": null,
+        "schedule": "0 9,17 * * *",
+        "category": "System"
+      },
+      {
         "id": "14e6f507",
         "name": "Daily Community Must-Review",
         "enabled": true,
-        "status": "error",
+        "status": "ok",
         "lastRunAt": "2026-12-29T23:05:00.006Z",
-        "lastError": "The selected model was not found by the provider. Check the model id or choose a different model.",
+        "lastError": null,
         "schedule": "5 17 * * *",
         "category": "System"
       },
@@ -568,9 +513,9 @@
         "id": "6ce2e805",
         "name": "Nightly Self-Improvement — Work Phase",
         "enabled": true,
-        "status": "false_green_diagnostic_failure",
+        "status": "ok",
         "lastRunAt": "2026-12-30T09:04:00.005Z",
-        "lastError": "NIGHTLY_WORK_FAILED — the required workflow did not complete. Preflight succeeded for `2026-12-29`. Session maintenance, pruning, pressure check, and retrospective verification exited 0, but the remaining checks did not finish; no fresh handoff was written or validated. I did not run any X/Twitter collection.",
+        "lastError": null,
         "schedule": "4 3 * * *",
         "category": "System"
       },
@@ -588,9 +533,9 @@
         "id": "c12c38b0",
         "name": "Nightly Git Backup",
         "enabled": true,
-        "status": "ok",
+        "status": "false_green_diagnostic_failure",
         "lastRunAt": "2026-12-30T10:09:00.006Z",
-        "lastError": "DONE",
+        "lastError": "ERROR:\n```json\n{\n  \"path\": \"projects/revio-summit-2026-intro-hype/render-v1/node_modules/@ffmpeg-installer/ffmpeg/.env\",\n  \"reason\": \"sensitive_or_generated_path\"\n}\n```\nPREFLIGHT_EXIT_CODE=1",
         "schedule": "9 4 * * *",
         "category": "Infrastructure"
       },
@@ -625,12 +570,62 @@
         "category": "Intelligence"
       },
       {
+        "id": "b31d4f94",
+        "name": "Ops Command Center Morning Refresh",
+        "enabled": true,
+        "status": "ok",
+        "lastRunAt": "2026-12-30T12:45:00.008Z",
+        "lastError": null,
+        "schedule": "45 6 * * 1-5",
+        "category": "Delivery"
+      },
+      {
+        "id": "848dd2e6",
+        "name": "Kaia Pipeline Health Check",
+        "enabled": true,
+        "status": "error",
+        "lastRunAt": "2026-12-30T13:30:00.004Z",
+        "lastError": "command exited with code 1",
+        "schedule": "30 7 * * 1-5",
+        "category": "Intelligence"
+      },
+      {
+        "id": "9e362558",
+        "name": "Daily Cron Health Check",
+        "enabled": true,
+        "status": "ok",
+        "lastRunAt": "2026-12-30T14:12:00.005Z",
+        "lastError": null,
+        "schedule": "12 8 * * 1-5",
+        "category": "System"
+      },
+      {
+        "id": "afc5c57b",
+        "name": "Onboarding Digest Cleanup Run",
+        "enabled": true,
+        "status": "ok",
+        "lastRunAt": "2026-12-30T14:27:00.006Z",
+        "lastError": "{\"finishedAt\":\"2026-12-30T14:29:15.553Z\",\"exit\":0,\"signal\":null,\"status\":\"exited-zero\"} the discussion include:\n\n- Desire for Comprehensive Functionality: There is a strong motivation to have a system that d…\"*\n\n**Popp** (Tim Smith) — 70/100\n> Popp’s first production billing run is planned for January 6, but incomplete international rates and several migration and compliance dependencies remain.\n> ⚠️ Incomplete international and destination rates; database cleanup and migration files; unresolved local-tax exemption treatment; unbillable-number rese\n> 🎫 PSA: 10 open tickets\n\n🟡 **MEDIUM (1)**\n· **Avisight** (Andrew Millington · $1,485/mo) — 69/100: The initial CRM load needs reconciliation with Zoho Books, the agreed source of truth for  | SA: NKO\n  > 📝 *\"Problems\nWeekly time collection relies on 20+ Sunday texts and manual project allocation, delaying job-cost visibility. \"*\n\n_Reply with a client name for the full write-up_\n\n✓ Done. Processed 4 calls. Analysis errors: 0.",
+        "schedule": "27 8 * * 1-5",
+        "category": "Intelligence"
+      },
+      {
+        "id": "782903ab",
+        "name": "Onboarding Digest Cleanup Run 2",
+        "enabled": true,
+        "status": "false_green_diagnostic_failure",
+        "lastRunAt": "2026-12-30T15:23:00.005Z",
+        "lastError": "FAILED — raw exit code: 1; signal: none. The analyzer found 10 transcripts (8 onboarding calls, 4 new) and attempted 4 analyses; all 4 failed because `openai/gpt-5.6-sol` is disallowed by `agents.defaults.modelPolicy.allow`.\n\nExact final counts: **0 calls analyzed, 0 clients, average score 0/100, 0 logged to Notion; 0 critical, 0 high, 0 medium, 0 low; 4 analysis errors (0/4 analyzed).**",
+        "schedule": "23 9 * * 1-5",
+        "category": "Intelligence"
+      },
+      {
         "id": "c8d20948",
         "name": "MSP Competitor Intelligence Brief",
         "enabled": true,
         "status": "ok",
         "lastRunAt": "2026-12-30T12:18:00.006Z",
-        "lastError": "The full 10-item brief was emailed. The strongest signal is HaloPSA’s public “Halo2Shell” exploit and subsequent hosted-service restoration: <https://www.huntress.com/blog/halo2shell-halopsa>. ConnectWise says no further action is needed, while guidance recommends reviewing PSA/RMM audit logs for unexpected API activity: <https://blog.ciaops.com/2026/12/28/need-to-know-podcast-supplemental-security-update-week-ending-28-december-2026/>. Managed SOC demand is also projected to grow as agentic AI, 24/7 MDR, and data-residency requirements reshape security operations.",
+        "lastError": "**MSP competitor brief:** HaloPSA reportedly took its cloud instances offline after a public API exploit and patched self-hosted installations. <https://pasqualepillitteri.it/en/news/48772/halopsa-cloud-offline-public-exploit-patch>\n\nKaseya is opening its IT-management platform to external AI agents via an MCP server. <https://portalerp.com/de/nachrichten/kaseya-oeffnet-seine-it-management-plattform-fuer-externe-ki-agenten-ueber-mcp-server>\n\nConnectWise is seeking a cybersecurity evangelist, and Entech acquired managed IT provider BoomTech. The full 13-item brief was emailed to Evan, Ryan, Jennifer, and Sales.",
         "schedule": "18 6 * * 1,3,5",
         "category": "Intelligence"
       },
@@ -788,36 +783,6 @@
     "byCategory": {
       "Delivery": [
         {
-          "id": "b31d4f94",
-          "name": "Ops Command Center Morning Refresh",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-12-29T12:45:00.017Z",
-          "lastError": null,
-          "schedule": "45 6 * * 1-5",
-          "category": "Delivery"
-        },
-        {
-          "id": "c763deb2",
-          "name": "Billing Auto-Brief Generator",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-12-30T03:20:00.009Z",
-          "lastError": null,
-          "schedule": "20 8,13,18,21 * * 1-5",
-          "category": "Delivery"
-        },
-        {
-          "id": "694a91b3",
-          "name": "Bookings Pacing Refresh",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-12-29T23:35:08.000Z",
-          "lastError": null,
-          "schedule": "33 14,19,23 * * 1-5",
-          "category": "Delivery"
-        },
-        {
           "id": "12f0d64a",
           "name": "Ops Command Center — Daily Snapshot",
           "enabled": true,
@@ -828,6 +793,26 @@
           "category": "Delivery"
         },
         {
+          "id": "c763deb2",
+          "name": "Billing Auto-Brief Generator",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-12-30T14:20:00.005Z",
+          "lastError": null,
+          "schedule": "20 8,13,18,21 * * 1-5",
+          "category": "Delivery"
+        },
+        {
+          "id": "694a91b3",
+          "name": "Bookings Pacing Refresh",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-12-30T14:35:07.998Z",
+          "lastError": null,
+          "schedule": "33 14,19,23 * * 1-5",
+          "category": "Delivery"
+        },
+        {
           "id": "82b4e119",
           "name": "daily-sales-snapshot",
           "enabled": true,
@@ -835,6 +820,16 @@
           "lastRunAt": "2026-12-29T20:02:00.007Z",
           "lastError": null,
           "schedule": "2 14 * * 1-5",
+          "category": "Delivery"
+        },
+        {
+          "id": "b31d4f94",
+          "name": "Ops Command Center Morning Refresh",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-12-30T12:45:00.008Z",
+          "lastError": null,
+          "schedule": "45 6 * * 1-5",
           "category": "Delivery"
         },
         {
@@ -890,21 +885,11 @@
       ],
       "System": [
         {
-          "id": "8bd20462",
-          "name": "Local Infrastructure Watchdog — hourly fallback",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-12-30T12:00:00.393Z",
-          "lastError": null,
-          "schedule": "every",
-          "category": "System"
-        },
-        {
           "id": "371b6292",
           "name": "heartbeat-main",
           "enabled": true,
           "status": "message_delivery_failure",
-          "lastRunAt": "2026-12-30T12:13:46.861Z",
+          "lastRunAt": "2026-12-30T17:13:46.915Z",
           "lastError": "Automation scratch is explicitly empty",
           "schedule": "every",
           "category": "System"
@@ -914,19 +899,19 @@
           "name": "New Rev.io minimum transition response watcher",
           "enabled": true,
           "status": "ok",
-          "lastRunAt": "2026-12-30T02:30:08.554Z",
+          "lastRunAt": "2026-12-30T18:00:08.558Z",
           "lastError": null,
           "schedule": "*/30 8-20 * * 1-5",
           "category": "System"
         },
         {
-          "id": "9e362558",
-          "name": "Daily Cron Health Check",
+          "id": "8bd20462",
+          "name": "Local Infrastructure Watchdog — hourly fallback",
           "enabled": true,
           "status": "ok",
-          "lastRunAt": "2026-12-29T14:12:00.544Z",
+          "lastRunAt": "2026-12-30T18:00:00.449Z",
           "lastError": null,
-          "schedule": "12 8 * * 1-5",
+          "schedule": "every",
           "category": "System"
         },
         {
@@ -934,29 +919,9 @@
           "name": "New Rev.io Auto-Brief Generator",
           "enabled": true,
           "status": "ok",
-          "lastRunAt": "2026-12-30T03:15:00.007Z",
-          "lastError": "{\"finishedAt\":\"2026-12-29T19:15:00.511Z\",\"exit\":0,\"signal\":null,\"status\":\"exited-zero\"} \n⚡ Auto-Brief Generator — 2026-12-29T19:15:00.143Z\n\n📊 Querying Salesforce...\n  5 qualifying New Rev.io wins in last 14 days\n  1 monthly/minimum increase deal(s) excluded from onboarding briefs\n  0 new (not yet processed)\n\n✅ No new deals — done.",
+          "lastRunAt": "2026-12-30T14:15:00.004Z",
+          "lastError": "{\"finishedAt\":\"2026-12-30T14:15:00.504Z\",\"exit\":0,\"signal\":null,\"status\":\"exited-zero\"} \n⚡ Auto-Brief Generator — 2026-12-30T14:15:00.102Z\n\n📊 Querying Salesforce...\n  5 qualifying New Rev.io wins in last 14 days\n  1 monthly/minimum increase deal(s) excluded from onboarding briefs\n  0 new (not yet processed)\n\n✅ No new deals — done.",
           "schedule": "15 8,13,18,21 * * 1-5",
-          "category": "System"
-        },
-        {
-          "id": "6af65023",
-          "name": "Onboarding Brief Coverage Guard",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-12-30T03:35:00.012Z",
-          "lastError": null,
-          "schedule": "35 8,13,18,21 * * 1-5",
-          "category": "System"
-        },
-        {
-          "id": "4530a7d8",
-          "name": "Twice-Daily Consolidated Operations Digest",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-12-29T23:00:00.013Z",
-          "lastError": null,
-          "schedule": "0 9,17 * * *",
           "category": "System"
         },
         {
@@ -970,6 +935,16 @@
           "category": "System"
         },
         {
+          "id": "6af65023",
+          "name": "Onboarding Brief Coverage Guard",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-12-30T14:35:00.006Z",
+          "lastError": null,
+          "schedule": "35 8,13,18,21 * * 1-5",
+          "category": "System"
+        },
+        {
           "id": "6216fa3b",
           "name": "Prospecting Pipeline Health Check",
           "enabled": true,
@@ -980,12 +955,22 @@
           "category": "System"
         },
         {
+          "id": "4530a7d8",
+          "name": "Twice-Daily Consolidated Operations Digest",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-12-30T15:00:00.006Z",
+          "lastError": null,
+          "schedule": "0 9,17 * * *",
+          "category": "System"
+        },
+        {
           "id": "14e6f507",
           "name": "Daily Community Must-Review",
           "enabled": true,
-          "status": "error",
+          "status": "ok",
           "lastRunAt": "2026-12-29T23:05:00.006Z",
-          "lastError": "The selected model was not found by the provider. Check the model id or choose a different model.",
+          "lastError": null,
           "schedule": "5 17 * * *",
           "category": "System"
         },
@@ -1013,9 +998,9 @@
           "id": "6ce2e805",
           "name": "Nightly Self-Improvement — Work Phase",
           "enabled": true,
-          "status": "false_green_diagnostic_failure",
+          "status": "ok",
           "lastRunAt": "2026-12-30T09:04:00.005Z",
-          "lastError": "NIGHTLY_WORK_FAILED — the required workflow did not complete. Preflight succeeded for `2026-12-29`. Session maintenance, pruning, pressure check, and retrospective verification exited 0, but the remaining checks did not finish; no fresh handoff was written or validated. I did not run any X/Twitter collection.",
+          "lastError": null,
           "schedule": "4 3 * * *",
           "category": "System"
         },
@@ -1047,6 +1032,16 @@
           "lastRunAt": "2026-12-30T11:30:00.005Z",
           "lastError": null,
           "schedule": "30 5 * * *",
+          "category": "System"
+        },
+        {
+          "id": "9e362558",
+          "name": "Daily Cron Health Check",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-12-30T14:12:00.005Z",
+          "lastError": null,
+          "schedule": "12 8 * * 1-5",
           "category": "System"
         },
         {
@@ -1106,7 +1101,7 @@
           "name": "Outreach Token Auto-Refresh",
           "enabled": true,
           "status": "ok",
-          "lastRunAt": "2026-12-30T12:05:57.820Z",
+          "lastRunAt": "2026-12-30T18:05:57.885Z",
           "lastError": null,
           "schedule": "every",
           "category": "Infrastructure"
@@ -1125,9 +1120,9 @@
           "id": "c12c38b0",
           "name": "Nightly Git Backup",
           "enabled": true,
-          "status": "ok",
+          "status": "false_green_diagnostic_failure",
           "lastRunAt": "2026-12-30T10:09:00.006Z",
-          "lastError": "DONE",
+          "lastError": "ERROR:\n```json\n{\n  \"path\": \"projects/revio-summit-2026-intro-hype/render-v1/node_modules/@ffmpeg-installer/ffmpeg/.env\",\n  \"reason\": \"sensitive_or_generated_path\"\n}\n```\nPREFLIGHT_EXIT_CODE=1",
           "schedule": "9 4 * * *",
           "category": "Infrastructure"
         },
@@ -1143,36 +1138,6 @@
         }
       ],
       "Intelligence": [
-        {
-          "id": "848dd2e6",
-          "name": "Kaia Pipeline Health Check",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-12-29T13:30:00.018Z",
-          "lastError": null,
-          "schedule": "30 7 * * 1-5",
-          "category": "Intelligence"
-        },
-        {
-          "id": "afc5c57b",
-          "name": "Onboarding Digest Cleanup Run",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-12-29T14:30:14.598Z",
-          "lastError": "Exit code: **0** (no signal). Final counts: **4 calls processed**, **4 clients**, **4 logged to Notion**, **0 analysis errors**. Risk: **0 Critical, 2 High, 1 Medium, 1 Low**.",
-          "schedule": "27 8 * * 1-5",
-          "category": "Intelligence"
-        },
-        {
-          "id": "782903ab",
-          "name": "Onboarding Digest Cleanup Run 2",
-          "enabled": true,
-          "status": "false_green_diagnostic_failure",
-          "lastRunAt": "2026-12-29T15:23:00.011Z",
-          "lastError": "FAILED — raw exit code: 1; signal: none. The analyzer found 10 transcripts (8 onboarding calls, 4 new) and attempted 4 analyses; all 4 failed because `openai/gpt-5.6-sol` is disallowed by `agents.defaults.modelPolicy.allow`.\n\nExact final counts: **0 calls analyzed, 0 clients, average score 0/100, 0 logged to Notion; 0 critical, 0 high, 0 medium, 0 low; 4 analysis errors (0/4 analyzed).**",
-          "schedule": "23 9 * * 1-5",
-          "category": "Intelligence"
-        },
         {
           "id": "4e1d90e2",
           "name": "Prospecting Call Analyzer",
@@ -1224,12 +1189,42 @@
           "category": "Intelligence"
         },
         {
+          "id": "848dd2e6",
+          "name": "Kaia Pipeline Health Check",
+          "enabled": true,
+          "status": "error",
+          "lastRunAt": "2026-12-30T13:30:00.004Z",
+          "lastError": "command exited with code 1",
+          "schedule": "30 7 * * 1-5",
+          "category": "Intelligence"
+        },
+        {
+          "id": "afc5c57b",
+          "name": "Onboarding Digest Cleanup Run",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-12-30T14:27:00.006Z",
+          "lastError": "{\"finishedAt\":\"2026-12-30T14:29:15.553Z\",\"exit\":0,\"signal\":null,\"status\":\"exited-zero\"} the discussion include:\n\n- Desire for Comprehensive Functionality: There is a strong motivation to have a system that d…\"*\n\n**Popp** (Tim Smith) — 70/100\n> Popp’s first production billing run is planned for January 6, but incomplete international rates and several migration and compliance dependencies remain.\n> ⚠️ Incomplete international and destination rates; database cleanup and migration files; unresolved local-tax exemption treatment; unbillable-number rese\n> 🎫 PSA: 10 open tickets\n\n🟡 **MEDIUM (1)**\n· **Avisight** (Andrew Millington · $1,485/mo) — 69/100: The initial CRM load needs reconciliation with Zoho Books, the agreed source of truth for  | SA: NKO\n  > 📝 *\"Problems\nWeekly time collection relies on 20+ Sunday texts and manual project allocation, delaying job-cost visibility. \"*\n\n_Reply with a client name for the full write-up_\n\n✓ Done. Processed 4 calls. Analysis errors: 0.",
+          "schedule": "27 8 * * 1-5",
+          "category": "Intelligence"
+        },
+        {
+          "id": "782903ab",
+          "name": "Onboarding Digest Cleanup Run 2",
+          "enabled": true,
+          "status": "false_green_diagnostic_failure",
+          "lastRunAt": "2026-12-30T15:23:00.005Z",
+          "lastError": "FAILED — raw exit code: 1; signal: none. The analyzer found 10 transcripts (8 onboarding calls, 4 new) and attempted 4 analyses; all 4 failed because `openai/gpt-5.6-sol` is disallowed by `agents.defaults.modelPolicy.allow`.\n\nExact final counts: **0 calls analyzed, 0 clients, average score 0/100, 0 logged to Notion; 0 critical, 0 high, 0 medium, 0 low; 4 analysis errors (0/4 analyzed).**",
+          "schedule": "23 9 * * 1-5",
+          "category": "Intelligence"
+        },
+        {
           "id": "c8d20948",
           "name": "MSP Competitor Intelligence Brief",
           "enabled": true,
           "status": "ok",
           "lastRunAt": "2026-12-30T12:18:00.006Z",
-          "lastError": "The full 10-item brief was emailed. The strongest signal is HaloPSA’s public “Halo2Shell” exploit and subsequent hosted-service restoration: <https://www.huntress.com/blog/halo2shell-halopsa>. ConnectWise says no further action is needed, while guidance recommends reviewing PSA/RMM audit logs for unexpected API activity: <https://blog.ciaops.com/2026/12/28/need-to-know-podcast-supplemental-security-update-week-ending-28-december-2026/>. Managed SOC demand is also projected to grow as agentic AI, 24/7 MDR, and data-residency requirements reshape security operations.",
+          "lastError": "**MSP competitor brief:** HaloPSA reportedly took its cloud instances offline after a public API exploit and patched self-hosted installations. <https://pasqualepillitteri.it/en/news/48772/halopsa-cloud-offline-public-exploit-patch>\n\nKaseya is opening its IT-management platform to external AI agents via an MCP server. <https://portalerp.com/de/nachrichten/kaseya-oeffnet-seine-it-management-plattform-fuer-externe-ki-agenten-ueber-mcp-server>\n\nConnectWise is seeking a cybersecurity evangelist, and Entech acquired managed IT provider BoomTech. The full 13-item brief was emailed to Evan, Ryan, Jennifer, and Sales.",
           "schedule": "18 6 * * 1,3,5",
           "category": "Intelligence"
         },
@@ -1275,7 +1270,7 @@
         }
       ]
     },
-    "lastUpdated": "2026-12-30T12:45:07.156Z"
+    "lastUpdated": "2026-12-30T18:07:07.474Z"
   },
   "competitorIntel": {
     "topCompetitors": [
@@ -1370,17 +1365,17 @@
     "lossCount": 174,
     "totalTier1": 602,
     "generatedAt": "2026-12-29T20:07:10.317Z",
-    "lastUpdated": "2026-12-30T12:45:07.157Z"
+    "lastUpdated": "2026-12-30T18:07:07.474Z"
   },
   "dealBriefs": {
-    "lastPsaRun": "2026-12-30T03:15:00.147Z",
+    "lastPsaRun": "2026-12-30T14:15:00.102Z",
     "lastPsaCount": 5,
-    "lastBillingRun": "2026-12-30T03:20:00.143Z",
+    "lastBillingRun": "2026-12-30T14:20:00.107Z",
     "totalPsaProcessed": 123,
     "totalBillingProcessed": 15,
-    "psaStatus": "ok",
-    "billingStatus": "ok",
-    "lastUpdated": "2026-12-30T12:45:07.157Z"
+    "psaStatus": "fresh",
+    "billingStatus": "fresh",
+    "lastUpdated": "2026-12-30T18:07:07.475Z"
   },
   "marketProduct": {
     "mspLastRun": "2026-12-30T12:18:41.809Z",
@@ -1392,6 +1387,6 @@
       "topCompetitor": "QuickBooks",
       "topCompetitorCount": 409
     },
-    "lastUpdated": "2026-12-30T12:45:07.157Z"
+    "lastUpdated": "2026-12-30T18:07:07.476Z"
   }
 }
