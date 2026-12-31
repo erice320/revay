@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated": "2026-12-31T12:45:00.111Z",
+    "generated": "2026-12-31T18:07:00.105Z",
     "status": "LIVE",
     "builder": "ops-snapshot-builder.js v2"
   },
@@ -25,22 +25,22 @@
     ],
     "meetingCount": 2,
     "vipEmails": [],
-    "generatedAt": "2026-12-31T12:45:00.381Z",
-    "lastUpdated": "2026-12-31T12:45:00.381Z"
+    "generatedAt": "2026-12-31T18:07:00.532Z",
+    "lastUpdated": "2026-12-31T18:07:00.532Z"
   },
   "pipeline": {
-    "openPipelineMrr": 104404,
-    "openDeals": 50,
-    "weightedMrr": 46982,
-    "closingThisMonth": 50,
-    "closingThisMonthMrr": 104404,
-    "avgDealMrr": 2088,
+    "openPipelineMrr": 104743,
+    "openDeals": 51,
+    "weightedMrr": 47134,
+    "closingThisMonth": 51,
+    "closingThisMonthMrr": 104743,
+    "avgDealMrr": 2054,
     "winRateMtd": 0.28378378378378377,
     "stageBreakdown": [
       {
         "stage": "2 - Discovery Completed",
-        "count": 18,
-        "mrr": 50375
+        "count": 19,
+        "mrr": 50714
       },
       {
         "stage": "4 - Proposal Sent",
@@ -71,7 +71,7 @@
       "daysRemaining": 0,
       "requiredDailyRunRate": 0,
       "wonCount": 21,
-      "lastUpdated": "2026-12-31T12:45:01.677Z"
+      "lastUpdated": "2026-12-31T18:07:01.700Z"
     },
     "recentWins": [
       {
@@ -154,7 +154,7 @@
         "winRate": null
       }
     ],
-    "lastUpdated": "2026-12-31T12:45:01.677Z"
+    "lastUpdated": "2026-12-31T18:07:01.701Z"
   },
   "callIntelligence": {
     "callsThisWeek": 100,
@@ -169,37 +169,37 @@
     ],
     "recentCalls": [
       {
-        "title": "Ingrid Beard - Brad Zeller",
-        "date": "2026-12-30",
-        "durationMin": 2,
+        "title": "Reid Doster - +17572133139",
+        "date": "2026-12-31",
+        "durationMin": 8,
         "state": "ENDED"
       },
       {
-        "title": "Petrit Xhigoli - Ken Goldberg",
-        "date": "2026-12-30",
+        "title": "Connor Flynn - Ron DeAngelis",
+        "date": "2026-12-31",
         "durationMin": 0,
         "state": "ENDED"
       },
       {
-        "title": "Petrit Xhigoli - Kent Iler",
-        "date": "2026-12-30",
-        "durationMin": 1,
+        "title": "Katerra Stephenson Greenwood - Paula Holmes",
+        "date": "2026-12-31",
+        "durationMin": 0,
         "state": "ENDED"
       }
     ],
-    "lastUpdated": "2026-12-31T12:45:02.012Z"
+    "lastUpdated": "2026-12-31T18:07:02.128Z"
   },
   "newBusiness": {
-    "newDealsOpenedMtd": 46,
+    "newDealsOpenedMtd": 48,
     "sequencesActive": 42,
-    "newEnrollmentsThisWeek": 12424,
-    "repliesThisWeek": 259,
-    "meetingsBookedMtd": 87,
+    "newEnrollmentsThisWeek": 12471,
+    "repliesThisWeek": 261,
+    "meetingsBookedMtd": 89,
     "topSequences": [
       {
         "name": "MSP Sequence Q4'26",
-        "enrolled": 6737,
-        "openRate": 0.442,
+        "enrolled": 6738,
+        "openRate": 0.441,
         "replyRate": 0.001
       },
       {
@@ -209,13 +209,13 @@
         "replyRate": 0
       },
       {
-        "name": "Q4'26\" Integrator Sequence",
-        "enrolled": 1339,
-        "openRate": 0.297,
-        "replyRate": 0
+        "name": "New Year",
+        "enrolled": 127,
+        "openRate": 0.351,
+        "replyRate": 0.007
       }
     ],
-    "lastUpdated": "2026-12-31T12:45:02.592Z"
+    "lastUpdated": "2026-12-31T18:07:02.487Z"
   },
   "customerHealth": {
     "onboardingActive": 0,
@@ -229,13 +229,13 @@
     "communityNewPosts": 0,
     "communityUnanswered": 0,
     "atRiskAccounts": [],
-    "lastUpdated": "2026-12-31T12:45:06.279Z"
+    "lastUpdated": "2026-12-31T18:07:05.789Z"
   },
   "agentHealth": {
     "cronJobsTotal": 48,
     "cronJobsEnabled": 48,
-    "cronJobsHealthy": 43,
-    "cronJobsError": 5,
+    "cronJobsHealthy": 41,
+    "cronJobsError": 7,
     "lastKaiaRun": null,
     "lastKaiaStatus": "unknown",
     "lastOnboardingRun": null,
@@ -248,15 +248,27 @@
         "since": "2026-12-31"
       },
       {
-        "name": "Kaia Pipeline Health Check",
-        "id": "848dd2e6",
-        "lastError": "command exited with code 1",
-        "since": "2026-12-30"
+        "name": "Daily Full 💿 Backup Sweep",
+        "id": "6fa32a0c",
+        "lastError": "FULL_BACKUP_SWEEP_FAILED — Git commit and push were not run: the index already contains staged credential and token files, including `.cf-tunnel-token`, `.cloudflare-user-token`, and `data/*-tokens.json`. Committing would risk exposing secrets. Notion sync was not run because it must follow a successful push or a clean Git status.",
+        "since": "2026-12-31"
+      },
+      {
+        "name": "Nightly Self-Improvement — Work Phase",
+        "id": "6ce2e805",
+        "lastError": "NIGHTLY_WORK_FAILED — Required retrospective verification exited 2 because backlog IDs BI-646 and BI-647 were not found. The failure and supporting evidence were reported in Discord.",
+        "since": "2026-12-31"
       },
       {
         "name": "Nightly Git Backup",
         "id": "c12c38b0",
-        "lastError": "ERROR:\n```json\n{\n  \"path\": \"projects/revio-summit-2026-intro-hype/render-v1/node_modules/@ffmpeg-installer/ffmpeg/.env\",\n  \"reason\": \"sensitive_or_generated_path\"\n}\n```\nPREFLIGHT_EXIT_CODE=1",
+        "lastError": "ERROR:\n```json\n{\n  \"blocked\": [\n    {\n      \"path\": \"projects/revio-summit-2026-intro-hype/render-v1/node_modules/@ffmpeg-installer/ffmpeg/.env\",\n      \"reason\": \"sensitive_or_generated_path\"\n    }\n  ]\n}\n```\nPREFLIGHT_EXIT_CODE=1",
+        "since": "2026-12-31"
+      },
+      {
+        "name": "Kaia Pipeline Health Check",
+        "id": "848dd2e6",
+        "lastError": "command exited with code 1",
         "since": "2026-12-31"
       },
       {
@@ -274,21 +286,41 @@
     ],
     "allJobs": [
       {
-        "id": "b31d4f94",
-        "name": "Ops Command Center Morning Refresh",
+        "id": "12f0d64a",
+        "name": "Ops Command Center — Daily Snapshot",
         "enabled": true,
         "status": "ok",
-        "lastRunAt": "2026-12-30T12:45:00.008Z",
+        "lastRunAt": "2026-12-30T18:07:00.005Z",
         "lastError": null,
-        "schedule": "45 6 * * 1-5",
+        "schedule": "7 12 * * 1-5",
         "category": "Delivery"
+      },
+      {
+        "id": "371b6292",
+        "name": "heartbeat-main",
+        "enabled": true,
+        "status": "message_delivery_failure",
+        "lastRunAt": "2026-12-31T17:13:47.190Z",
+        "lastError": "Automation scratch is explicitly empty",
+        "schedule": "every",
+        "category": "System"
+      },
+      {
+        "id": "e31a2ae9",
+        "name": "New Rev.io minimum transition response watcher",
+        "enabled": true,
+        "status": "ok",
+        "lastRunAt": "2026-12-31T18:00:08.555Z",
+        "lastError": null,
+        "schedule": "*/30 8-20 * * 1-5",
+        "category": "System"
       },
       {
         "id": "8bd20462",
         "name": "Local Infrastructure Watchdog — hourly fallback",
         "enabled": true,
         "status": "ok",
-        "lastRunAt": "2026-12-31T12:05:21.019Z",
+        "lastRunAt": "2026-12-31T18:05:21.042Z",
         "lastError": null,
         "schedule": "every",
         "category": "System"
@@ -298,58 +330,18 @@
         "name": "Outreach Token Auto-Refresh",
         "enabled": true,
         "status": "ok",
-        "lastRunAt": "2026-12-31T12:05:58.114Z",
+        "lastRunAt": "2026-12-31T18:05:58.202Z",
         "lastError": null,
         "schedule": "every",
         "category": "Infrastructure"
-      },
-      {
-        "id": "371b6292",
-        "name": "heartbeat-main",
-        "enabled": true,
-        "status": "message_delivery_failure",
-        "lastRunAt": "2026-12-31T12:13:47.139Z",
-        "lastError": "Automation scratch is explicitly empty",
-        "schedule": "every",
-        "category": "System"
-      },
-      {
-        "id": "848dd2e6",
-        "name": "Kaia Pipeline Health Check",
-        "enabled": true,
-        "status": "error",
-        "lastRunAt": "2026-12-30T13:30:00.004Z",
-        "lastError": "command exited with code 1",
-        "schedule": "30 7 * * 1-5",
-        "category": "Intelligence"
-      },
-      {
-        "id": "e31a2ae9",
-        "name": "New Rev.io minimum transition response watcher",
-        "enabled": true,
-        "status": "ok",
-        "lastRunAt": "2026-12-31T02:30:08.555Z",
-        "lastError": null,
-        "schedule": "*/30 8-20 * * 1-5",
-        "category": "System"
-      },
-      {
-        "id": "9e362558",
-        "name": "Daily Cron Health Check",
-        "enabled": true,
-        "status": "ok",
-        "lastRunAt": "2026-12-30T14:12:00.005Z",
-        "lastError": null,
-        "schedule": "12 8 * * 1-5",
-        "category": "System"
       },
       {
         "id": "46e77f37",
         "name": "New Rev.io Auto-Brief Generator",
         "enabled": true,
         "status": "ok",
-        "lastRunAt": "2026-12-31T03:15:00.005Z",
-        "lastError": "{\"finishedAt\":\"2026-12-30T19:15:06.675Z\",\"exit\":0,\"signal\":null,\"status\":\"exited-zero\"} � Posting to Discord #onboarding...\n[Discord suppressed] ⚡ **1 New Rev.io onboarding brief ready**\n\n• **Universal Systems** — $37/mo · 2026-12-28 · Katerra Stephenson Greenwood · Fort Worth, TX · Data Quality: **71/100**\n  Editable Brief: <https://decks.revioai.bot/universal-systems-brief.html>\n\n_Edit directly from the brief. Use Print / Save as PDF when needed._\n  ✓ Discord posted (suppressed)\n\n💬 Posting to Teams Onboarding Intake - Sales Briefs...\n[revay-mail] Refreshing access token...\n  ✓ Universal Systems → Teams (1798658106102)\n\n📧 Sending per-deal emails...\n[revay-mail] ✅ Sent: \"⚡ New Rev.io Client — Universal Systems — Onboarding Brief Ready (Score: 71/100)\" → evanr@rev.io, laurens@rev.io, jeremya@rev.io, joshuan@rev.io, alext@rev.io, alfred@rev.io\n  ✓ Universal Systems → to:onboarding team cc:ryank@rev.io,evanr@rev.io,katerrasg@rev.io\n\n✅ Done — 1 brief generated and delivered",
+        "lastRunAt": "2026-12-31T14:15:00.004Z",
+        "lastError": "{\"finishedAt\":\"2026-12-31T14:15:00.474Z\",\"exit\":0,\"signal\":null,\"status\":\"exited-zero\"} \n⚡ Auto-Brief Generator — 2026-12-31T14:15:00.104Z\n\n📊 Querying Salesforce...\n  5 qualifying New Rev.io wins in last 14 days\n  1 monthly/minimum increase deal(s) excluded from onboarding briefs\n  0 new (not yet processed)\n\n✅ No new deals — done.",
         "schedule": "15 8,13,18,21 * * 1-5",
         "category": "System"
       },
@@ -358,69 +350,9 @@
         "name": "Billing Auto-Brief Generator",
         "enabled": true,
         "status": "ok",
-        "lastRunAt": "2026-12-31T03:20:00.004Z",
+        "lastRunAt": "2026-12-31T14:20:00.004Z",
         "lastError": null,
         "schedule": "20 8,13,18,21 * * 1-5",
-        "category": "Delivery"
-      },
-      {
-        "id": "afc5c57b",
-        "name": "Onboarding Digest Cleanup Run",
-        "enabled": true,
-        "status": "ok",
-        "lastRunAt": "2026-12-30T14:27:00.006Z",
-        "lastError": "{\"finishedAt\":\"2026-12-30T14:29:15.553Z\",\"exit\":0,\"signal\":null,\"status\":\"exited-zero\"} the discussion include:\n\n- Desire for Comprehensive Functionality: There is a strong motivation to have a system that d…\"*\n\n**Popp** (Tim Smith) — 70/100\n> Popp’s first production billing run is planned for January 6, but incomplete international rates and several migration and compliance dependencies remain.\n> ⚠️ Incomplete international and destination rates; database cleanup and migration files; unresolved local-tax exemption treatment; unbillable-number rese\n> 🎫 PSA: 10 open tickets\n\n🟡 **MEDIUM (1)**\n· **Avisight** (Andrew Millington · $1,485/mo) — 69/100: The initial CRM load needs reconciliation with Zoho Books, the agreed source of truth for  | SA: NKO\n  > 📝 *\"Problems\nWeekly time collection relies on 20+ Sunday texts and manual project allocation, delaying job-cost visibility. \"*\n\n_Reply with a client name for the full write-up_\n\n✓ Done. Processed 4 calls. Analysis errors: 0.",
-        "schedule": "27 8 * * 1-5",
-        "category": "Intelligence"
-      },
-      {
-        "id": "6af65023",
-        "name": "Onboarding Brief Coverage Guard",
-        "enabled": true,
-        "status": "ok",
-        "lastRunAt": "2026-12-31T03:35:00.007Z",
-        "lastError": null,
-        "schedule": "35 8,13,18,21 * * 1-5",
-        "category": "System"
-      },
-      {
-        "id": "694a91b3",
-        "name": "Bookings Pacing Refresh",
-        "enabled": true,
-        "status": "ok",
-        "lastRunAt": "2026-12-30T23:35:08.001Z",
-        "lastError": null,
-        "schedule": "33 14,19,23 * * 1-5",
-        "category": "Delivery"
-      },
-      {
-        "id": "4530a7d8",
-        "name": "Twice-Daily Consolidated Operations Digest",
-        "enabled": true,
-        "status": "ok",
-        "lastRunAt": "2026-12-30T23:00:00.005Z",
-        "lastError": null,
-        "schedule": "0 9,17 * * *",
-        "category": "System"
-      },
-      {
-        "id": "782903ab",
-        "name": "Onboarding Digest Cleanup Run 2",
-        "enabled": true,
-        "status": "ok",
-        "lastRunAt": "2026-12-30T15:23:00.005Z",
-        "lastError": "{\"finishedAt\":\"2026-12-30T15:25:39.714Z\",\"exit\":0,\"signal\":null,\"status\":\"exited-zero\"} isk | Milestones: 0%\n> 📝 SA: *\"Moving to RTS - lack of progress while waiting on acquisition\"*\n\n🟡 **MEDIUM (3)**\n· **Hiscall** (Ryan Burton · $1,500/mo) — 66/100: Hiscall will initially retain New Rev.io billing while the team plans the ConnectWise inte | PSA: 10 open tickets | SA: Canceled\n  > 📝 *\"Client cancelled due to functionality\"*\n· **Nored Telcom** (Andrew Millington · $1,550/mo) — 70/100: Nored's ConnectWise project records appear among approximately 1,300 imported open tickets | SA: NKO\n  > 📝 *\"Nored signed for both Billing and PSA in New Rev.io, coming off ConnectWise and Datagate. Billing is their first priorit\"*\n· **Zultys** (Tim Smith) — 72/100: Missing location identifiers in the E911 quantity report prevent confident self-service up | PSA: 10 open tickets | 0% milestones\n\n_Reply with a client name for the full write-up_\n\n✓ Done. Processed 4 calls. Analysis errors: 0.",
-        "schedule": "23 9 * * 1-5",
-        "category": "Intelligence"
-      },
-      {
-        "id": "12f0d64a",
-        "name": "Ops Command Center — Daily Snapshot",
-        "enabled": true,
-        "status": "ok",
-        "lastRunAt": "2026-12-30T18:07:00.005Z",
-        "lastError": null,
-        "schedule": "7 12 * * 1-5",
         "category": "Delivery"
       },
       {
@@ -442,6 +374,26 @@
         "lastError": null,
         "schedule": "32 13 * * 1-5",
         "category": "System"
+      },
+      {
+        "id": "6af65023",
+        "name": "Onboarding Brief Coverage Guard",
+        "enabled": true,
+        "status": "ok",
+        "lastRunAt": "2026-12-31T14:35:00.005Z",
+        "lastError": null,
+        "schedule": "35 8,13,18,21 * * 1-5",
+        "category": "System"
+      },
+      {
+        "id": "694a91b3",
+        "name": "Bookings Pacing Refresh",
+        "enabled": true,
+        "status": "ok",
+        "lastRunAt": "2026-12-31T14:35:07.997Z",
+        "lastError": null,
+        "schedule": "33 14,19,23 * * 1-5",
+        "category": "Delivery"
       },
       {
         "id": "6216fa3b",
@@ -504,6 +456,16 @@
         "category": "Intelligence"
       },
       {
+        "id": "4530a7d8",
+        "name": "Twice-Daily Consolidated Operations Digest",
+        "enabled": true,
+        "status": "ok",
+        "lastRunAt": "2026-12-31T15:00:00.005Z",
+        "lastError": null,
+        "schedule": "0 9,17 * * *",
+        "category": "System"
+      },
+      {
         "id": "14e6f507",
         "name": "Daily Community Must-Review",
         "enabled": true,
@@ -527,9 +489,9 @@
         "id": "6fa32a0c",
         "name": "Daily Full 💿 Backup Sweep",
         "enabled": true,
-        "status": "ok",
+        "status": "false_green_diagnostic_failure",
         "lastRunAt": "2026-12-31T03:30:00.005Z",
-        "lastError": null,
+        "lastError": "FULL_BACKUP_SWEEP_FAILED — Git commit and push were not run: the index already contains staged credential and token files, including `.cf-tunnel-token`, `.cloudflare-user-token`, and `data/*-tokens.json`. Committing would risk exposing secrets. Notion sync was not run because it must follow a successful push or a clean Git status.",
         "schedule": "30 21 * * *",
         "category": "System"
       },
@@ -537,9 +499,9 @@
         "id": "6ce2e805",
         "name": "Nightly Self-Improvement — Work Phase",
         "enabled": true,
-        "status": "ok",
+        "status": "false_green_diagnostic_failure",
         "lastRunAt": "2026-12-31T09:04:00.004Z",
-        "lastError": null,
+        "lastError": "NIGHTLY_WORK_FAILED — Required retrospective verification exited 2 because backlog IDs BI-646 and BI-647 were not found. The failure and supporting evidence were reported in Discord.",
         "schedule": "4 3 * * *",
         "category": "System"
       },
@@ -559,7 +521,7 @@
         "enabled": true,
         "status": "false_green_diagnostic_failure",
         "lastRunAt": "2026-12-31T10:09:00.003Z",
-        "lastError": "ERROR:\n```json\n{\n  \"path\": \"projects/revio-summit-2026-intro-hype/render-v1/node_modules/@ffmpeg-installer/ffmpeg/.env\",\n  \"reason\": \"sensitive_or_generated_path\"\n}\n```\nPREFLIGHT_EXIT_CODE=1",
+        "lastError": "ERROR:\n```json\n{\n  \"blocked\": [\n    {\n      \"path\": \"projects/revio-summit-2026-intro-hype/render-v1/node_modules/@ffmpeg-installer/ffmpeg/.env\",\n      \"reason\": \"sensitive_or_generated_path\"\n    }\n  ]\n}\n```\nPREFLIGHT_EXIT_CODE=1",
         "schedule": "9 4 * * *",
         "category": "Infrastructure"
       },
@@ -612,6 +574,56 @@
         "lastError": null,
         "schedule": "36 6 1 * *",
         "category": "System"
+      },
+      {
+        "id": "b31d4f94",
+        "name": "Ops Command Center Morning Refresh",
+        "enabled": true,
+        "status": "ok",
+        "lastRunAt": "2026-12-31T12:45:00.006Z",
+        "lastError": null,
+        "schedule": "45 6 * * 1-5",
+        "category": "Delivery"
+      },
+      {
+        "id": "848dd2e6",
+        "name": "Kaia Pipeline Health Check",
+        "enabled": true,
+        "status": "error",
+        "lastRunAt": "2026-12-31T13:30:00.005Z",
+        "lastError": "command exited with code 1",
+        "schedule": "30 7 * * 1-5",
+        "category": "Intelligence"
+      },
+      {
+        "id": "9e362558",
+        "name": "Daily Cron Health Check",
+        "enabled": true,
+        "status": "ok",
+        "lastRunAt": "2026-12-31T14:12:00.004Z",
+        "lastError": null,
+        "schedule": "12 8 * * 1-5",
+        "category": "System"
+      },
+      {
+        "id": "afc5c57b",
+        "name": "Onboarding Digest Cleanup Run",
+        "enabled": true,
+        "status": "ok",
+        "lastRunAt": "2026-12-31T14:27:00.004Z",
+        "lastError": "{\"finishedAt\":\"2026-12-31T14:28:58.703Z\",\"exit\":0,\"signal\":null,\"status\":\"exited-zero\"} k | Milestones: N/A\n\n🟡 **MEDIUM (3)**\n· **B&S Integrated Security Systems** (Halle Taylor · $1,000/mo) — 56/100: B&S wants an expedited implementation plan to limit dual-system costs, but data migration, | 0% milestones\n· **Pro Video Security** (Andrew Millington · $400/mo) — 60/100: Billing workflows were reviewed, but catalog cleanup and the inability to undo tickets sen | SA: NKO\n  > 📝 *\"We need to have an internal meeting prior to scheduling the kickoff call. Client had several issues that were buying mot\"*\n· **Advanosys** (Halle Taylor · $31/mo) — 67/100: Laurie needs a workable path from QuickBooks and Tigerpaw to New Rev.io that reduces dupli | SA: NKO\n  > 📝 *\"Client is looking for a more modernized interface and updated project management functionality, both of which are availa\"*\n\n_Reply with a client name for the full write-up_\n\n✓ Done. Processed 4 calls. Analysis errors: 0.",
+        "schedule": "27 8 * * 1-5",
+        "category": "Intelligence"
+      },
+      {
+        "id": "782903ab",
+        "name": "Onboarding Digest Cleanup Run 2",
+        "enabled": true,
+        "status": "ok",
+        "lastRunAt": "2026-12-31T15:23:00.004Z",
+        "lastError": "{\"finishedAt\":\"2026-12-30T15:25:39.714Z\",\"exit\":0,\"signal\":null,\"status\":\"exited-zero\"} isk | Milestones: 0%\n> 📝 SA: *\"Moving to RTS - lack of progress while waiting on acquisition\"*\n\n🟡 **MEDIUM (3)**\n· **Hiscall** (Ryan Burton · $1,500/mo) — 66/100: Hiscall will initially retain New Rev.io billing while the team plans the ConnectWise inte | PSA: 10 open tickets | SA: Canceled\n  > 📝 *\"Client cancelled due to functionality\"*\n· **Nored Telcom** (Andrew Millington · $1,550/mo) — 70/100: Nored's ConnectWise project records appear among approximately 1,300 imported open tickets | SA: NKO\n  > 📝 *\"Nored signed for both Billing and PSA in New Rev.io, coming off ConnectWise and Datagate. Billing is their first priorit\"*\n· **Zultys** (Tim Smith) — 72/100: Missing location identifiers in the E911 quantity report prevent confident self-service up | PSA: 10 open tickets | 0% milestones\n\n_Reply with a client name for the full write-up_\n\n✓ Done. Processed 4 calls. Analysis errors: 0.",
+        "schedule": "23 9 * * 1-5",
+        "category": "Intelligence"
       },
       {
         "id": "9e285ae5",
@@ -757,36 +769,6 @@
     "byCategory": {
       "Delivery": [
         {
-          "id": "b31d4f94",
-          "name": "Ops Command Center Morning Refresh",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-12-30T12:45:00.008Z",
-          "lastError": null,
-          "schedule": "45 6 * * 1-5",
-          "category": "Delivery"
-        },
-        {
-          "id": "c763deb2",
-          "name": "Billing Auto-Brief Generator",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-12-31T03:20:00.004Z",
-          "lastError": null,
-          "schedule": "20 8,13,18,21 * * 1-5",
-          "category": "Delivery"
-        },
-        {
-          "id": "694a91b3",
-          "name": "Bookings Pacing Refresh",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-12-30T23:35:08.001Z",
-          "lastError": null,
-          "schedule": "33 14,19,23 * * 1-5",
-          "category": "Delivery"
-        },
-        {
           "id": "12f0d64a",
           "name": "Ops Command Center — Daily Snapshot",
           "enabled": true,
@@ -797,6 +779,26 @@
           "category": "Delivery"
         },
         {
+          "id": "c763deb2",
+          "name": "Billing Auto-Brief Generator",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-12-31T14:20:00.004Z",
+          "lastError": null,
+          "schedule": "20 8,13,18,21 * * 1-5",
+          "category": "Delivery"
+        },
+        {
+          "id": "694a91b3",
+          "name": "Bookings Pacing Refresh",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-12-31T14:35:07.997Z",
+          "lastError": null,
+          "schedule": "33 14,19,23 * * 1-5",
+          "category": "Delivery"
+        },
+        {
           "id": "82b4e119",
           "name": "daily-sales-snapshot",
           "enabled": true,
@@ -804,6 +806,16 @@
           "lastRunAt": "2026-12-30T20:02:00.006Z",
           "lastError": null,
           "schedule": "2 14 * * 1-5",
+          "category": "Delivery"
+        },
+        {
+          "id": "b31d4f94",
+          "name": "Ops Command Center Morning Refresh",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-12-31T12:45:00.006Z",
+          "lastError": null,
+          "schedule": "45 6 * * 1-5",
           "category": "Delivery"
         },
         {
@@ -859,21 +871,11 @@
       ],
       "System": [
         {
-          "id": "8bd20462",
-          "name": "Local Infrastructure Watchdog — hourly fallback",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-12-31T12:05:21.019Z",
-          "lastError": null,
-          "schedule": "every",
-          "category": "System"
-        },
-        {
           "id": "371b6292",
           "name": "heartbeat-main",
           "enabled": true,
           "status": "message_delivery_failure",
-          "lastRunAt": "2026-12-31T12:13:47.139Z",
+          "lastRunAt": "2026-12-31T17:13:47.190Z",
           "lastError": "Automation scratch is explicitly empty",
           "schedule": "every",
           "category": "System"
@@ -883,19 +885,19 @@
           "name": "New Rev.io minimum transition response watcher",
           "enabled": true,
           "status": "ok",
-          "lastRunAt": "2026-12-31T02:30:08.555Z",
+          "lastRunAt": "2026-12-31T18:00:08.555Z",
           "lastError": null,
           "schedule": "*/30 8-20 * * 1-5",
           "category": "System"
         },
         {
-          "id": "9e362558",
-          "name": "Daily Cron Health Check",
+          "id": "8bd20462",
+          "name": "Local Infrastructure Watchdog — hourly fallback",
           "enabled": true,
           "status": "ok",
-          "lastRunAt": "2026-12-30T14:12:00.005Z",
+          "lastRunAt": "2026-12-31T18:05:21.042Z",
           "lastError": null,
-          "schedule": "12 8 * * 1-5",
+          "schedule": "every",
           "category": "System"
         },
         {
@@ -903,29 +905,9 @@
           "name": "New Rev.io Auto-Brief Generator",
           "enabled": true,
           "status": "ok",
-          "lastRunAt": "2026-12-31T03:15:00.005Z",
-          "lastError": "{\"finishedAt\":\"2026-12-30T19:15:06.675Z\",\"exit\":0,\"signal\":null,\"status\":\"exited-zero\"} � Posting to Discord #onboarding...\n[Discord suppressed] ⚡ **1 New Rev.io onboarding brief ready**\n\n• **Universal Systems** — $37/mo · 2026-12-28 · Katerra Stephenson Greenwood · Fort Worth, TX · Data Quality: **71/100**\n  Editable Brief: <https://decks.revioai.bot/universal-systems-brief.html>\n\n_Edit directly from the brief. Use Print / Save as PDF when needed._\n  ✓ Discord posted (suppressed)\n\n💬 Posting to Teams Onboarding Intake - Sales Briefs...\n[revay-mail] Refreshing access token...\n  ✓ Universal Systems → Teams (1798658106102)\n\n📧 Sending per-deal emails...\n[revay-mail] ✅ Sent: \"⚡ New Rev.io Client — Universal Systems — Onboarding Brief Ready (Score: 71/100)\" → evanr@rev.io, laurens@rev.io, jeremya@rev.io, joshuan@rev.io, alext@rev.io, alfred@rev.io\n  ✓ Universal Systems → to:onboarding team cc:ryank@rev.io,evanr@rev.io,katerrasg@rev.io\n\n✅ Done — 1 brief generated and delivered",
+          "lastRunAt": "2026-12-31T14:15:00.004Z",
+          "lastError": "{\"finishedAt\":\"2026-12-31T14:15:00.474Z\",\"exit\":0,\"signal\":null,\"status\":\"exited-zero\"} \n⚡ Auto-Brief Generator — 2026-12-31T14:15:00.104Z\n\n📊 Querying Salesforce...\n  5 qualifying New Rev.io wins in last 14 days\n  1 monthly/minimum increase deal(s) excluded from onboarding briefs\n  0 new (not yet processed)\n\n✅ No new deals — done.",
           "schedule": "15 8,13,18,21 * * 1-5",
-          "category": "System"
-        },
-        {
-          "id": "6af65023",
-          "name": "Onboarding Brief Coverage Guard",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-12-31T03:35:00.007Z",
-          "lastError": null,
-          "schedule": "35 8,13,18,21 * * 1-5",
-          "category": "System"
-        },
-        {
-          "id": "4530a7d8",
-          "name": "Twice-Daily Consolidated Operations Digest",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-12-30T23:00:00.005Z",
-          "lastError": null,
-          "schedule": "0 9,17 * * *",
           "category": "System"
         },
         {
@@ -939,6 +921,16 @@
           "category": "System"
         },
         {
+          "id": "6af65023",
+          "name": "Onboarding Brief Coverage Guard",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-12-31T14:35:00.005Z",
+          "lastError": null,
+          "schedule": "35 8,13,18,21 * * 1-5",
+          "category": "System"
+        },
+        {
           "id": "6216fa3b",
           "name": "Prospecting Pipeline Health Check",
           "enabled": true,
@@ -946,6 +938,16 @@
           "lastRunAt": "2026-12-30T19:36:00.006Z",
           "lastError": "{\"finishedAt\":\"2026-12-30T19:36:00.125Z\",\"exit\":0,\"signal\":null,\"status\":\"exited-zero\"} [prospecting-health-check] Running at 2026-12-30T19:36:00.120Z\n[prospecting-health-check] Brief parsed. Keys: channel, message, callCount, contactCallCount, skipped, meetingsSet, shouldPost\n[prospecting-health-check] callCount=8 dryRun=false shouldPost=true messageLength=546\n[prospecting-health-check] HEALTHY — 8 call(s) analyzed, message: 546 chars",
           "schedule": "36 13 * * 1-5",
+          "category": "System"
+        },
+        {
+          "id": "4530a7d8",
+          "name": "Twice-Daily Consolidated Operations Digest",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-12-31T15:00:00.005Z",
+          "lastError": null,
+          "schedule": "0 9,17 * * *",
           "category": "System"
         },
         {
@@ -972,9 +974,9 @@
           "id": "6fa32a0c",
           "name": "Daily Full 💿 Backup Sweep",
           "enabled": true,
-          "status": "ok",
+          "status": "false_green_diagnostic_failure",
           "lastRunAt": "2026-12-31T03:30:00.005Z",
-          "lastError": null,
+          "lastError": "FULL_BACKUP_SWEEP_FAILED — Git commit and push were not run: the index already contains staged credential and token files, including `.cf-tunnel-token`, `.cloudflare-user-token`, and `data/*-tokens.json`. Committing would risk exposing secrets. Notion sync was not run because it must follow a successful push or a clean Git status.",
           "schedule": "30 21 * * *",
           "category": "System"
         },
@@ -982,9 +984,9 @@
           "id": "6ce2e805",
           "name": "Nightly Self-Improvement — Work Phase",
           "enabled": true,
-          "status": "ok",
+          "status": "false_green_diagnostic_failure",
           "lastRunAt": "2026-12-31T09:04:00.004Z",
-          "lastError": null,
+          "lastError": "NIGHTLY_WORK_FAILED — Required retrospective verification exited 2 because backlog IDs BI-646 and BI-647 were not found. The failure and supporting evidence were reported in Discord.",
           "schedule": "4 3 * * *",
           "category": "System"
         },
@@ -1026,6 +1028,16 @@
           "lastRunAt": "2026-12-01T12:36:00.015Z",
           "lastError": null,
           "schedule": "36 6 1 * *",
+          "category": "System"
+        },
+        {
+          "id": "9e362558",
+          "name": "Daily Cron Health Check",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-12-31T14:12:00.004Z",
+          "lastError": null,
+          "schedule": "12 8 * * 1-5",
           "category": "System"
         },
         {
@@ -1075,7 +1087,7 @@
           "name": "Outreach Token Auto-Refresh",
           "enabled": true,
           "status": "ok",
-          "lastRunAt": "2026-12-31T12:05:58.114Z",
+          "lastRunAt": "2026-12-31T18:05:58.202Z",
           "lastError": null,
           "schedule": "every",
           "category": "Infrastructure"
@@ -1096,7 +1108,7 @@
           "enabled": true,
           "status": "false_green_diagnostic_failure",
           "lastRunAt": "2026-12-31T10:09:00.003Z",
-          "lastError": "ERROR:\n```json\n{\n  \"path\": \"projects/revio-summit-2026-intro-hype/render-v1/node_modules/@ffmpeg-installer/ffmpeg/.env\",\n  \"reason\": \"sensitive_or_generated_path\"\n}\n```\nPREFLIGHT_EXIT_CODE=1",
+          "lastError": "ERROR:\n```json\n{\n  \"blocked\": [\n    {\n      \"path\": \"projects/revio-summit-2026-intro-hype/render-v1/node_modules/@ffmpeg-installer/ffmpeg/.env\",\n      \"reason\": \"sensitive_or_generated_path\"\n    }\n  ]\n}\n```\nPREFLIGHT_EXIT_CODE=1",
           "schedule": "9 4 * * *",
           "category": "Infrastructure"
         },
@@ -1112,36 +1124,6 @@
         }
       ],
       "Intelligence": [
-        {
-          "id": "848dd2e6",
-          "name": "Kaia Pipeline Health Check",
-          "enabled": true,
-          "status": "error",
-          "lastRunAt": "2026-12-30T13:30:00.004Z",
-          "lastError": "command exited with code 1",
-          "schedule": "30 7 * * 1-5",
-          "category": "Intelligence"
-        },
-        {
-          "id": "afc5c57b",
-          "name": "Onboarding Digest Cleanup Run",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-12-30T14:27:00.006Z",
-          "lastError": "{\"finishedAt\":\"2026-12-30T14:29:15.553Z\",\"exit\":0,\"signal\":null,\"status\":\"exited-zero\"} the discussion include:\n\n- Desire for Comprehensive Functionality: There is a strong motivation to have a system that d…\"*\n\n**Popp** (Tim Smith) — 70/100\n> Popp’s first production billing run is planned for January 6, but incomplete international rates and several migration and compliance dependencies remain.\n> ⚠️ Incomplete international and destination rates; database cleanup and migration files; unresolved local-tax exemption treatment; unbillable-number rese\n> 🎫 PSA: 10 open tickets\n\n🟡 **MEDIUM (1)**\n· **Avisight** (Andrew Millington · $1,485/mo) — 69/100: The initial CRM load needs reconciliation with Zoho Books, the agreed source of truth for  | SA: NKO\n  > 📝 *\"Problems\nWeekly time collection relies on 20+ Sunday texts and manual project allocation, delaying job-cost visibility. \"*\n\n_Reply with a client name for the full write-up_\n\n✓ Done. Processed 4 calls. Analysis errors: 0.",
-          "schedule": "27 8 * * 1-5",
-          "category": "Intelligence"
-        },
-        {
-          "id": "782903ab",
-          "name": "Onboarding Digest Cleanup Run 2",
-          "enabled": true,
-          "status": "ok",
-          "lastRunAt": "2026-12-30T15:23:00.005Z",
-          "lastError": "{\"finishedAt\":\"2026-12-30T15:25:39.714Z\",\"exit\":0,\"signal\":null,\"status\":\"exited-zero\"} isk | Milestones: 0%\n> 📝 SA: *\"Moving to RTS - lack of progress while waiting on acquisition\"*\n\n🟡 **MEDIUM (3)**\n· **Hiscall** (Ryan Burton · $1,500/mo) — 66/100: Hiscall will initially retain New Rev.io billing while the team plans the ConnectWise inte | PSA: 10 open tickets | SA: Canceled\n  > 📝 *\"Client cancelled due to functionality\"*\n· **Nored Telcom** (Andrew Millington · $1,550/mo) — 70/100: Nored's ConnectWise project records appear among approximately 1,300 imported open tickets | SA: NKO\n  > 📝 *\"Nored signed for both Billing and PSA in New Rev.io, coming off ConnectWise and Datagate. Billing is their first priorit\"*\n· **Zultys** (Tim Smith) — 72/100: Missing location identifiers in the E911 quantity report prevent confident self-service up | PSA: 10 open tickets | 0% milestones\n\n_Reply with a client name for the full write-up_\n\n✓ Done. Processed 4 calls. Analysis errors: 0.",
-          "schedule": "23 9 * * 1-5",
-          "category": "Intelligence"
-        },
         {
           "id": "4e1d90e2",
           "name": "Prospecting Call Analyzer",
@@ -1203,6 +1185,36 @@
           "category": "Intelligence"
         },
         {
+          "id": "848dd2e6",
+          "name": "Kaia Pipeline Health Check",
+          "enabled": true,
+          "status": "error",
+          "lastRunAt": "2026-12-31T13:30:00.005Z",
+          "lastError": "command exited with code 1",
+          "schedule": "30 7 * * 1-5",
+          "category": "Intelligence"
+        },
+        {
+          "id": "afc5c57b",
+          "name": "Onboarding Digest Cleanup Run",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-12-31T14:27:00.004Z",
+          "lastError": "{\"finishedAt\":\"2026-12-31T14:28:58.703Z\",\"exit\":0,\"signal\":null,\"status\":\"exited-zero\"} k | Milestones: N/A\n\n🟡 **MEDIUM (3)**\n· **B&S Integrated Security Systems** (Halle Taylor · $1,000/mo) — 56/100: B&S wants an expedited implementation plan to limit dual-system costs, but data migration, | 0% milestones\n· **Pro Video Security** (Andrew Millington · $400/mo) — 60/100: Billing workflows were reviewed, but catalog cleanup and the inability to undo tickets sen | SA: NKO\n  > 📝 *\"We need to have an internal meeting prior to scheduling the kickoff call. Client had several issues that were buying mot\"*\n· **Advanosys** (Halle Taylor · $31/mo) — 67/100: Laurie needs a workable path from QuickBooks and Tigerpaw to New Rev.io that reduces dupli | SA: NKO\n  > 📝 *\"Client is looking for a more modernized interface and updated project management functionality, both of which are availa\"*\n\n_Reply with a client name for the full write-up_\n\n✓ Done. Processed 4 calls. Analysis errors: 0.",
+          "schedule": "27 8 * * 1-5",
+          "category": "Intelligence"
+        },
+        {
+          "id": "782903ab",
+          "name": "Onboarding Digest Cleanup Run 2",
+          "enabled": true,
+          "status": "ok",
+          "lastRunAt": "2026-12-31T15:23:00.004Z",
+          "lastError": "{\"finishedAt\":\"2026-12-30T15:25:39.714Z\",\"exit\":0,\"signal\":null,\"status\":\"exited-zero\"} isk | Milestones: 0%\n> 📝 SA: *\"Moving to RTS - lack of progress while waiting on acquisition\"*\n\n🟡 **MEDIUM (3)**\n· **Hiscall** (Ryan Burton · $1,500/mo) — 66/100: Hiscall will initially retain New Rev.io billing while the team plans the ConnectWise inte | PSA: 10 open tickets | SA: Canceled\n  > 📝 *\"Client cancelled due to functionality\"*\n· **Nored Telcom** (Andrew Millington · $1,550/mo) — 70/100: Nored's ConnectWise project records appear among approximately 1,300 imported open tickets | SA: NKO\n  > 📝 *\"Nored signed for both Billing and PSA in New Rev.io, coming off ConnectWise and Datagate. Billing is their first priorit\"*\n· **Zultys** (Tim Smith) — 72/100: Missing location identifiers in the E911 quantity report prevent confident self-service up | PSA: 10 open tickets | 0% milestones\n\n_Reply with a client name for the full write-up_\n\n✓ Done. Processed 4 calls. Analysis errors: 0.",
+          "schedule": "23 9 * * 1-5",
+          "category": "Intelligence"
+        },
+        {
           "id": "0f793687",
           "name": "Win Card Generator — Friday EOD",
           "enabled": true,
@@ -1244,7 +1256,7 @@
         }
       ]
     },
-    "lastUpdated": "2026-12-31T12:45:07.244Z"
+    "lastUpdated": "2026-12-31T18:07:06.746Z"
   },
   "competitorIntel": {
     "topCompetitors": [
@@ -1339,17 +1351,17 @@
     "lossCount": 174,
     "totalTier1": 602,
     "generatedAt": "2026-12-30T20:07:10.205Z",
-    "lastUpdated": "2026-12-31T12:45:07.244Z"
+    "lastUpdated": "2026-12-31T18:07:06.746Z"
   },
   "dealBriefs": {
-    "lastPsaRun": "2026-12-31T03:15:00.110Z",
+    "lastPsaRun": "2026-12-31T14:15:00.104Z",
     "lastPsaCount": 1,
-    "lastBillingRun": "2026-12-31T03:20:00.109Z",
+    "lastBillingRun": "2026-12-31T14:20:00.111Z",
     "totalPsaProcessed": 124,
     "totalBillingProcessed": 15,
-    "psaStatus": "ok",
-    "billingStatus": "ok",
-    "lastUpdated": "2026-12-31T12:45:07.244Z"
+    "psaStatus": "fresh",
+    "billingStatus": "fresh",
+    "lastUpdated": "2026-12-31T18:07:06.747Z"
   },
   "marketProduct": {
     "mspLastRun": "2026-12-30T12:18:41.809Z",
@@ -1361,6 +1373,6 @@
       "topCompetitor": "QuickBooks",
       "topCompetitorCount": 409
     },
-    "lastUpdated": "2026-12-31T12:45:07.245Z"
+    "lastUpdated": "2026-12-31T18:07:06.747Z"
   }
 }
